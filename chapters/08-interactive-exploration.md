@@ -1,4 +1,4 @@
-# Part 9 — Interactive exploration using Hanumanji.ai
+# Part 8 — Interactive exploration using Hanumanji.ai
 
 > Working outline — activities and facilitator prompts.
 
@@ -14,4 +14,4 @@ Facilitator prompts: What changes when power serves a purpose? Who has been your
 
 ---
 
-[Start here](../README.md) · [Previous chapter](08-verse-by-verse.md) · [Next chapter](10-living-the-chalisa.md)
+[Start here](../README.md) · [Previous chapter](07-verse-by-verse.md) · [Next chapter](09-living-the-chalisa.md)

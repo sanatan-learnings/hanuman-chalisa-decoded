@@ -1,4 +1,4 @@
-# Part 6 — Goswami Tulsidas: life and spiritual journey
+# Part 5 — Goswami Tulsidas: life and spiritual journey
 
 ## Who was the poet behind the Hanuman Chalisa—and what inspired his prayer?
 
@@ -74,10 +74,17 @@ That lets us distinguish **the story told about the prayer** from **the prayer�
 
 The second opening doha begins with a humble request for help:
 
+![The second opening doha asks Hanumanji, son of Vayu, for strength, discernment and learning, and relief from suffering and harmful tendencies. Everyday reflections connect strength with courage to act, discernment with judgment to choose wisely, and learning with willingness to grow.](../assets/images/chalisa-second-doha.png)
+
+<details>
+<summary>Read the doha and its meaning</summary>
+
 > बुद्धिहीन तनु जानिके, सुमिरौं पवन-कुमार।  
 > बल बुधि बिद्या देहु मोहिं, हरहु कलेस बिकार॥
 
 **In plain English:** Recognizing the limits of my own understanding, I remember Hanumanji, the son of Vayu. Grant me strength, discernment and learning; relieve my suffering and help me overcome harmful tendencies.
+
+</details>
 
 The devotee begins by acknowledging what they need to learn and asking for guidance.
 
@@ -112,7 +119,7 @@ Choose one question to reflect on privately or discuss:
 
 </details>
 
-[Part 7](07-chalisa-origins.md) turns to the Chalisa’s language, name and structure before we explore the verses themselves.
+[Part 6](06-chalisa-origins.md) turns to the Chalisa’s language, name and structure before we explore the verses themselves.
 
 ## Sources and Further Reading
 
@@ -146,4 +153,4 @@ Choose one question to reflect on privately or discuss:
 
 ---
 
-[Start here](../README.md) · [Previous chapter](05-ram-bhakti.md) · [Next chapter](07-chalisa-origins.md)
+[Start here](../README.md) · [Previous chapter](04-ram-bhakti.md) · [Next chapter](06-chalisa-origins.md)

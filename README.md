@@ -18,35 +18,34 @@ The background sections provide that foundation before we turn to the verses the
 
 You can read this guide from beginning to end, or skip sections and jump directly to the parts most relevant to your interests. Each chapter focuses on a particular topic, so you can return to the background whenever it is useful.
 
-**Parts 1–3 · Background and context**
+**Parts 1–2 · Background and context**
 
 Explore the chronology, scriptures and seven Kandas of the Ramayana.
 
 - [Part 1 — Yugas & chronology](chapters/01-yugas-and-chronology.md)
 - [Part 2 — The Ramayana: Its Poets and Tellings](chapters/02-understanding-our-scriptures.md)
-- [Part 3 — Seven Kandas](chapters/03-seven-kandas.md)
 
-**Parts 4–6 · Hanumanji and Tulsidas**
+**Parts 3–5 · Hanumanji and Tulsidas**
 
 Discover Hanumanji’s birth, powers and Ram bhakti, followed by Tulsidas and his devotional journey.
 
-- [Part 4 — Who is Hanumanji?](chapters/04-who-is-hanumanji.md)
-- [Part 5 — Ram Bhakti](chapters/05-ram-bhakti.md)
-- [Part 6 — Tulsidas](chapters/06-goswami-tulsidas.md)
+- [Part 3 — Who is Hanumanji?](chapters/03-who-is-hanumanji.md)
+- [Part 4 — Ram Bhakti](chapters/04-ram-bhakti.md)
+- [Part 5 — Tulsidas](chapters/05-goswami-tulsidas.md)
 
-**Parts 7–8 · Understanding the Chalisa**
+**Parts 6–7 · Understanding the Chalisa**
 
 Explore its origin, structure and verse-by-verse explanation through recitation, meaning, associated stories, reflection and practical application.
 
-- [Part 7 — Chalisa origins](chapters/07-chalisa-origins.md)
-- [Part 8 — Verse by verse](chapters/08-verse-by-verse.md)
+- [Part 6 — Chalisa origins](chapters/06-chalisa-origins.md)
+- [Part 7 — Verse by verse](chapters/07-verse-by-verse.md)
 
-**Parts 9–10 · Reflection and practice**
+**Parts 8–9 · Reflection and practice**
 
 Bring the learning into conversation through Hanumanji.ai activities, group discussion and reflections on courage, discernment, humility and service.
 
-- [Part 9 — Hanumanji.ai](chapters/09-interactive-exploration.md)
-- [Part 10 — Living the Chalisa](chapters/10-living-the-chalisa.md)
+- [Part 8 — Hanumanji.ai](chapters/08-interactive-exploration.md)
+- [Part 9 — Living the Chalisa](chapters/09-living-the-chalisa.md)
 
 ## Feedback
 

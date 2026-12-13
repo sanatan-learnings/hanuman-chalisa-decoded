@@ -10,6 +10,10 @@ Keep Hanumanji’s devotion to Shri Ram at the heart of the guide. Personal refl
 
 Write to readers with respect: use clear language, concrete examples and honest questions. Avoid forced slang, stereotypes about young people and an assumed level of religious knowledge.
 
+## Chapter organization
+
+The guide has nine parts. Part 2 combines the two Ramayana tellings with the seven-Kanda overview; that overview is a section within Part 2. Keep chapter numbers, filenames, README navigation and cross-links aligned whenever the structure changes.
+
 ## The chapter reading flow
 
 Use the following sequence as a flexible editorial pattern. Adapt its length and headings to the subject. Do not add a debate, graphic or activity just to fill a slot.

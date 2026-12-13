@@ -1,4 +1,4 @@
-# Part 4 — Who is Hanumanji?
+# Part 3 — Who is Hanumanji?
 
 > Draft — origins and childhood; further refinement planned.
 
@@ -38,4 +38,4 @@ Chalisa connection: महाबीर बिक्रम बजरंगी। 
 
 ---
 
-[Start here](../README.md) · [Previous chapter](03-seven-kandas.md) · [Next chapter](05-ram-bhakti.md)
+[Start here](../README.md) · [Previous chapter](02-understanding-our-scriptures.md) · [Next chapter](04-ram-bhakti.md)

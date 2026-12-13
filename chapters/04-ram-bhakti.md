@@ -1,4 +1,4 @@
-# Part 5 — Hanumanji’s journey of Ram Bhakti
+# Part 4 — Hanumanji’s journey of Ram Bhakti
 
 > Draft — Ram bhakti; further refinement planned.
 
@@ -12,4 +12,4 @@ Chalisa connection: विद्यावान गुनी अति चात
 
 ---
 
-[Start here](../README.md) · [Previous chapter](04-who-is-hanumanji.md) · [Next chapter](06-goswami-tulsidas.md)
+[Start here](../README.md) · [Previous chapter](03-who-is-hanumanji.md) · [Next chapter](05-goswami-tulsidas.md)

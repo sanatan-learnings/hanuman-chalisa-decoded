@@ -71,11 +71,40 @@ He also recalls hearing the story from his guru as a child and coming to underst
 
 Later devotional biographies add accounts of Shiva directing him to compose in the people’s language, and Ratnavali’s words turning his attachment toward Ram bhakti. These describe his spiritual journey in the devotional tradition; his own statement of inner joy gives us a direct explanation of his purpose as a poet.
 
-The **Hanuman Chalisa** is also traditionally attributed to Tulsidas. Explore his life, devotion and other works in [Part 6 — Goswami Tulsidas](06-goswami-tulsidas.md).
+The **Hanuman Chalisa** is also traditionally attributed to Tulsidas. Explore his life, devotion and other works in [Part 5 — Goswami Tulsidas](05-goswami-tulsidas.md).
 
 Verse count: one commonly circulated enumeration gives 10,902 poetic units: 9,388 chaupais, 1,172 dohas, 87 sorathas, 208 chhands and 47 shlokas. This breakdown is edition- and counting-dependent and should be verified against the edition used in the session, not treated as a universal exact total.
 
 Chaupai is the principal narrative metre; doha is a couplet; soratha reverses the doha’s metrical pattern; chhand denotes other metrical forms; shloka is a Sanskrit verse form. The Chalisa, traditionally attributed to Tulsidas, uses 40 chaupais and three dohas.
+
+## How does the story unfold? The seven Kandas
+
+A **Kanda** is a major book or section. Both Valmiki Ramayana and Ramcharitmanas have seven, giving us a map of Shri Ram’s story. Their episodes and emphasis differ, particularly in Uttara Kanda.
+
+![Seven Kandas: Bala covers Shri Ram’s birth, childhood and marriage; Ayodhya his exile, Dasharatha’s death and Bharat’s devotion; Aranya forest life and Sita’s abduction; Kishkindha meeting Hanumanji and Sugriv and the search for Sita; Sundara Hanumanji’s journey to Lanka, meeting Sita and returning with news; Yuddha or Lanka the battle with Ravan and Sita’s rescue; Uttara later events and teachings, with differences between the tellings.](../assets/images/ramayana-seven-kandas.png)
+
+The sixth book is called **Yuddha Kanda** in Valmiki Ramayana and **Lanka Kanda** in Ramcharitmanas. **Sundara Kanda** is especially useful for exploring the Chalisa: Hanumanji’s courage, discernment and service to Shri Ram come into focus.
+
+<details>
+<summary>Read the seven-Kanda summaries as text</summary>
+
+Bal Kanda (बाल काण्ड): Ram’s birth, childhood and marriage.
+
+Ayodhya Kanda (अयोध्या काण्ड): exile, Dasharatha’s death and Bharat’s devotion.
+
+Aranya Kanda (अरण्य काण्ड): forest life and Sita’s abduction.
+
+Kishkindha Kanda (किष्किन्धा काण्ड): meeting Hanuman and Sugriv, and the search for Sita.
+
+Sundara Kanda (सुन्दर काण्ड): Hanuman’s journey to Lanka, meeting Sita and returning with news.
+
+Yuddha Kanda / Lanka Kanda (युद्ध / लंका काण्ड): battle with Ravan and Sita’s rescue.
+
+Uttara Kanda (उत्तर काण्ड): subsequent events and teachings, with differences between the two works.
+
+Sundara Kanda is particularly important for understanding the Chalisa: it illustrates courage, discernment, humility and service to Ram.
+
+</details>
 
 ## Reflection and Connection
 
@@ -129,4 +158,4 @@ The traditional breakdown is *iti* (“thus”), *ha* (“indeed”) and *asa* (
 
 ---
 
-[Start here](../README.md) · [Previous chapter](01-yugas-and-chronology.md) · [Next chapter](03-seven-kandas.md)
+[Start here](../README.md) · [Previous chapter](01-yugas-and-chronology.md) · [Next chapter](03-who-is-hanumanji.md)
