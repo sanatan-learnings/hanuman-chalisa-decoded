@@ -22,7 +22,7 @@ For Tulsidas, these questions centre on **Ram bhakti—devotion to Shri Ram**. H
 
 ## 1. Who was Goswami Tulsidas?
 
-Goswami Tulsidas was a North Indian poet-saint active in the sixteenth and early seventeenth centuries, closely associated with Ayodhya and Varanasi. His best-known work is the **Ramcharitmanas**, which retells Shri Ram’s story in Awadhi. He also wrote in Braj Bhasha, another North Indian literary language.
+Goswami Tulsidas was a North Indian poet-saint active in the sixteenth and early seventeenth centuries, closely associated with Ayodhya and Varanasi. His best-known work, the **Ramcharitmanas**, retells Shri Ram’s story in Awadhi, bringing it to listeners and readers beyond Sanskrit-learning circles. It is a devotional retelling, rather than a direct translation of Valmiki’s Sanskrit Ramayana. He also wrote in Braj Bhasha, another North Indian literary language.
 
 His precise birth year and birthplace are disputed. Much of the familiar life story comes from later devotional biographies, which preserve how devotees remember him.
 
@@ -58,17 +58,9 @@ Tulsidas’s own opening statement in the Ramcharitmanas describes composing for
 
 In this account, Akbar hears of Tulsidas and demands a demonstration of miraculous power. Tulsidas declines to perform a miracle on command, placing his trust in Shri Ram, and is imprisoned.
 
-In captivity, he turns to Hanumanji in prayer. The story connects his praise and repeated recitation with forty days of devotion. A great troop of monkeys then overwhelms the imperial establishment. Akbar understands their arrival as a response to the saint’s prayer and releases him.
+In captivity, he turns to Hanumanji in prayer. The story remembers forty days of devotion; in one telling, he composes one chaupai each day, giving the Chalisa its forty chaupais. A great troop of monkeys then overwhelms the imperial establishment. Akbar understands their arrival as a response to the saint’s prayer and releases him.
 
 Devotees hear in this account a relationship of trust: Tulsidas calls upon Hanumanji, and Hanumanji comes to the aid of Shri Ram’s devotee.
-
-### Was it one verse every day?
-
-**That detail appears in some modern devotional retellings:** one chaupai each day for forty days, producing the forty chaupais of the Chalisa.
-
-Other versions describe composing the hymn and **reciting it for forty days**, without stating that one verse was written each day. We can share the daily-verse version as one telling, while recognizing that there is no established day-by-day composition record.
-
-The distinction matters because **forty chaupais** describes the hymn’s structure; it does not by itself prove **forty days of composition**. The hymn also includes two opening dohas and one closing doha.
 
 ## 5. What can we say about the conditions in which it was written?
 
@@ -132,7 +124,7 @@ Choose one question to reflect on privately or discuss:
 - [Katya Langmuur, Becoming the Breath of Ram, University of Kent thesis (2011)](https://kar.kent.ac.uk/86439/) records the prison-and-monkeys account as a legend. The passage is searchable in the [thesis PDF](https://kar.kent.ac.uk/86439/1/544054.pdf#page=79).
 - [Shoba Bharath Singh, The Worship of Hanuman amongst Hindus in Durban (1998), printed p. 73](https://researchspace.ukzn.ac.za/server/api/core/bitstreams/717bd75e-2ca4-4998-a2b9-677777d16916/content#page=81) describes the story as loka katha, or popular narrative, and recounts forty days of recitation.
 - [A modern devotional rendering of the Tulsidas tradition](https://anantasatsang.org/scripture/bhaktamal/230) includes Hanumanji’s guidance, the Chitrakoot accounts and the version with one verse for each day of captivity. The site identifies its English account as a devotional rendering, not a scholarly translation.
-- These sources document the circulation and interpretation of the stories. A university study recounting a legend is not independent confirmation that the narrated events occurred. The daily-verse detail is attributed here to the modern retelling, rather than asserted to be wording verified in an early biography.
+- These sources document the circulation and interpretation of the stories. A university study recounting a legend is not independent confirmation that the narrated events occurred. The daily-verse detail is attributed here to the modern retelling, rather than asserted to be wording verified in an early biography. Other accounts describe forty days of recitation without specifying one chaupai written each day. Forty chaupais is the hymn’s structure; it does not establish a composition schedule. The hymn also includes two opening dohas and one closing doha.
 
 </details>
 
