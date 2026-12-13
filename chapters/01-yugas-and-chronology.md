@@ -11,31 +11,39 @@ We will explain each approach on its own terms, share the different lines of tho
 
 These questions provide background for understanding the world of the Hanuman Chalisa, while keeping Shri Ram and Hanumanji’s devotion at the heart of our exploration.
 
-### The four Yugas
+## The four yugas: the Puranic framework
 
-Hindu cosmology describes four Yugas: Satya (Krita), Treta, Dvapara and Kali.
+In Puranic tradition, Shri Ram’s story takes place in Treta Yuga. Understanding this timeline begins with the four yugas and their repeating cycles.
 
-### Divine years and human years
+### 1. The sequence of the four yugas
 
-Puranic texts express yuga durations in divine years, with one divine year equal to 360 human years.
+Hindu cosmology describes four yugas in this order:
 
-**1 divine year = 360 human years**
+**Satya (Krita) → Treta → Dvapara → Kali**
 
-### Yuga durations
+### 2. How their durations are measured
+
+Puranic texts express yuga durations in divine years, with **one divine year equal to 360 human years**. The graphic below shows both units.
 
 ![Four Yugas in a 4:3:2:1 ratio: Satya 1,728,000, Treta 1,296,000, Dvapara 864,000 and Kali 432,000 human years; one Mahayuga totals 4,320,000 human years.](../assets/images/yuga-durations.png)
 
-### One complete cycle
+*Each yuga includes a dawn (sandhya) and dusk (sandhyamsha), each lasting 10% of its main period. Both transitions are included in the durations shown.*
 
-The four yugas together form one Mahayuga: 12,000 divine years, or 4,320,000 human years.
+Sources: [Bhagavata Purana 3.11.18–20](https://vedabase.io/en/library/sb/3/11/19/) and [Vishnu Purana I.3](https://www.wisdomlib.org/hinduism/book/vishnu-purana-wilson/d/doc115938.html).
 
-*Note: Each yuga includes a dawn (sandhya) and dusk (sandhyamsha), each lasting 10% of its main period. Both transitions are included in the durations shown.*
+### 3. Four yugas form one Mahayuga
 
-The four yugas repeat in cycles called Mahayugas. According to traditional Puranic chronology, we are in Kali Yuga of the 28th Mahayuga within the current larger cosmic era. Twenty-seven complete cycles have already passed in this era; in the current cycle, Satya, Treta and Dvapara have ended, and Kali Yuga is underway. A yuga’s duration tells us how long it lasts; determining how long ago it occurred also requires knowing which cycle we mean.
+The four yugas together form **one Mahayuga: 12,000 divine years, or 4,320,000 human years**. This four-yuga cycle repeats.
+
+A yuga’s duration tells us how long it lasts; determining how long ago it occurred also requires knowing which cycle we mean.
+
+### 4. Where are we now?
+
+According to traditional Puranic chronology, we are in **Kali Yuga of the 28th Mahayuga** within the current larger cosmic era. Twenty-seven complete cycles have already passed in this era. Within the current cycle, Satya, Treta and Dvapara have ended, and Kali Yuga is underway.
 
 ![Traditional chronology: 27 Mahayugas completed; you are here, early in Kali Yuga of the 28th Mahayuga within the current larger cosmic era.](../assets/images/mahayuga-you-are-here.png)
 
-### Which Treta Yuga contains the Ramayana?
+### 5. Which Treta Yuga contains the Ramayana?
 
 Tradition places Shri Ram in Treta Yuga, but traditional texts differ on which Mahayuga. The Brahmanda Purana (Upodghata-pada, chapter 37, verse 30) places his birth in Treta of the 24th Mahayuga. The Adhyatma Ramayana (Sundara Kanda, verses 48–49 in the linked translation, printed page 116) refers to the 28th Treta Yuga, placing him in our current Mahayuga.
 
@@ -45,21 +53,12 @@ The timeline above shows our present position; it does not assign the Ramayana e
 
 Sources: Brahmanda Purana — [https://www.wisdomlib.org/hinduism/book/the-brahmanda-purana/d/doc362894.html](https://www.wisdomlib.org/hinduism/book/the-brahmanda-purana/d/doc362894.html) ; Adhyatma Ramayana — [https://estudantedavedanta.net/The%20adhyatma%20ramayana.pdf#page=129](https://estudantedavedanta.net/The%20adhyatma%20ramayana.pdf#page=129)
 
-Sources: Bhagavata Purana 3.11.18–20; Vishnu Purana I.3. Linked sources and traditional calendar ranges appear in the comparison below.
+### Optional reference: projecting the current cycle onto calendar dates
 
-In Puranic tradition, Shri Ram’s story takes place in Treta Yuga. Understanding this timeline begins with the four yugas and their repeating cycles. Modern astronomical dating proposals interpret celestial descriptions in the Ramayana to suggest much more recent calendar dates, such as roughly 7,000 or 14,000 years ago. These proposals differ from one another and have not been reconciled with the traditional Puranic timeline. We will present both approaches, explain their different assumptions and acknowledge the unresolved contradiction; none of these proposed dates is an established historical date for the events.
+The durations above describe the length of each yuga. Assigning calendar ranges requires an additional starting point. The table below uses the conventional Kali-era epoch of 3102 BCE to illustrate one current-cycle reckoning.
 
-## 1. When did the Ramayana happen?
-
-Hindu tradition places Shri Ram in Treta Yuga, the second of the four yugas. There is no historically established calendar year for the events. One widely publicized astronomical reconstruction proposes Shri Ram’s birth around 5114 BCE (roughly 7,100 years ago), but this is a disputed interpretation, not a verified date. Other reconstructions propose very different dates, and traditional Puranic yuga chronology operates on much longer timescales.
-
-The composition of the Sanskrit Valmiki Ramayana is a separate question: scholars generally place its early textual layers in the first millennium BCE, with additions over subsequent centuries. Tulsidas composed the Awadhi Ramcharitmanas in the 16th century CE. Neither composition date establishes the date of the events.
-
-## Yuga durations, units and traditional dates
-
-The large figures are durations, not statements that a yuga began that many years ago. In the standard Puranic calculation, one divine year equals 360 human years. The four yugas total 12,000 divine years, or 4,320,000 human years—a Mahayuga. Their dawn and dusk transitions are included in the totals below.
-
-## Yuga comparison
+<details>
+<summary>View traditional durations and approximate calendar ranges</summary>
 
 | **Yuga** | **Divine years** | **Human years** | **Approximate current-cycle range** |
 | --- | --- | --- | --- |
@@ -73,6 +72,9 @@ Scriptural sources: Bhagavata Purana 3.11.18–20 and Vishnu Purana, Book I, cha
 
 Calendar ranges above are approximate arithmetic projections using the conventional Kali-era epoch of 3102 BCE, not dates independently established by archaeology. They illustrate one current-cycle reckoning; assigning Ram to a particular Treta within the larger cycle of repeated yugas is a further traditional question.
 
+</details>
+
+
 ## The chronology contradiction—address it openly
 
 If Satya Yuga lasts 1,728,000 years, it does not follow that it happened 1,728,000 years ago. Treta and Dvapara follow it before Kali begins. In a literal current-cycle model, even the end of Treta precedes the whole 864,000-year Dvapara plus the elapsed Kali years—roughly 869,000 years before the present. That cannot simultaneously be the same literal calendar chronology as a Ramayana placed around 7,000, 12,000 or 14,000 years ago.
@@ -80,6 +82,12 @@ If Satya Yuga lasts 1,728,000 years, it does not follow that it happened 1,728,0
 Astronomical reconstructions use selected textual descriptions of skies, seasons and events to propose calendar dates. They do not automatically establish a new duration for Treta Yuga. A proponent must separately explain how their dates relate to Puranic cosmology. Merely converting divine years to human years does not remove the discrepancy, since the standard large totals already include that conversion.
 
 For the session: “Tradition places Shri Ram in Treta Yuga. Puranic cosmology and modern astronomical dating proposals use different assumptions. We can explain both respectfully, while acknowledging that they have not been demonstrated to form one consistent timeline.” Ram belongs to Treta, not Dvapara. Astronomical dating is a group of competing modern proposals, not one agreed ‘astronomical tradition.’
+
+## Modern astronomical dating and the date of the text
+
+Hindu tradition places Shri Ram in Treta Yuga, the second of the four yugas. There is no historically established calendar year for the events. One widely publicized astronomical reconstruction proposes Shri Ram’s birth around 5114 BCE (roughly 7,100 years ago), but this is a disputed interpretation, not a verified date. Other reconstructions propose very different dates, and traditional Puranic yuga chronology operates on much longer timescales.
+
+The composition of the Sanskrit Valmiki Ramayana is a separate question: scholars generally place its early textual layers in the first millennium BCE, with additions over subsequent centuries. Tulsidas composed the Awadhi Ramcharitmanas in the 16th century CE. Neither composition date establishes the date of the events.
 
 ## Researchers, interpreters and public conversations
 
