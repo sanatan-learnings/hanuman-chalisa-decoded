@@ -20,8 +20,8 @@ Use the following sequence as a flexible editorial pattern. Adapt its length and
 4. **Use graphics where they clarify.** A visual should explain a sequence, relationship or comparison. Place it beside the relevant explanation, provide useful alternative text and preserve readable labels. Remove tables or paragraphs that merely repeat it, while retaining unique context and sources.
 5. **Acknowledge interpretations and open questions where relevant.** Distinguish what a text says, how a tradition understands it, what a researcher proposes and what historical evidence supports. State a material limitation clearly; avoid repeating the same qualification throughout the chapter.
 6. **Return to the Chalisa and Ram bhakti.** Connect the background to a relevant verse or theme. Explain the verse in plain language and identify its source. Distinguish a contemporary application from the verse’s literal meaning.
-7. **Invite reflection and a small action.** Offer a few open questions, including a personal connection, and a manageable action where appropriate. Allow readers to reflect privately or discuss; do not prescribe an emotional or devotional response.
-8. **Offer deeper exploration.** Keep detailed references, attribution notes and optional technical material in expandable sections at the end. Keep an essential explanation or qualification visible beside the claim or graphic it affects.
+7. **Invite reflection and a small action.** Use the section title **Reflection and Connection**. Offer a few open questions, including a personal connection, and a manageable action where appropriate. Allow readers to reflect privately or discuss; do not prescribe an emotional or devotional response.
+8. **Offer deeper exploration.** Use the separate section title **Sources and Further Reading** for references and optional background; keep personal questions in Reflection and Connection. Keep detailed references, attribution notes and optional technical material in expandable sections at the end. Keep an essential explanation or qualification visible beside the claim or graphic it affects.
 
 ## Learning to live with ambiguity
 

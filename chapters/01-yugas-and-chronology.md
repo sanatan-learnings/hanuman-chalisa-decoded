@@ -124,7 +124,7 @@ Knowledge and devotion come together in this verse. As we explore the Chalisa, w
 
 For your own life, that might mean checking a claim before sharing it, asking an elder about a verse they love, or using a skill to help someone without seeking recognition. These are reflective applications of the verse’s emphasis on knowledge and service.
 
-### Pause and reflect
+## Reflection and Connection
 
 Choose one question to think about or discuss:
 
@@ -136,7 +136,7 @@ Choose one question to think about or discuss:
 
 The next chapter introduces the scriptures and storytellers behind the accounts we will explore.
 
-## Sources and deeper exploration
+## Sources and Further Reading
 
 Open the notes that interest you. They preserve the textual references and the qualifications behind the graphics.
 

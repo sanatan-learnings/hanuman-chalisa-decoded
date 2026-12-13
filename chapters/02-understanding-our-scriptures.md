@@ -59,8 +59,6 @@ Valmiki composes the epic and teaches it to Lava and Kusha for recitation. They 
 
 Textual references: Bala Kanda 1–4; Brahma’s assurance especially 1.2.31–35 and yogic insight 1.3.2–7, with numbering checked against the chosen edition. Sources: [Bala Kanda, sarga 2](https://sanskritdocuments.org/sites/valmikiramayan/baala/sarga2/balasans2.htm) and [Bala Kanda, sarga 3](https://sanskritdocuments.org/sites/valmikiramayan/baala/sarga3/balasans3.htm)
 
-Discussion: What moves us to tell a story—curiosity, compassion, a teacher’s guidance, or a sense of purpose?
-
 ## Ramcharitmanas (रामचरितमानस)
 
 Goswami Tulsidas composed this Awadhi devotional retelling in the 16th century CE. It is not a literal translation of Valmiki’s epic; it emphasizes bhakti, grace and Shri Ram’s divinity. Awadhi made the narrative accessible to a wider audience.
@@ -71,7 +69,29 @@ Verse count: one commonly circulated enumeration gives 10,902 poetic units: 9,38
 
 Chaupai is the principal narrative metre; doha is a couplet; soratha reverses the doha’s metrical pattern; chhand denotes other metrical forms; shloka is a Sanskrit verse form. The Chalisa, traditionally attributed to Tulsidas, uses 40 chaupais and three dohas.
 
-## Sources and deeper exploration
+## Reflection and Connection
+
+The Chalisa brings together stories, praise and devotion. Understanding the tellings behind it can make familiar words more meaningful—and help you explore a tradition in your own voice.
+
+Choose one question to reflect on privately or discuss:
+
+1. **Stories that shape me:** Which story has influenced how you understand courage, duty or love? What about it has stayed with you?
+2. **Compassion becoming action:** Valmiki’s compassion finds expression in poetry. When has someone else’s suffering moved you to create, speak up or help?
+3. **Passing the story on:** What would you want someone younger than you to understand about Hanumanji—and how would you share it?
+
+**Try one small step:** choose a verse of the Hanuman Chalisa that interests you. Read its meaning, identify one quality of Hanumanji it praises, and share what it means to you with someone you trust.
+
+<details>
+<summary>More questions to explore</summary>
+
+- **Learning through questions:** Valmiki begins by asking Narada a question. What would you ask a teacher you trust?
+- **Different tellings:** When two accounts differ, how can you understand what each emphasizes before deciding what to believe?
+- **Devotion in my own words:** If you expressed gratitude or devotion through a poem, song or artwork, what would you want to say?
+- **Finding a reason to tell:** What moves you to tell a story—curiosity, compassion, a teacher’s guidance, or a sense of purpose?
+
+</details>
+
+## Sources and Further Reading
 
 <details>
 <summary>Sources for the origin and transmission graphic</summary>
