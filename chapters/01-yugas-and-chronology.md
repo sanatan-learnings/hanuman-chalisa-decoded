@@ -23,9 +23,11 @@ Hindu cosmology describes four yugas in this order:
 
 ### 2. How their durations are measured
 
-Puranic texts express yuga durations in divine years, with **one divine year equal to 360 human years**. The graphic below shows both units.
+Puranic texts express yuga durations in divine years, with **one divine year equal to 360 human years**. The graphic below shows both units alongside approximate calendar ranges for the current cycle.
 
-![Four Yugas in a 4:3:2:1 ratio: Satya 1,728,000, Treta 1,296,000, Dvapara 864,000 and Kali 432,000 human years; one Mahayuga totals 4,320,000 human years.](../assets/images/yuga-durations.png)
+![Four Yugas in a 4:3:2:1 ratio: Satya 1,728,000, Treta 1,296,000, Dvapara 864,000 and Kali 432,000 human years; one Mahayuga totals 4,320,000 human years. Approximate current-cycle ranges: Satya 3.891–2.163 million BCE; Treta 2.163–0.867 million BCE; Dvapara c. 867,000–3102 BCE; Kali begins 3102 BCE and is ongoing.](../assets/images/yuga-durations.png)
+
+*The calendar ranges are approximate projections from the conventional Kali-era epoch of 3102 BCE, not dates independently established by archaeology. They illustrate the current cycle; identifying which Treta contains the Ramayana is a separate traditional question, discussed below.*
 
 *Each yuga includes a dawn (sandhya) and dusk (sandhyamsha), each lasting 10% of its main period. Both transitions are included in the durations shown.*
 
@@ -52,28 +54,6 @@ Tradition places Shri Ram in Treta Yuga, but traditional texts differ on which M
 The timeline above shows our present position; it does not assign the Ramayana exclusively to the Treta shown. This difference exists within traditional chronology itself and is separate from the unresolved disagreement between Puranic timescales and modern astronomical dating proposals.
 
 Sources: [Brahmanda Purana, Upodghata-pada 37.30](https://www.wisdomlib.org/hinduism/book/the-brahmanda-purana/d/doc362894.html); [Adhyatma Ramayana, Sundara Kanda 48–49 (PDF, printed p. 116)](https://estudantedavedanta.net/The%20adhyatma%20ramayana.pdf#page=129)
-
-### Optional reference: projecting the current cycle onto calendar dates
-
-The durations above describe the length of each yuga. Assigning calendar ranges requires an additional starting point. The table below uses the conventional Kali-era epoch of 3102 BCE to illustrate one current-cycle reckoning.
-
-<details>
-<summary>View traditional durations and approximate calendar ranges</summary>
-
-| **Yuga** | **Divine years** | **Human years** | **Approximate current-cycle range** |
-| --- | --- | --- | --- |
-| Satya / Krita | 4,800 | 1,728,000 | 3.891–2.163 million BCE |
-| Treta | 3,600 | 1,296,000 | 2.163–0.867 million BCE |
-| Dvapara | 2,400 | 864,000 | c. 867,000–3102 BCE |
-| Kali | 1,200 | 432,000 | Begins 3102 BCE; ongoing |
-| Mahayuga (total) | 12,000 | 4,320,000 | One complete four-yuga cycle |
-
-Scriptural sources: Bhagavata Purana 3.11.18–20 and Vishnu Purana, Book I, chapter 3. The divine-to-human conversion is explained in these textual traditions. Sources: [Bhagavata Purana 3.11.19](https://vedabase.io/en/library/sb/3/11/19/) and [Vishnu Purana, Book I, chapter 3](https://www.wisdomlib.org/hinduism/book/vishnu-purana-wilson/d/doc115938.html)
-
-Calendar ranges above are approximate arithmetic projections using the conventional Kali-era epoch of 3102 BCE, not dates independently established by archaeology. They illustrate one current-cycle reckoning; assigning Ram to a particular Treta within the larger cycle of repeated yugas is a further traditional question.
-
-</details>
-
 
 ## The chronology contradiction—address it openly
 
