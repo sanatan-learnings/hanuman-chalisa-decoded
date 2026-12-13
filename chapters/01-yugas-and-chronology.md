@@ -102,6 +102,16 @@ Recognizing this difference lets us understand each argument without forcing the
 
 The Valmiki Ramayana’s composition and transmission, and Tulsidas’s later composition of the Ramcharitmanas, belong to the history of the texts. A proposed date for Shri Ram’s life does not automatically establish when a text was composed, or vice versa. Historical estimates for the texts are included in the optional references below.
 
+## Living with questions that remain open
+
+In life, you will encounter thoughtful people who disagree, evidence that leaves gaps, and questions without a clear answer. It is okay to say, **“I do not know yet.”** You can listen, examine the reasoning and stay open to learning without feeling pressured to choose a side immediately.
+
+Living with ambiguity means allowing a question to remain open while continuing to seek understanding. You can change your mind as you learn more.
+
+The Ramayana timeline gives us a chance to practise that patience. We can acknowledge the unresolved dates and still ask a question that speaks directly to our lives: **What can Hanumanji teach me about how to live?**
+
+His courage, humility, discernment, selfless service and devotion to Shri Ram give us something to reflect on and put into practice today. We do not have to settle every chronology question before beginning that exploration.
+
 ## Bringing it back to the Chalisa
 
 Chaupai 7 praises Hanumanji:
@@ -119,8 +129,8 @@ For your own life, that might mean checking a claim before sharing it, asking an
 Choose one question to think about or discuss:
 
 1. What have you heard about the Ramayana’s timeline? Do you know where that explanation comes from?
-2. How do you respond when two people you respect give different answers? What would help you understand their reasoning?
-3. Which part of Hanumanji’s example feels most relevant to you today: learning, courage, humility, seva (selfless service), or bhakti (devotion)? Why?
+2. How do you respond when two people you respect give different answers? Can you leave the question open while continuing to learn?
+3. Even while the timeline remains unresolved, which part of Hanumanji’s example feels most relevant to you today: learning, courage, humility, seva (selfless service), or bhakti (devotion)? Why?
 
 **Try one small step:** choose a skill you already have and use it to help someone this week. If you recite the Chalisa, return to chaupai 7 and reflect on offering that effort to Shri Ram.
 
