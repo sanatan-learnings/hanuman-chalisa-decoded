@@ -1,4 +1,4 @@
-# Part 2 — Understanding our scriptures
+# Part 2 — The Ramayana: Its Poets and Tellings
 
 ## Why do we sometimes hear different versions of Shri Ram’s story?
 
