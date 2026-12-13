@@ -6,7 +6,7 @@ Reflect on strength without arrogance, intelligence without ego, courage with di
 
 ## Reading and exploration
 
-Primary textual anchors: Valmiki Ramayana, Kishkindha Kanda (first meeting with Ram; Jambavan’s account and encouragement near the end of the kanda); Uttara Kanda (Hanuman’s childhood and boons, sarga numbering varies by edition); Ramcharitmanas, Kishkindha Kanda; Shiva Purana, Shatarudra Samhita; Hanuman Chalisa, chaupais 2, 3, 6, 7 and 18. The Uttara Kanda is traditionally part of the epic but is regarded by many scholars as a later textual layer.
+Primary textual anchors: Valmiki Ramayana, Kishkindha Kanda (first meeting with Ram; Jambavan’s account and encouragement near the end of the Kanda); Uttara Kanda (Hanuman’s childhood and boons, sarga numbering varies by edition); Ramcharitmanas, Kishkindha Kanda; Shiva Purana, Shatarudra Samhita; Hanuman Chalisa, chaupais 2, 3, 6, 7 and 18. The Uttara Kanda is traditionally part of the epic but is regarded by many scholars as a later textual layer.
 
 Interactive companion: [https://hanumanji.ai/](https://hanumanji.ai/) — explore the stories, compare interpretations and ask for textual references before accepting an AI-generated answer.
 

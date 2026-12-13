@@ -22,17 +22,17 @@ With that context, we begin with Valmiki and the epic’s own account of how Shr
 
 **Maharishi Valmiki was a revered rishi (sage) and poet, traditionally recognized as the composer of the Sanskrit Ramayana and honoured as the Adi Kavi, or “first poet.”** [About Maharishi Valmiki](https://www.incredibleindia.gov.in/en/festivals-and-events/valmiki-jayanti).
 
-His Ramayana is traditionally called the **Adi Kavya**, the “first poem” or foundational epic poem. It has seven Kandas (books) and traditionally 24,000 shlokas (verses). Its narrative explores Shri Ram’s life, dharma and Hanumanji’s service.
+His Ramayana is traditionally called the **Adi Kavya**, the “first poem” or foundational epic poem. It has seven **Kandas (major sections)** and traditionally 24,000 shlokas (verses). In Valmiki Ramayana, each Kanda is divided into **sargas (chapters)**. Its narrative explores Shri Ram’s life, dharma and Hanumanji’s service.
 
 ### How the Ramayana came to be told
 
-The opening chapters describe a journey from a question, to poetic inspiration and divine insight, to a story shared through song.
+The opening sargas of Bala Kanda describe a journey from a question, to poetic inspiration and divine insight, to a story shared through song.
 
-![The epic’s sacred origin account in six steps: Valmiki asks who embodies virtue, courage and truth; Narada recounts Shri Ram’s life; compassion for a grieving bird finds expression in verse; Brahma blesses Valmiki with knowledge beyond what he witnessed; through meditation and yogic insight Valmiki perceives and narrates the story; Lava and Kusha learn the epic and sing it before Shri Ram.](../assets/images/ramayana-origin-and-transmission.png)
+![The epic’s sacred origin account in six steps: Valmiki asks who embodies virtue, courage and truth; Narada recounts Shri Ram’s life; compassion for a grieving bird finds expression in verse; Brahma blesses Valmiki with knowledge beyond what he witnessed; through meditation and yogic insight Valmiki perceives and narrates the story; Lava and Kusha learn the epic and sing it before Shri Ram.](../assets/images/ramayana-origin-and-transmission-v2.png)
 
 ### A question to Narada: who embodies these qualities?
 
-The epic’s own account begins with a question: Valmiki asks Narada whether there is a person who embodies virtue, courage, truthfulness and the other qualities of an ideal human being. Narada answers by recounting Shri Ram’s life in brief (Bala Kanda 1).
+The epic’s own account begins with a question: Valmiki asks Narada whether there is a person who embodies virtue, courage, truthfulness and the other qualities of an ideal human being. Narada answers by recounting Shri Ram’s life in brief (Bala Kanda, sarga 1).
 
 ### From grief to poetry
 
@@ -55,9 +55,9 @@ This passage explains the epic’s sacred account of Valmiki’s knowledge. Hist
 
 ### Passing the story on
 
-Valmiki composes the epic and teaches it to Lava and Kusha for recitation. They share it through song, and Shri Ram invites them to sing before him and his assembly ([Bala Kanda 4](https://sanskritdocuments.org/sites/valmikiramayan/baala/sarga4/balaroman4.htm)). Tradition remembers 24,000 shlokas. The historical study of how the text developed and was transmitted is a different inquiry from this sacred origin account.
+Valmiki composes the epic and teaches it to Lava and Kusha for recitation. They share it through song, and Shri Ram invites them to sing before him and his assembly ([Bala Kanda, sarga 4](https://sanskritdocuments.org/sites/valmikiramayan/baala/sarga4/balaroman4.htm)). Tradition remembers 24,000 shlokas. The historical study of how the text developed and was transmitted is a different inquiry from this sacred origin account.
 
-Textual references: Bala Kanda 1–4; Brahma’s assurance especially 1.2.31–35 and yogic insight 1.3.2–7, with numbering checked against the chosen edition. Sources: [Bala Kanda, sarga 2](https://sanskritdocuments.org/sites/valmikiramayan/baala/sarga2/balasans2.htm) and [Bala Kanda, sarga 3](https://sanskritdocuments.org/sites/valmikiramayan/baala/sarga3/balasans3.htm)
+Textual references: Bala Kanda, sargas 1–4; Brahma’s assurance especially 1.2.31–35 and yogic insight 1.3.2–7, with numbering checked against the chosen edition. Sources: [Bala Kanda, sarga 2](https://sanskritdocuments.org/sites/valmikiramayan/baala/sarga2/balasans2.htm) and [Bala Kanda, sarga 3](https://sanskritdocuments.org/sites/valmikiramayan/baala/sarga3/balasans3.htm)
 
 ## Ramcharitmanas (रामचरितमानस)
 
@@ -79,13 +79,13 @@ Chaupai is the principal narrative metre; doha is a couplet; soratha reverses th
 
 ## How does the story unfold? The seven Kandas
 
-A **Kanda** is a major book or section. Both Valmiki Ramayana and Ramcharitmanas have seven, giving us a map of Shri Ram’s story. Their episodes and emphasis differ, particularly in Uttara Kanda.
+Both Valmiki Ramayana and Ramcharitmanas follow a **seven-Kanda structure**, giving us a map of Shri Ram’s story. Their episodes and emphasis differ, particularly in Uttara Kanda.
 
-![Seven Kandas: Bala covers Shri Ram’s birth, childhood and marriage; Ayodhya his exile, Dasharatha’s death and Bharat’s devotion; Aranya forest life and Sita’s abduction; Kishkindha meeting Hanumanji and Sugriv and the search for Sita; Sundara Hanumanji’s journey to Lanka, meeting Sita and returning with news; Yuddha or Lanka the battle with Ravan and Sita’s rescue; Uttara later events and teachings, with differences between the tellings.](../assets/images/ramayana-seven-kandas-rows.png)
+![Seven Kandas: Bala covers Shri Ram’s birth, childhood and marriage; Ayodhya his exile, Dasharatha’s death and Bharat’s devotion; Aranya forest life and Sita’s abduction; Kishkindha meeting Hanumanji and Sugriv and the search for Sita; Sundara Hanumanji’s journey to Lanka, meeting Sita and returning with news; Yuddha or Lanka the battle with Ravan and Sita’s rescue; Uttara later events and teachings, with differences between the tellings.](../assets/images/ramayana-seven-kandas-rows-v2.png)
 
-The sixth book is called **Yuddha Kanda** in Valmiki Ramayana and **Lanka Kanda** in Ramcharitmanas. **Sundara Kanda** is especially useful for exploring the Chalisa: Hanumanji’s courage, discernment and service to Shri Ram come into focus.
+The sixth Kanda is called **Yuddha Kanda** in Valmiki Ramayana and **Lanka Kanda** in Ramcharitmanas. **Sundara Kanda** is especially useful for exploring the Chalisa: Hanumanji’s courage, discernment and service to Shri Ram come into focus.
 
-**A note on Uttara Kanda:** Both works traditionally have seven Kandas. In Valmiki Ramayana, Uttara Kanda is included in the received text and the critical edition, but its place in the earliest composition is debated; most textual scholars regard it as later than the central five books. Ramcharitmanas has its own established Uttara Kanda, with substantially different content.
+**A note on Uttara Kanda:** Both works traditionally have seven Kandas. In Valmiki Ramayana, Uttara Kanda is included in the received text and the critical edition, but its place in the earliest composition is debated; most textual scholars regard it as later than the central five Kandas. Ramcharitmanas has its own established Uttara Kanda, with substantially different content.
 
 <details>
 <summary>Read the seven-Kanda summaries as text</summary>
@@ -135,7 +135,7 @@ Choose one question to reflect on privately or discuss:
 <details>
 <summary>Sources for the seven-Kanda structure</summary>
 
-[Central Sanskrit University’s introduction to Sanskrit literature](https://www.sanskrit.nic.in/about_sanskrit.php) describes the Valmiki Ramayana’s traditional seven-Kanda structure. [Philip Lutgendorf, The Life of a Text, printed p. 13](https://publishing.cdlib.org/ucpressebooks/public/book/the-life-of-a-text-performing-the-ramcaritmanas-of-tulsidas.html) lists the seven books of Ramcharitmanas, including Lanka Kanda as its sixth book. A shared seven-part arrangement does not mean that the two works contain identical episodes. The [introduction to the Princeton translation of Uttara Kanda](https://api.pageplace.de/preview/DT0400.9781400884568_A28767195/preview-9781400884568_A28767195.pdf#page=97) discusses its later composition relative to the central five books of Valmiki Ramayana. Its inclusion in the received text is a separate question from whether it belonged to the epic’s earliest form.
+[Central Sanskrit University’s introduction to Sanskrit literature](https://www.sanskrit.nic.in/about_sanskrit.php) describes the Valmiki Ramayana’s traditional seven-Kanda structure. [Philip Lutgendorf, The Life of a Text, printed p. 13](https://publishing.cdlib.org/ucpressebooks/public/book/the-life-of-a-text-performing-the-ramcaritmanas-of-tulsidas.html) lists the seven Kandas of Ramcharitmanas, including Lanka Kanda as its sixth Kanda. A shared seven-part arrangement does not mean that the two works contain identical episodes. The [introduction to the Princeton translation of Uttara Kanda](https://api.pageplace.de/preview/DT0400.9781400884568_A28767195/preview-9781400884568_A28767195.pdf#page=97) discusses its later composition relative to the central five Kandas of Valmiki Ramayana. Its inclusion in the received text is a separate question from whether it belonged to the epic’s earliest form.
 
 </details>
 
@@ -151,7 +151,7 @@ Choose one question to reflect on privately or discuss:
 <details>
 <summary>Sources for the origin and transmission graphic</summary>
 
-The six-step graphic summarizes the sacred origin account in the Valmiki Ramayana’s opening chapters: [Bala Kanda 1 — Valmiki’s question and Narada’s account](https://sanskritdocuments.org/sites/valmikiramayan/baala/sarga1/balaroman1.htm), [Bala Kanda 2 — the bird episode and Brahma’s blessing](https://sanskritdocuments.org/sites/valmikiramayan/baala/sarga2/balasans2.htm), [Bala Kanda 3 — yogic insight and composition](https://sanskritdocuments.org/sites/valmikiramayan/baala/sarga3/balasans3.htm), and [Bala Kanda 4 — Lava and Kusha’s recitation](https://sanskritdocuments.org/sites/valmikiramayan/baala/sarga4/balaroman4.htm). It distinguishes the poetic inspiration at the river from the divine blessing and meditative insight that follow.
+The six-step graphic summarizes the sacred origin account in the opening sargas of the Valmiki Ramayana’s Bala Kanda: [Bala Kanda, sarga 1 — Valmiki’s question and Narada’s account](https://sanskritdocuments.org/sites/valmikiramayan/baala/sarga1/balaroman1.htm), [Bala Kanda, sarga 2 — the bird episode and Brahma’s blessing](https://sanskritdocuments.org/sites/valmikiramayan/baala/sarga2/balasans2.htm), [Bala Kanda, sarga 3 — yogic insight and composition](https://sanskritdocuments.org/sites/valmikiramayan/baala/sarga3/balasans3.htm), and [Bala Kanda, sarga 4 — Lava and Kusha’s recitation](https://sanskritdocuments.org/sites/valmikiramayan/baala/sarga4/balaroman4.htm). It distinguishes the poetic inspiration at the river from the divine blessing and meditative insight that follow.
 
 </details>
 

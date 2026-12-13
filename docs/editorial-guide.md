@@ -44,6 +44,14 @@ Use this lesson when the content calls for it. Do not manufacture uncertainty ar
 - Use descriptive clickable source names and passage references instead of displaying long URLs.
 - Retain attribution and third-party rights notices. The repository’s license does not automatically cover quoted translations or third-party images.
 
+## Terminology for scriptural divisions
+
+Use **Kanda** consistently for a major section of Valmiki Ramayana or Ramcharitmanas; define it on first use. Use **sarga** for a chapter within a Kanda of Valmiki Ramayana, and **shloka** for a verse. Ramcharitmanas uses forms including chaupais and dohas; do not impose the sarga division on it.
+
+Refer to the sixth Kanda as Yuddha Kanda in Valmiki Ramayana and Lanka Kanda in Ramcharitmanas. Keep this terminology consistent in prose, captions, alternative text and graphics. Use “Part” or “chapter” for this guide’s own chapters. Preserve published source titles as written.
+
+When referring to sargas 1–4 of Bala Kanda, write “Bala Kanda, sargas 1–4” so the numbers cannot be mistaken for Kanda numbers.
+
 ## Tone and presentation
 
 Use consistent, respectful names such as Shri Ram and Hanumanji. Explain Sanskrit and Awadhi vocabulary in plain English before relying on it. Present transliteration, original script and meaning where their distinction helps the reader.
