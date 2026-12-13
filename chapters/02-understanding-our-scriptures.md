@@ -11,7 +11,30 @@ There are many other Ramayana tellings across languages and traditions. This gui
 
 ## Valmiki Ramayana (वाल्मीकि रामायण)
 
-Attributed to Maharishi Valmiki, this foundational Sanskrit epic is traditionally called the Adi Kavya. It has seven Kandas and traditionally 24,000 shlokas. Its narrative explores Shri Ram’s life, dharma and Hanuman’s service.
+**Maharishi Valmiki was a revered rishi (sage) and poet, traditionally recognized as the composer of the Sanskrit Ramayana and honoured as the Adi Kavi, or “first poet.”** [About Maharishi Valmiki](https://www.incredibleindia.gov.in/en/festivals-and-events/valmiki-jayanti).
+
+His Ramayana is traditionally called the **Adi Kavya**, the “first poem” or foundational epic poem. It has seven Kandas (books) and traditionally 24,000 shlokas (verses). Its narrative explores Shri Ram’s life, dharma (right conduct and responsibility) and Hanumanji’s service.
+
+### What does Itihasa mean?
+
+The **Valmiki Ramayana** and **Mahabharata**, traditionally attributed to Maharishi Vyasa, are Hindu tradition’s **two great Itihasas (इतिहास)**—sacred epic histories.
+
+The word **Itihasa** is commonly explained through the Sanskrit expression **iti ha asa**:
+
+- **Iti:** thus, or in this way.
+- **Ha:** indeed.
+- **Asa:** it was.
+
+Together: **“Thus indeed it happened”**—or, more conversationally, **“That’s how it happened.”**
+
+This name expresses how the tradition receives these accounts: as narratives of the past through which questions of duty, relationships, choices and spiritual life are explored. For a reader today, this invites both understanding the events as narrated and asking what the choices within them can teach us.
+
+<details>
+<summary>Source: the two Itihasas and the meaning of the word</summary>
+
+The introduction to [Tirumala Tirupati Devasthanams’ Mahabharata, Adi Parva, volume 1, p. 14](https://ebooks.tirumala.org/downloads/tirumala_adiparvam-i.pdf#page=14) explains the expression *iti ha asa* and identifies the Ramayana and Mahabharata as the pair in this traditional literary category. “Two great Itihasas” refers to this familiar classification; the word *itihasa* also has broader uses for accounts of the past.
+
+</details>
 
 ### A question to Narada: who embodies these qualities?
 
