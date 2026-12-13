@@ -1,8 +1,10 @@
 # Part 2 — Understanding our scriptures
 
-## Two tellings we will explore
+## Why do we sometimes hear different versions of Shri Ram’s story?
 
-You may hear the names **Valmiki Ramayana** and **Ramcharitmanas** used when people talk about Shri Ram’s story. They are two distinct works, composed in different languages and with different ways of telling the narrative.
+Perhaps you have heard an episode from family, watched it on screen, or encountered it while exploring the Hanuman Chalisa—and then heard it told differently elsewhere. Where do these accounts come from?
+
+Two names you will often encounter are **Valmiki Ramayana** and **Ramcharitmanas**. They are distinct works, composed in different languages and with different ways of telling Shri Ram’s story. Understanding who composed them, what each emphasizes and how their stories were passed on helps us recognize the sources behind the Chalisa’s references.
 
 - **Valmiki Ramayana:** the Sanskrit epic attributed to Maharishi Valmiki.
 - **Ramcharitmanas:** Goswami Tulsidas’s devotional retelling in Awadhi, a North Indian language, composed in the 16th century CE.
