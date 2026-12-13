@@ -51,7 +51,7 @@ Tradition places Shri Ram in Treta Yuga, but traditional texts differ on which M
 
 The timeline above shows our present position; it does not assign the Ramayana exclusively to the Treta shown. This difference exists within traditional chronology itself and is separate from the unresolved disagreement between Puranic timescales and modern astronomical dating proposals.
 
-Sources: Brahmanda Purana — [https://www.wisdomlib.org/hinduism/book/the-brahmanda-purana/d/doc362894.html](https://www.wisdomlib.org/hinduism/book/the-brahmanda-purana/d/doc362894.html) ; Adhyatma Ramayana — [https://estudantedavedanta.net/The%20adhyatma%20ramayana.pdf#page=129](https://estudantedavedanta.net/The%20adhyatma%20ramayana.pdf#page=129)
+Sources: [Brahmanda Purana, Upodghata-pada 37.30](https://www.wisdomlib.org/hinduism/book/the-brahmanda-purana/d/doc362894.html); [Adhyatma Ramayana, Sundara Kanda 48–49 (PDF, printed p. 116)](https://estudantedavedanta.net/The%20adhyatma%20ramayana.pdf#page=129)
 
 ### Optional reference: projecting the current cycle onto calendar dates
 
@@ -68,7 +68,7 @@ The durations above describe the length of each yuga. Assigning calendar ranges 
 | Kali | 1,200 | 432,000 | Begins 3102 BCE; ongoing |
 | Mahayuga (total) | 12,000 | 4,320,000 | One complete four-yuga cycle |
 
-Scriptural sources: Bhagavata Purana 3.11.18–20 and Vishnu Purana, Book I, chapter 3. The divine-to-human conversion is explained in these textual traditions. Sources: [https://vedabase.io/en/library/sb/3/11/19/](https://vedabase.io/en/library/sb/3/11/19/) and [https://www.wisdomlib.org/hinduism/book/vishnu-purana-wilson/d/doc115938.html](https://www.wisdomlib.org/hinduism/book/vishnu-purana-wilson/d/doc115938.html)
+Scriptural sources: Bhagavata Purana 3.11.18–20 and Vishnu Purana, Book I, chapter 3. The divine-to-human conversion is explained in these textual traditions. Sources: [Bhagavata Purana 3.11.19](https://vedabase.io/en/library/sb/3/11/19/) and [Vishnu Purana, Book I, chapter 3](https://www.wisdomlib.org/hinduism/book/vishnu-purana-wilson/d/doc115938.html)
 
 Calendar ranges above are approximate arithmetic projections using the conventional Kali-era epoch of 3102 BCE, not dates independently established by archaeology. They illustrate one current-cycle reckoning; assigning Ram to a particular Treta within the larger cycle of repeated yugas is a further traditional question.
 
