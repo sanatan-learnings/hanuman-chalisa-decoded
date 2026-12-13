@@ -72,7 +72,14 @@ That lets us distinguish **the story told about the prayer** from **the prayer�
 
 ## Bringing it back to the Chalisa
 
-The second opening doha asks Hanumanji for **strength, discernment and learning**, and for relief from suffering and harmful tendencies. Its voice is humble: the devotee begins by asking for help.
+The second opening doha begins with a humble request for help:
+
+> बुद्धिहीन तनु जानिके, सुमिरौं पवन-कुमार।  
+> बल बुधि बिद्या देहु मोहिं, हरहु कलेस बिकार॥
+
+**In plain English:** Recognizing the limits of my own understanding, I remember Hanumanji, the son of Vayu. Grant me strength, discernment and learning; relieve my suffering and help me overcome harmful tendencies.
+
+The devotee begins by acknowledging what they need to learn and asking for guidance.
 
 Near the end, chaupai 40 names Tulsidas:
 
