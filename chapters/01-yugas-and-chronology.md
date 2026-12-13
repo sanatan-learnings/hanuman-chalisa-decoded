@@ -1,5 +1,16 @@
 # Part 1 — Setting the context: Yugas and Ramayana chronology
 
+## Two approaches to the Ramayana timeline
+
+“When did the Ramayana happen?” brings us to two different ways of thinking about time: **traditional Puranic chronology** and **modern astronomical dating proposals**. This chapter explores both, including the sources, assumptions and reasoning behind them.
+
+- **Puranic chronology** places Shri Ram’s story in Treta Yuga, within repeating cycles of yugas and Mahayugas. We begin with this traditional framework to understand its vast timescales and the differing placements found in traditional texts.
+- **Modern astronomical dating** examines descriptions of celestial positions, seasons and events in the Ramayana to propose calendar dates. Researchers interpret these clues differently and arrive at competing timelines. Here, “modern” refers to these research approaches, rather than one agreed modern tradition.
+
+We will explain each approach on its own terms, share the different lines of thought, and make clear which framework each timeline or graphic represents. **The Puranic timescales and modern dating proposals have not been reconciled into one consistent chronology.** The proposed calendar dates should be read as attributed interpretations, not established historical dates.
+
+These questions provide background for understanding the world of the Hanuman Chalisa, while keeping Shri Ram and Hanumanji’s devotion at the heart of our exploration.
+
 ### The four Yugas
 
 Hindu cosmology describes four Yugas: Satya (Krita), Treta, Dvapara and Kali.
