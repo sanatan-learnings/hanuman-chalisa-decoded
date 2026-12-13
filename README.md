@@ -50,7 +50,7 @@ Bring the learning into conversation through Hanumanji.ai activities, group disc
 
 ## Feedback
 
-Share questions, suggested corrections and source references in [GitHub Issues](https://github.com/sanatan-learnings/hanuman-chalisa-decoded/issues). Please identify the chapter and passage. Contributions can be proposed through a pull request.
+Share questions, suggested corrections and source references in [GitHub Issues](https://github.com/sanatan-learnings/hanuman-chalisa-decoded/issues). Please identify the chapter and passage. Contributions can be proposed through a pull request. See the [editorial guide](docs/editorial-guide.md) for our chapter structure and approach.
 
 ## License
 

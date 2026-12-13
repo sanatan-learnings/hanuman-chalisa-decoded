@@ -1,0 +1,64 @@
+# Editorial guide
+
+This guide describes how to develop *Hanuman Chalisa Decoded — Ancient Wisdom for Modern Life*. [Part 1](../chapters/01-yugas-and-chronology.md) is the working example of the reading experience we want.
+
+## Purpose and audience
+
+Help Gen Z readers understand the Hanuman Chalisa’s words, stories, scriptural background and relevance to their lives. Welcome readers who already recite it and those encountering it for the first time.
+
+Keep Hanumanji’s devotion to Shri Ram at the heart of the guide. Personal reflection grows from the text and its devotional setting. Explain how learning can inform everyday choices while preserving the meaning of bhakti, seva and samarpan.
+
+Write to readers with respect: use clear language, concrete examples and honest questions. Avoid forced slang, stereotypes about young people and an assumed level of religious knowledge.
+
+## The chapter reading flow
+
+Use the following sequence as a flexible editorial pattern. Adapt its length and headings to the subject. Do not add a debate, graphic or activity just to fill a slot.
+
+1. **Start with a question.** Open with something a reader might actually wonder. Explain what the chapter will help them understand.
+2. **Answer “How does this connect with me?”** Make the relevance concrete: understanding one’s roots, navigating disagreement, using strength responsibly, finding purpose or practising devotion. Choose connections supported by the chapter’s subject.
+3. **Build understanding step by step.** Establish context before detail. Define unfamiliar terms at first use, and make the relationship between ideas clear. Use short sections that answer one question at a time.
+4. **Use graphics where they clarify.** A visual should explain a sequence, relationship or comparison. Place it beside the relevant explanation, provide useful alternative text and preserve readable labels. Remove tables or paragraphs that merely repeat it, while retaining unique context and sources.
+5. **Acknowledge interpretations and open questions where relevant.** Distinguish what a text says, how a tradition understands it, what a researcher proposes and what historical evidence supports. State a material limitation clearly; avoid repeating the same qualification throughout the chapter.
+6. **Return to the Chalisa and Ram bhakti.** Connect the background to a relevant verse or theme. Explain the verse in plain language and identify its source. Distinguish a contemporary application from the verse’s literal meaning.
+7. **Invite reflection and a small action.** Offer a few open questions, including a personal connection, and a manageable action where appropriate. Allow readers to reflect privately or discuss; do not prescribe an emotional or devotional response.
+8. **Offer deeper exploration.** Keep detailed references, attribution notes and optional technical material in expandable sections at the end. Keep an essential explanation or qualification visible beside the claim or graphic it affects.
+
+## Learning to live with ambiguity
+
+Part 1 models an important lesson: thoughtful people can disagree, and some questions remain unresolved. It is okay to say “I do not know yet,” continue investigating and revise one’s understanding.
+
+Accepting uncertainty does not make every claim equally supported. Explain the available evidence and its limits. Readers can leave a chronology question open while exploring the larger question: “What can Hanumanji teach me about how to live?”
+
+Use this lesson when the content calls for it. Do not manufacture uncertainty around a clear textual statement.
+
+## Sources and attribution
+
+- Prefer the relevant scripture and the researcher’s own publication or statement. Name the work and give the Kanda, sarga, verse or page when available; numbering can vary by edition.
+- Verify passages and factual claims before presenting them as checked. Clearly label an attribution known only through another author’s comparative account.
+- Distinguish sacred origin accounts, devotional biographies, later retellings, modern research proposals and historical textual scholarship.
+- Avoid implying that there are only two Ramayanas. When focusing on Valmiki Ramayana and Ramcharitmanas, explain that these are the two tellings emphasized in this guide.
+- Use descriptive clickable source names and passage references instead of displaying long URLs.
+- Retain attribution and third-party rights notices. The repository’s license does not automatically cover quoted translations or third-party images.
+
+## Tone and presentation
+
+Use consistent, respectful names such as Shri Ram and Hanumanji. Explain Sanskrit and Awadhi vocabulary in plain English before relying on it. Present transliteration, original script and meaning where their distinction helps the reader.
+
+Use reader-facing prose in chapters. Put editorial instructions in this document, rather than leaving phrases such as “should be attributed” or “develop this later” inside an explanation. Mark unfinished chapter material clearly.
+
+Preserve useful intellectual depth. Make optional detail easy to reach without requiring every reader to work through it.
+
+## Review before sharing
+
+Read the chapter as someone new to the subject:
+
+- Is the opening question clear, and does the chapter answer it?
+- Can the reader explain why this matters to them?
+- Are unfamiliar terms defined and ideas introduced in a logical order?
+- Are textual claims, interpretations and applications distinguishable?
+- Does the chapter return naturally to the Chalisa and devotion?
+- Are reflection questions open and any proposed action practical?
+- Do source links, chapter navigation, graphics and expandable sections work?
+- Have repeated explanations been trimmed without losing unique information?
+
+Apply these checks in proportion to the change. Keep the agreed structure and the editorial guide aligned as the project evolves.
