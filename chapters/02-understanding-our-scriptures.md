@@ -85,6 +85,8 @@ A **Kanda** is a major book or section. Both Valmiki Ramayana and Ramcharitmanas
 
 The sixth book is called **Yuddha Kanda** in Valmiki Ramayana and **Lanka Kanda** in Ramcharitmanas. **Sundara Kanda** is especially useful for exploring the Chalisa: Hanumanji’s courage, discernment and service to Shri Ram come into focus.
 
+**A note on Uttara Kanda:** Both works traditionally have seven Kandas. In Valmiki Ramayana, Uttara Kanda is included in the received text and the critical edition, but its place in the earliest composition is debated; most textual scholars regard it as later than the central five books. Ramcharitmanas has its own established Uttara Kanda, with substantially different content.
+
 <details>
 <summary>Read the seven-Kanda summaries as text</summary>
 
@@ -133,7 +135,7 @@ Choose one question to reflect on privately or discuss:
 <details>
 <summary>Sources for the seven-Kanda structure</summary>
 
-[Central Sanskrit University’s introduction to Sanskrit literature](https://www.sanskrit.nic.in/about_sanskrit.php) describes the Valmiki Ramayana’s traditional seven-Kanda structure. [Philip Lutgendorf, The Life of a Text, printed p. 13](https://publishing.cdlib.org/ucpressebooks/public/book/the-life-of-a-text-performing-the-ramcaritmanas-of-tulsidas.html) lists the seven books of Ramcharitmanas, including Lanka Kanda as its sixth book. A shared seven-part arrangement does not mean that the two works contain identical episodes.
+[Central Sanskrit University’s introduction to Sanskrit literature](https://www.sanskrit.nic.in/about_sanskrit.php) describes the Valmiki Ramayana’s traditional seven-Kanda structure. [Philip Lutgendorf, The Life of a Text, printed p. 13](https://publishing.cdlib.org/ucpressebooks/public/book/the-life-of-a-text-performing-the-ramcaritmanas-of-tulsidas.html) lists the seven books of Ramcharitmanas, including Lanka Kanda as its sixth book. A shared seven-part arrangement does not mean that the two works contain identical episodes. The [introduction to the Princeton translation of Uttara Kanda](https://api.pageplace.de/preview/DT0400.9781400884568_A28767195/preview-9781400884568_A28767195.pdf#page=97) discusses its later composition relative to the central five books of Valmiki Ramayana. Its inclusion in the received text is a separate question from whether it belonged to the epic’s earliest form.
 
 </details>
 
