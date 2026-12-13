@@ -6,8 +6,9 @@ Perhaps you have heard an episode from family, watched it on screen, or encounte
 
 Two names you will often encounter are **Valmiki Ramayana** and **Ramcharitmanas**. They are distinct works, composed in different languages and with different ways of telling Shri Ram’s story. Understanding who composed them, what each emphasizes and how their stories were passed on helps us recognize the sources behind the Chalisa’s references.
 
-- **Valmiki Ramayana:** the Sanskrit epic attributed to Maharishi Valmiki.
-- **Ramcharitmanas:** Goswami Tulsidas’s devotional retelling in Awadhi, a North Indian language, composed in the 16th century CE.
+![Two tellings of Shri Ram’s story: Valmiki Ramayana, attributed to Maharishi Valmiki, is in Sanskrit and explores Shri Ram’s life, dharma and Hanumanji’s service. Ramcharitmanas, by Goswami Tulsidas, retells the story in Awadhi with an emphasis on devotion and grace. The Hanuman Chalisa is a separate hymn traditionally attributed to Tulsidas.](../assets/images/ramayana-two-tellings.png)
+
+Awadhi is a North Indian language; Tulsidas composed the Ramcharitmanas in the 16th century CE.
 
 There are many other Ramayana tellings across languages and traditions. This guide focuses on these two because they help us understand the stories, characters and Ram bhakti behind the Hanuman Chalisa. Knowing which work an account comes from also helps explain why familiar episodes sometimes differ.
 
@@ -22,6 +23,12 @@ With that context, we begin with Valmiki and the epic’s own account of how Shr
 **Maharishi Valmiki was a revered rishi (sage) and poet, traditionally recognized as the composer of the Sanskrit Ramayana and honoured as the Adi Kavi, or “first poet.”** [About Maharishi Valmiki](https://www.incredibleindia.gov.in/en/festivals-and-events/valmiki-jayanti).
 
 His Ramayana is traditionally called the **Adi Kavya**, the “first poem” or foundational epic poem. It has seven Kandas (books) and traditionally 24,000 shlokas (verses). Its narrative explores Shri Ram’s life, dharma and Hanumanji’s service.
+
+### How the Ramayana came to be told
+
+The opening chapters describe a journey from a question, to poetic inspiration and divine insight, to a story shared through song.
+
+![The epic’s sacred origin account in six steps: Valmiki asks who embodies virtue, courage and truth; Narada recounts Shri Ram’s life; compassion for a grieving bird finds expression in verse; Brahma blesses Valmiki with knowledge beyond what he witnessed; through meditation and yogic insight Valmiki perceives and narrates the story; Lava and Kusha learn the epic and sing it before Shri Ram.](../assets/images/ramayana-origin-and-transmission.png)
 
 ### A question to Narada: who embodies these qualities?
 
@@ -48,7 +55,7 @@ This passage explains the epic’s sacred account of Valmiki’s knowledge. Hist
 
 ### Passing the story on
 
-Valmiki composes the epic and teaches it to Lava and Kusha for recitation (Bala Kanda 4). Tradition remembers 24,000 shlokas. The historical study of how the text developed and was transmitted is a different inquiry from this sacred origin account.
+Valmiki composes the epic and teaches it to Lava and Kusha for recitation. They share it through song, and Shri Ram invites them to sing before him and his assembly ([Bala Kanda 4](https://sanskritdocuments.org/sites/valmikiramayan/baala/sarga4/balaroman4.htm)). Tradition remembers 24,000 shlokas. The historical study of how the text developed and was transmitted is a different inquiry from this sacred origin account.
 
 Textual references: Bala Kanda 1–4; Brahma’s assurance especially 1.2.31–35 and yogic insight 1.3.2–7, with numbering checked against the chosen edition. Sources: [Bala Kanda, sarga 2](https://sanskritdocuments.org/sites/valmikiramayan/baala/sarga2/balasans2.htm) and [Bala Kanda, sarga 3](https://sanskritdocuments.org/sites/valmikiramayan/baala/sarga3/balasans3.htm)
 
@@ -65,6 +72,13 @@ Verse count: one commonly circulated enumeration gives 10,902 poetic units: 9,38
 Chaupai is the principal narrative metre; doha is a couplet; soratha reverses the doha’s metrical pattern; chhand denotes other metrical forms; shloka is a Sanskrit verse form. The Chalisa, traditionally attributed to Tulsidas, uses 40 chaupais and three dohas.
 
 ## Sources and deeper exploration
+
+<details>
+<summary>Sources for the origin and transmission graphic</summary>
+
+The six-step graphic summarizes the sacred origin account in the Valmiki Ramayana’s opening chapters: [Bala Kanda 1 — Valmiki’s question and Narada’s account](https://sanskritdocuments.org/sites/valmikiramayan/baala/sarga1/balaroman1.htm), [Bala Kanda 2 — the bird episode and Brahma’s blessing](https://sanskritdocuments.org/sites/valmikiramayan/baala/sarga2/balasans2.htm), [Bala Kanda 3 — yogic insight and composition](https://sanskritdocuments.org/sites/valmikiramayan/baala/sarga3/balasans3.htm), and [Bala Kanda 4 — Lava and Kusha’s recitation](https://sanskritdocuments.org/sites/valmikiramayan/baala/sarga4/balaroman4.htm). It distinguishes the poetic inspiration at the river from the divine blessing and meditative insight that follow.
+
+</details>
 
 <details>
 <summary>Source: the two Itihasas and the meaning of the word</summary>
