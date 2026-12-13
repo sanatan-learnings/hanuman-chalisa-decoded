@@ -131,6 +131,13 @@ Choose one question to reflect on privately or discuss:
 ## Sources and Further Reading
 
 <details>
+<summary>Sources for the seven-Kanda structure</summary>
+
+[Central Sanskrit University’s introduction to Sanskrit literature](https://www.sanskrit.nic.in/about_sanskrit.php) describes the Valmiki Ramayana’s traditional seven-Kanda structure. [Philip Lutgendorf, The Life of a Text, printed p. 13](https://publishing.cdlib.org/ucpressebooks/public/book/the-life-of-a-text-performing-the-ramcaritmanas-of-tulsidas.html) lists the seven books of Ramcharitmanas, including Lanka Kanda as its sixth book. A shared seven-part arrangement does not mean that the two works contain identical episodes.
+
+</details>
+
+<details>
 <summary>Tulsidas’s inspiration: his own words and later devotional accounts</summary>
 
 - **His stated purpose:** [Ramcharitmanas, Bala Kanda, opening shloka 7](https://www.ramcharit.in/%E0%A4%A8%E0%A4%BE%E0%A4%A8%E0%A4%BE%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%A8%E0%A4%BF%E0%A4%97%E0%A4%AE%E0%A4%BE%E0%A4%97%E0%A4%AE%E0%A4%B8%E0%A4%AE%E0%A5%8D%E0%A4%AE%E0%A4%A4%E0%A4%82/) expresses inner joy and acknowledges earlier sacred sources. [A university-hosted discussion of the prologue](https://mdu.ac.in/UpFiles/UpPdfFiles/2020/Mar/Ch-1.pdf#page=5) explores this relationship between inherited tradition and personal expression.
