@@ -55,19 +55,22 @@ The timeline above shows our present position; it does not assign the Ramayana e
 
 Sources: [Brahmanda Purana, Upodghata-pada 37.30](https://www.wisdomlib.org/hinduism/book/the-brahmanda-purana/d/doc362894.html); [Adhyatma Ramayana, Sundara Kanda 48–49 (PDF, printed p. 116)](https://estudantedavedanta.net/The%20adhyatma%20ramayana.pdf#page=129)
 
-## The chronology contradiction—address it openly
+## Why do the timelines differ?
 
-If Satya Yuga lasts 1,728,000 years, it does not follow that it happened 1,728,000 years ago. Treta and Dvapara follow it before Kali begins. In a literal current-cycle model, even the end of Treta precedes the whole 864,000-year Dvapara plus the elapsed Kali years—roughly 869,000 years before the present. That cannot simultaneously be the same literal calendar chronology as a Ramayana placed around 7,000, 12,000 or 14,000 years ago.
+The Puranic framework and modern astronomical reconstructions approach the dating question differently:
 
-Astronomical reconstructions use selected textual descriptions of skies, seasons and events to propose calendar dates. They do not automatically establish a new duration for Treta Yuga. A proponent must separately explain how their dates relate to Puranic cosmology. Merely converting divine years to human years does not remove the discrepancy, since the standard large totals already include that conversion.
+- **Puranic chronology starts with the yuga cycle.** Using the traditional durations, even the end of Treta in our current cycle falls roughly 869,000 years before the present: the full 864,000 years of Dvapara, followed by the elapsed portion of Kali. Placing Shri Ram in an earlier Mahayuga would move the events further back.
+- **Modern astronomical reconstructions start with celestial descriptions in the Ramayana.** Researchers interpret these passages and look for matching skies to propose calendar dates. The proposals discussed below place the events roughly 7,000–14,000 years ago, with different researchers reaching different conclusions.
 
-For the session: “Tradition places Shri Ram in Treta Yuga. Puranic cosmology and modern astronomical dating proposals use different assumptions. We can explain both respectfully, while acknowledging that they have not been demonstrated to form one consistent timeline.” Ram belongs to Treta, not Dvapara. Astronomical dating is a group of competing modern proposals, not one agreed ‘astronomical tradition.’
+**These are substantially different timelines, and they remain unreconciled.** Converting divine years into human years does not close the gap; that conversion is already included in the Puranic durations above. An astronomical proposal also does not, by itself, redefine the length of a yuga.
 
-## Modern astronomical dating and the date of the text
+We can explore the reasoning behind both approaches while recognizing that no calendar date for the events has been historically established. The graphic below introduces the modern proposals and the researchers associated with them.
 
-Hindu tradition places Shri Ram in Treta Yuga, the second of the four yugas. There is no historically established calendar year for the events. One widely publicized astronomical reconstruction proposes Shri Ram’s birth around 5114 BCE (roughly 7,100 years ago), but this is a disputed interpretation, not a verified date. Other reconstructions propose very different dates, and traditional Puranic yuga chronology operates on much longer timescales.
+### Dating the events and dating the texts are separate questions
 
-The composition of the Sanskrit Valmiki Ramayana is a separate question: scholars generally place its early textual layers in the first millennium BCE, with additions over subsequent centuries. Tulsidas composed the Awadhi Ramcharitmanas in the 16th century CE. Neither composition date establishes the date of the events.
+“When did Shri Ram live?” asks about the events narrated in the Ramayana. “When was the Ramayana composed?” asks about the text’s composition and transmission. A date proposed for one does not establish the other.
+
+Historical studies generally place early layers of the Sanskrit Valmiki Ramayana in the first millennium BCE, with additions over subsequent centuries. Tulsidas composed the Awadhi Ramcharitmanas in the 16th century CE. These are dates associated with the texts, rather than dates for Shri Ram’s life.
 
 ## Researchers, interpreters and public conversations
 
