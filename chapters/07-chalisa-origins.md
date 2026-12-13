@@ -2,7 +2,7 @@
 
 > Outline — the origin and structure section is still to be developed.
 
-Explore why Tulsidas composed the hymn, its Awadhi language, the traditional Akbar imprisonment story (not established historical fact), and the two opening dohas, forty chaupais and closing doha.
+[Part 6](06-goswami-tulsidas.md) explores Tulsidas’s devotion and the Akbar imprisonment tradition, including the different accounts of forty days. This part will examine the Chalisa’s Awadhi language, its name and the significance of forty chaupais, and how the two opening dohas, forty chaupais and closing doha shape the reader’s journey.
 
 ---
 
