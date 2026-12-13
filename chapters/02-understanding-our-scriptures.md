@@ -56,6 +56,8 @@ Discussion: What moves us to tell a story—curiosity, compassion, a teacher’s
 
 Goswami Tulsidas composed this Awadhi devotional retelling in the 16th century CE. It is not a literal translation of Valmiki’s epic; it emphasizes bhakti, grace and Shri Ram’s divinity. Awadhi made the narrative accessible to a wider audience.
 
+A poet-saint devoted to Shri Ram, Tulsidas also composed **Vinaya Patrika, Kavitavali, Gitavali and Dohavali**; the widely recited **Hanuman Chalisa** is traditionally attributed to him.
+
 Verse count: one commonly circulated enumeration gives 10,902 poetic units: 9,388 chaupais, 1,172 dohas, 87 sorathas, 208 chhands and 47 shlokas. This breakdown is edition- and counting-dependent and should be verified against the edition used in the session, not treated as a universal exact total.
 
 Chaupai is the principal narrative metre; doha is a couplet; soratha reverses the doha’s metrical pattern; chhand denotes other metrical forms; shloka is a Sanskrit verse form. The Chalisa, traditionally attributed to Tulsidas, uses 40 chaupais and three dohas.
@@ -68,6 +70,13 @@ Chaupai is the principal narrative metre; doha is a couplet; soratha reverses th
 The introduction to [Tirumala Tirupati Devasthanams’ Mahabharata, Adi Parva, volume 1, p. 14](https://ebooks.tirumala.org/downloads/tirumala_adiparvam-i.pdf#page=14) explains the expression *iti ha asa* and identifies the Ramayana and Mahabharata as the pair in this traditional literary category. “Two great Itihasas” refers to this familiar classification; the word *itihasa* also has broader uses for accounts of the past.
 
 The traditional breakdown is *iti* (“thus”), *ha* (“indeed”) and *asa* (“it was”).
+
+</details>
+
+<details>
+<summary>Further reading: Tulsidas’s devotional works</summary>
+
+[The Metrical Style of Tulsidas](https://hasp.ub.uni-heidelberg.de/catalog/view/387/552/84777#page=2) discusses his verse forms and works, including Kavitavali, Gitavali and Vinaya Patrika. [Tulsidas: life and works](https://en.wikipedia.org/wiki/Tulsidas) provides an overview, including Dohavali and the traditional attribution of the Hanuman Chalisa.
 
 </details>
 
