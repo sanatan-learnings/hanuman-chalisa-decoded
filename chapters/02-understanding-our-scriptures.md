@@ -81,7 +81,7 @@ Chaupai is the principal narrative metre; doha is a couplet; soratha reverses th
 
 A **Kanda** is a major book or section. Both Valmiki Ramayana and Ramcharitmanas have seven, giving us a map of Shri Ram’s story. Their episodes and emphasis differ, particularly in Uttara Kanda.
 
-![Seven Kandas: Bala covers Shri Ram’s birth, childhood and marriage; Ayodhya his exile, Dasharatha’s death and Bharat’s devotion; Aranya forest life and Sita’s abduction; Kishkindha meeting Hanumanji and Sugriv and the search for Sita; Sundara Hanumanji’s journey to Lanka, meeting Sita and returning with news; Yuddha or Lanka the battle with Ravan and Sita’s rescue; Uttara later events and teachings, with differences between the tellings.](../assets/images/ramayana-seven-kandas.png)
+![Seven Kandas: Bala covers Shri Ram’s birth, childhood and marriage; Ayodhya his exile, Dasharatha’s death and Bharat’s devotion; Aranya forest life and Sita’s abduction; Kishkindha meeting Hanumanji and Sugriv and the search for Sita; Sundara Hanumanji’s journey to Lanka, meeting Sita and returning with news; Yuddha or Lanka the battle with Ravan and Sita’s rescue; Uttara later events and teachings, with differences between the tellings.](../assets/images/ramayana-seven-kandas-rows.png)
 
 The sixth book is called **Yuddha Kanda** in Valmiki Ramayana and **Lanka Kanda** in Ramcharitmanas. **Sundara Kanda** is especially useful for exploring the Chalisa: Hanumanji’s courage, discernment and service to Shri Ram come into focus.
 
