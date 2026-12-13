@@ -47,7 +47,7 @@ Sources: Brahmanda Purana — [https://www.wisdomlib.org/hinduism/book/the-brahm
 
 Sources: Bhagavata Purana 3.11.18–20; Vishnu Purana I.3. Linked sources and traditional calendar ranges appear in the comparison below.
 
-Tradition places Shri Ram’s story in Treta Yuga and Shri Krishna’s story in Dvapara Yuga. Traditional Puranic chronology describes these ages on a vast cosmic timescale. Modern astronomical dating proposals interpret celestial descriptions in the Ramayana to suggest much more recent calendar dates, such as roughly 7,000 or 14,000 years ago. These proposals differ from one another and have not been reconciled with the traditional Puranic timeline. We will present both approaches, explain their different assumptions and acknowledge the unresolved contradiction; none of these proposed dates is an established historical date for the events.
+In Puranic tradition, Shri Ram’s story takes place in Treta Yuga. Understanding this timeline begins with the four yugas and their repeating cycles. Modern astronomical dating proposals interpret celestial descriptions in the Ramayana to suggest much more recent calendar dates, such as roughly 7,000 or 14,000 years ago. These proposals differ from one another and have not been reconciled with the traditional Puranic timeline. We will present both approaches, explain their different assumptions and acknowledge the unresolved contradiction; none of these proposed dates is an established historical date for the events.
 
 ## 1. When did the Ramayana happen?
 
