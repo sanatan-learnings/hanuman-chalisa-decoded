@@ -9,32 +9,17 @@ You may hear the names **Valmiki Ramayana** and **Ramcharitmanas** used when peo
 
 There are many other Ramayana tellings across languages and traditions. This guide focuses on these two because they help us understand the stories, characters and Ram bhakti behind the Hanuman Chalisa. Knowing which work an account comes from also helps explain why familiar episodes sometimes differ.
 
+Before we meet its poet, it helps to understand the place of the Valmiki Ramayana in Hindu tradition. Together with the **Mahabharata**, it forms the **two great Itihasas (इतिहास)**, or sacred epic histories. The Ramayana is attributed to **Maharishi Valmiki**; the Mahabharata to **Maharishi Vyasa**.
+
+**Itihasa** is commonly explained as *iti ha asa*: **“Thus indeed it happened,”** or **“That’s how it happened.”** The name expresses the tradition’s understanding of these works as accounts of the past that also explore dharma—right conduct and responsibility—through people’s choices and their consequences.
+
+With that context, we begin with Valmiki and the epic’s own account of how Shri Ram’s story came to be told.
+
 ## Valmiki Ramayana (वाल्मीकि रामायण)
 
 **Maharishi Valmiki was a revered rishi (sage) and poet, traditionally recognized as the composer of the Sanskrit Ramayana and honoured as the Adi Kavi, or “first poet.”** [About Maharishi Valmiki](https://www.incredibleindia.gov.in/en/festivals-and-events/valmiki-jayanti).
 
-His Ramayana is traditionally called the **Adi Kavya**, the “first poem” or foundational epic poem. It has seven Kandas (books) and traditionally 24,000 shlokas (verses). Its narrative explores Shri Ram’s life, dharma (right conduct and responsibility) and Hanumanji’s service.
-
-### What does Itihasa mean?
-
-The **Valmiki Ramayana** and **Mahabharata**, traditionally attributed to Maharishi Vyasa, are Hindu tradition’s **two great Itihasas (इतिहास)**—sacred epic histories.
-
-The word **Itihasa** is commonly explained through the Sanskrit expression **iti ha asa**:
-
-- **Iti:** thus, or in this way.
-- **Ha:** indeed.
-- **Asa:** it was.
-
-Together: **“Thus indeed it happened”**—or, more conversationally, **“That’s how it happened.”**
-
-This name expresses how the tradition receives these accounts: as narratives of the past through which questions of duty, relationships, choices and spiritual life are explored. For a reader today, this invites both understanding the events as narrated and asking what the choices within them can teach us.
-
-<details>
-<summary>Source: the two Itihasas and the meaning of the word</summary>
-
-The introduction to [Tirumala Tirupati Devasthanams’ Mahabharata, Adi Parva, volume 1, p. 14](https://ebooks.tirumala.org/downloads/tirumala_adiparvam-i.pdf#page=14) explains the expression *iti ha asa* and identifies the Ramayana and Mahabharata as the pair in this traditional literary category. “Two great Itihasas” refers to this familiar classification; the word *itihasa* also has broader uses for accounts of the past.
-
-</details>
+His Ramayana is traditionally called the **Adi Kavya**, the “first poem” or foundational epic poem. It has seven Kandas (books) and traditionally 24,000 shlokas (verses). Its narrative explores Shri Ram’s life, dharma and Hanumanji’s service.
 
 ### A question to Narada: who embodies these qualities?
 
@@ -74,6 +59,17 @@ Goswami Tulsidas composed this Awadhi devotional retelling in the 16th century C
 Verse count: one commonly circulated enumeration gives 10,902 poetic units: 9,388 chaupais, 1,172 dohas, 87 sorathas, 208 chhands and 47 shlokas. This breakdown is edition- and counting-dependent and should be verified against the edition used in the session, not treated as a universal exact total.
 
 Chaupai is the principal narrative metre; doha is a couplet; soratha reverses the doha’s metrical pattern; chhand denotes other metrical forms; shloka is a Sanskrit verse form. The Chalisa, traditionally attributed to Tulsidas, uses 40 chaupais and three dohas.
+
+## Sources and deeper exploration
+
+<details>
+<summary>Source: the two Itihasas and the meaning of the word</summary>
+
+The introduction to [Tirumala Tirupati Devasthanams’ Mahabharata, Adi Parva, volume 1, p. 14](https://ebooks.tirumala.org/downloads/tirumala_adiparvam-i.pdf#page=14) explains the expression *iti ha asa* and identifies the Ramayana and Mahabharata as the pair in this traditional literary category. “Two great Itihasas” refers to this familiar classification; the word *itihasa* also has broader uses for accounts of the past.
+
+The traditional breakdown is *iti* (“thus”), *ha* (“indeed”) and *asa* (“it was”).
+
+</details>
 
 ---
 
