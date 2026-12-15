@@ -1,7 +1,5 @@
 # Part 5 — Understanding the Hanuman Chalisa
 
-> Working reading companion to Hanumanji.ai's existing verse explanations. Individual reflection questions are a planned website enhancement, tracked in [issue #37](https://github.com/sanatan-learnings/hanuman-gpt/issues/37).
-
 ## What am I actually saying when I recite the Hanuman Chalisa?
 
 You may know the words by heart, recognize a few lines, or be encountering this prayer for the first time. What changes when we understand whom we are praising, what we are asking for, and the stories behind the words?
@@ -32,62 +30,50 @@ The website's [verse index](https://hanumanji.ai/chalisa/?lang=en) follows this 
 
 ## 3. How can we explore each verse on Hanumanji.ai?
 
-Open a verse from the index. The website presents the following sections; the table explains how to use them.
+Open a verse from the [index](https://hanumanji.ai/chalisa/?lang=en). This graphic shows how to use the sections on its page.
 
-| Website section | How to use it |
-|---|---|
-| **Original Text (Devanagari Script)** | Begin with the verse in its original script. |
-| **Simplified Transliteration** | Follow the words in Roman letters if that helps you read them. |
-| **Pronunciation Guide** | Practise unfamiliar words using the pronunciation notes and the full-speed or slow-speed audio options. |
-| **Word-by-Word Meaning** | Understand the important words before reading the full translation. |
-| **Literal Translation** | Read what the verse says directly. |
-| **Interpretive Meaning** | Explore the explanation of its devotional meaning and significance. |
-| **Story Behind the Verse** | Read the associated narrative or devotional background where provided. |
-| **Practical Application** | Consider the page's **Key Teaching** and **When to Use This Verse** suggestions. |
-| **Puranic Context & Stories**, on selected pages | Explore additional stories, theological significance, applications and source references. |
+![Eight sections for exploring a verse on Hanumanji.ai: Original Text in Devanagari, Simplified Transliteration, Pronunciation Guide with audio, Word-by-Word Meaning, Literal Translation, Interpretive Meaning, Story Behind the Verse where provided, and Practical Application with Key Teaching and When to Use This Verse. Selected pages also include Puranic Context and Stories.](../assets/images/chalisa-verse-exploration.png)
+
+<details>
+<summary>Read the graphic as text</summary>
+
+1. **Original Text (Devanagari Script):** begin with the verse in its original script.
+2. **Simplified Transliteration:** follow the words in Roman letters.
+3. **Pronunciation Guide:** practise using the notes and normal or slow audio.
+4. **Word-by-Word Meaning:** understand the individual words.
+5. **Literal Translation:** read what the verse says directly.
+6. **Interpretive Meaning:** explore its devotional significance.
+7. **Story Behind the Verse:** read the associated narrative or devotional background where provided.
+8. **Practical Application:** consider the **Key Teaching** and **When to Use This Verse** suggestions.
+
+**Puranic Context & Stories**, on selected pages, provides additional stories, theological significance, applications and source references.
+
+</details>
 
 Keep the different layers in view: a literal translation explains the wording; interpretation and application explore its significance. Where a story raises questions, return to its cited scripture and distinguish that account from a later retelling.
 
-**Reflection and Connection is planned.** [Issue #37](https://github.com/sanatan-learnings/hanuman-gpt/issues/37) requests a verse-specific reflection for all forty-three entries. Until those questions are added, pause after a page and ask: *What does this verse help me understand about Hanumanji, devotion or a choice in my own life?*
+After reading a page, pause and ask: *What does this verse help me understand about Hanumanji, devotion or a choice in my own life?*
 
 Not every verse refers to a particular event. Some express praise, prayer or a devotional assurance.
 
 ## 4. A reading route through the prayer
 
-These are suggested stopping points for this guide. Follow the website's Previous and Next links for individual verses, or return to All Verses to choose another.
+These are suggested stopping points for this guide. Read in order or choose a verse that interests you.
 
-### The two opening dohas: preparing to begin
+![A six-stop reading route: opening dohas prepare the heart; chaupais 1–10 introduce Hanumanji's qualities; 11–20 explore stories, service and grace; 21–30 explore refuge, protection and trust; 31–40 focus on gifts, devotion and appeals; the closing doha asks Hanumanji to dwell in the heart with Shri Ram, Lakshman and Sita. These are suggested reading groups for this guide.](../assets/images/chalisa-reading-route.png)
 
-- [Opening doha 1 — Invocation to the Guru](https://hanumanji.ai/chalisa/doha-01/?lang=en): preparation of the heart and praise of Shri Ram.
-- [Opening doha 2 — Prayer to Hanuman](https://hanumanji.ai/chalisa/doha-02/?lang=en): acknowledging one's limitations and asking for strength, understanding and learning.
+**Open the verses:**
 
-### Chaupais 1–10: meeting Hanumanji through his qualities
+- **Prepare the heart:** [opening doha 1 — Invocation to the Guru](https://hanumanji.ai/chalisa/doha-01/?lang=en) · [opening doha 2 — Prayer to Hanuman](https://hanumanji.ai/chalisa/doha-02/?lang=en).
+- **Meet Hanumanji:** [chaupai 1](https://hanumanji.ai/chalisa/chaupai-01/?lang=en) through [chaupai 10](https://hanumanji.ai/chalisa/chaupai-10/?lang=en).
+- **Stories, service and grace:** [chaupai 11](https://hanumanji.ai/chalisa/chaupai-11/?lang=en) through [chaupai 20](https://hanumanji.ai/chalisa/chaupai-20/?lang=en).
+- **Refuge, protection and trust:** [chaupai 21](https://hanumanji.ai/chalisa/chaupai-21/?lang=en) through [chaupai 30](https://hanumanji.ai/chalisa/chaupai-30/?lang=en).
+- **Gifts, devotion and appeals:** [chaupai 31](https://hanumanji.ai/chalisa/chaupai-31/?lang=en) through [chaupai 40](https://hanumanji.ai/chalisa/chaupai-40/?lang=en).
+- **Carry the prayer within:** [closing doha](https://hanumanji.ai/chalisa/doha-closing/?lang=en).
 
-Read from [chaupai 1](https://hanumanji.ai/chalisa/chaupai-01/?lang=en) through [chaupai 10](https://hanumanji.ai/chalisa/chaupai-10/?lang=en).
+Use the website's **Previous**, **Next** or **All Verses** links to continue. [Part 3](03-who-is-hanumanji.md) supplies the background to Hanumanji's origins and childhood.
 
-Notice how names, appearance, knowledge and strength connect with service. [Part 3](03-who-is-hanumanji.md) supplies the background to his origins and childhood.
-
-### Chaupais 11–20: stories, service and grace
-
-Read from [chaupai 11](https://hanumanji.ai/chalisa/chaupai-11/?lang=en) through [chaupai 20](https://hanumanji.ai/chalisa/chaupai-20/?lang=en).
-
-As the prayer recalls deeds and relationships, ask what each episode reveals about how Hanumanji serves Shri Ram.
-
-### Chaupais 21–30: refuge, protection and trust
-
-Read from [chaupai 21](https://hanumanji.ai/chalisa/chaupai-21/?lang=en) through [chaupai 30](https://hanumanji.ai/chalisa/chaupai-30/?lang=en).
-
-Explore the language of protection, relief from suffering and devotion. Bring questions about these assurances to a discussion, keeping the verse's words and different interpretations distinguishable.
-
-### Chaupais 31–40: gifts, devotion and concluding appeals
-
-Read from [chaupai 31](https://hanumanji.ai/chalisa/chaupai-31/?lang=en) through [chaupai 40](https://hanumanji.ai/chalisa/chaupai-40/?lang=en).
-
-Notice the movement through divine gifts, devotion to Shri Ram and the appeals to Hanumanji, ending with Tulsidas's request.
-
-### The closing doha: carrying the prayer within
-
-Read the [closing doha](https://hanumanji.ai/chalisa/doha-closing/?lang=en). What might it mean for this prayer to accompany your daily life?
+As you read, ask what his deeds reveal about service to Shri Ram. Bring questions about protection and grace into discussion, distinguishing the verse's words from different interpretations. At the closing doha, consider what it might mean for this prayer to accompany your daily life.
 
 ## 5. Bringing it back to the whole prayer
 
