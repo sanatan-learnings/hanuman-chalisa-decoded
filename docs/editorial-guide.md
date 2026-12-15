@@ -16,6 +16,8 @@ The guide has seven parts. Part 4 covers Tulsidas's life and the devotional comp
 
 ## Avoiding repetition
 
+Across Parts 1–6, keep the progression clear: chronology and open questions → texts and tellings → Hanumanji’s story → Tulsidas’s devotional journey → understanding the Chalisa → shared exploration. Link to the next chapter in a short transition. Keep optional counts and technical detail in expandable notes, and make each chapter’s suggested action specific to its subject.
+
 Give each chapter a distinct job. Part 5 explains the prayer, the verse-page format and the reading route; Part 6 provides a shared activity, source-checking steps and reflection on learning together. Link back to explanations rather than teaching them again. Within a chapter, gather reflection questions and the suggested action under Reflection and Connection.
 
 Retain repetition that serves access or navigation: alternative text, an expandable text version of a graphic, clickable verse links and source references.
