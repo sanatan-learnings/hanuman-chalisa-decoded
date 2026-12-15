@@ -2,7 +2,7 @@
 
 ## Who was the poet behind the Hanuman Chalisa, and what inspired his prayer?
 
-Near the end of the Hanuman Chalisa, Tulsidas names himself as a servant of Hari and asks Hanumanji to dwell in his heart. Who was this poet, and how did devotion to Shri Ram shape his life?
+Near the end of the Hanuman Chalisa, Tulsidas names himself as a servant of Hari (the Lord) and asks Hanumanji to dwell in his heart. Who was this poet, and how did devotion to Shri Ram shape his life?
 
 This chapter follows his spiritual journey and the devotional stories surrounding the Chalisa's composition. His writings and the stories devotees tell about him offer different ways to understand the person behind the prayer.
 
@@ -39,7 +39,7 @@ In devotional accounts associated with **Chitrakoot**, Tulsidas longs for **dars
 
 This gives a setting for the Chalisa's appeal to Hanumanji: a devotee turns to the one whose own life is devoted to serving Shri Ram. Hanumanji helps another seeker draw closer to the Lord he loves.
 
-Tulsidas expresses his own inspiration in the opening of the Ramcharitmanas: **svantah sukhaya — for the joy of his own heart**. Poetry becomes an expression of his devotion. [Read the opening shloka](https://www.ramcharit.in/नानापुराणनिगमागमसम्मतं/); [Part 2](02-ramayana-poets-and-tellings.md) explores that inspiration further.
+His [opening shloka in the Ramcharitmanas](https://www.ramcharit.in/नानापुराणनिगमागमसम्मतं/) expresses the inner joy of composing Shri Ram's story, explored in [Part 2](02-ramayana-poets-and-tellings.md). Here we follow the devotee's relationship with Hanumanji.
 
 ## 4. What is the story of the Chalisa and Akbar's prison?
 
