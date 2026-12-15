@@ -14,7 +14,7 @@ Give yourself time to understand the words before deciding what they mean for yo
 
 ## 1. What is the Hanuman Chalisa?
 
-The Hanuman Chalisa is a devotional prayer to Hanumanji, traditionally attributed to Goswami Tulsidas and composed in Awadhi. Its name refers to its forty chaupais.
+The Hanuman Chalisa is a devotional prayer to Hanumanji, traditionally attributed to Goswami Tulsidas and composed in Awadhi, a North Indian language. Its name refers to its forty chaupais.
 
 Praise, references to Hanumanji's deeds and requests for grace come together in the prayer. [Part 4 — Goswami Tulsidas](04-goswami-tulsidas.md) provides the poet's background and the devotional traditions about its composition.
 
