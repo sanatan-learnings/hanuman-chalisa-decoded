@@ -72,9 +72,9 @@ For reflection: Hanumanji brings dedication to learning as well as to serving Sh
 
 ## Why did he forget his strength?
 
-The young Hanumanji disturbs sages during their practices. In Uttara Kanda, they curse him to lose awareness of his strength for a time, until it comes to be remembered. Much later, during the search for Sita, Jambavan reminds him of his abilities and encourages him to cross the ocean. ([Uttara Kanda, sarga 36](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424802.html); [Kishkindha Kanda, sarga 66](https://sanskritdocuments.org/sites/valmikiramayan/kish/sarga66/kishkindharoman66.htm))
+The young Hanumanji disturbs sages during their practices. They curse him to forget his own strength, but include a condition: **when someone reminds him of his glory and capabilities, his strength will grow again.** This condition appears in a traditional Sanskrit text of [Uttara Kanda, sarga 36](https://srivaishnavan.com/36-sarga-%E0%A4%89%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%B0%E0%A4%95%E0%A4%BE%E0%A4%A3%E0%A5%8D%E0%A4%A1%E0%A4%83/).
 
-Hanumanji already possesses the strength. Jambavan helps him recognize it and act.
+Much later, during the search for Sita, **Jambavan becomes that reminder**. He recounts Hanumanji's origins and abilities, encouraging him to cross the ocean to Lanka. Hanumanji already possesses the strength; Jambavan helps him recognize it and act. ([Kishkindha Kanda, sarga 66](https://sanskritdocuments.org/sites/valmikiramayan/kish/sarga66/kishkindharoman66.htm))
 
 ## What about the eight siddhis and nine nidhis?
 
@@ -140,7 +140,7 @@ Reflect privately or discuss:
 - [Uttara Kanda, sarga 36](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424802.html): divine boons, the sages' curse and education under Surya Dev.
 - [Uttara Kanda, sarga 108](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424883.html): Shri Ram's instruction that Hanumanji remain while his story is told.
 
-The Uttara Kanda references follow Hari Prasad Shastri's translation; sarga numbering can vary across editions. Uttara Kanda is traditionally included in the epic, while its textual history is discussed separately in [Part 2](02-ramayana-poets-and-tellings.md).
+The Uttara Kanda references follow Hari Prasad Shastri's translation unless otherwise noted; wording and verse numbering vary across editions. The reminder condition in the curse is explicit in the [Sanskrit text published by JIR Foundation](https://srivaishnavan.com/36-sarga-%E0%A4%89%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%B0%E0%A4%95%E0%A4%BE%E0%A4%A3%E0%A5%8D%E0%A4%A1%E0%A4%83/), sarga 36, verse 38 in that edition. Uttara Kanda is traditionally included in the epic, while its textual history is discussed separately in [Part 2](02-ramayana-poets-and-tellings.md).
 
 **Ramcharitmanas**
 
