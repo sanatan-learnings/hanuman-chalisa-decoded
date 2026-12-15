@@ -30,7 +30,7 @@ Explore the chronology, scriptures and seven Kandas of the Ramayana.
 Discover Hanumanji’s birth, powers and Ram bhakti, followed by Tulsidas and his devotional journey.
 
 - [Part 3 — Who is Hanumanji?](chapters/03-who-is-hanumanji.md)
-- [Part 4 — Tulsidas](chapters/04-goswami-tulsidas.md)
+- [Part 4 — Goswami Tulsidas: life and spiritual journey](chapters/04-goswami-tulsidas.md)
 
 **Part 5 · Understanding the Chalisa**
 
@@ -42,7 +42,7 @@ Explore its language and structure, then use the guide's reading route through H
 
 Bring the learning into conversation through Hanumanji.ai activities, group discussion and reflections on courage, discernment, humility and service.
 
-- [Part 6 — Hanumanji.ai](chapters/06-interactive-exploration.md)
+- [Part 6 — Interactive exploration using Hanumanji.ai](chapters/06-interactive-exploration.md)
 - [Part 7 — Living the Chalisa](chapters/07-living-the-chalisa.md)
 
 ## Feedback
