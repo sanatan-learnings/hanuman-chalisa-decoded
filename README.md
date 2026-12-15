@@ -34,7 +34,7 @@ Discover Hanumanji’s birth, powers and Ram bhakti, followed by Tulsidas and hi
 
 **Part 5 · Understanding the Chalisa**
 
-Explore its language and structure, then follow the planned verse-by-verse journey through recitation, meaning, associated stories, reflection and practice.
+Explore its language and structure, then use the guide's reading route through Hanumanji.ai's verse explanations, stories and practical applications.
 
 - [Part 5 — Understanding the Hanuman Chalisa](chapters/05-understanding-the-hanuman-chalisa.md)
 
