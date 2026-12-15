@@ -23,7 +23,7 @@ You can read this guide from beginning to end, or skip sections and jump directl
 Explore the chronology, scriptures and seven Kandas of the Ramayana.
 
 - [Part 1 — Yugas & chronology](chapters/01-yugas-and-chronology.md)
-- [Part 2 — The Ramayana: Its Poets and Tellings](chapters/02-understanding-our-scriptures.md)
+- [Part 2 — The Ramayana: Its Poets and Tellings](chapters/02-ramayana-poets-and-tellings.md)
 
 **Parts 3–5 · Hanumanji and Tulsidas**
 

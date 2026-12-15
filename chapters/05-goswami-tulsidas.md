@@ -48,7 +48,7 @@ In devotional accounts, Tulsidas longs for **darshan**, an encounter with the di
 
 These accounts present Hanumanji as a compassionate guide: one whose own devotion helps another devotee draw closer to Shri Ram. They give a devotional setting for the Chalisa’s intimate appeal to him.
 
-Tulsidas’s own opening statement in the Ramcharitmanas describes composing for **svantah sukhaya—for the joy of his own heart**. His poetry gives expression to devotion. [Part 2](02-understanding-our-scriptures.md) explores this inspiration in more detail.
+Tulsidas’s own opening statement in the Ramcharitmanas describes composing for **svantah sukhaya—for the joy of his own heart**. His poetry gives expression to devotion. [Part 2](02-ramayana-poets-and-tellings.md) explores this inspiration in more detail.
 
 ## 4. Did he compose the Hanuman Chalisa in Akbar’s prison?
 

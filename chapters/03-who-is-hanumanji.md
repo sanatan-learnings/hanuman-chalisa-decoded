@@ -149,7 +149,7 @@ Reflect privately or discuss:
 - [Uttara Kanda, sarga 36](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424802.html): divine boons, the sages' curse and education under Surya Dev.
 - [Uttara Kanda, sarga 108](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424883.html): Shri Ram's instruction that Hanumanji remain while his story is told.
 
-The Uttara Kanda references follow Hari Prasad Shastri's translation; sarga numbering can vary across editions. Uttara Kanda is traditionally included in the epic, while its textual history is discussed separately in [Part 2](02-understanding-our-scriptures.md).
+The Uttara Kanda references follow Hari Prasad Shastri's translation; sarga numbering can vary across editions. Uttara Kanda is traditionally included in the epic, while its textual history is discussed separately in [Part 2](02-ramayana-poets-and-tellings.md).
 
 **Shiva Purana**
 
@@ -174,4 +174,4 @@ The Uttara Kanda references follow Hari Prasad Shastri's translation; sarga numb
 
 ---
 
-[Start here](../README.md) · [Previous chapter](02-understanding-our-scriptures.md) · [Next chapter](04-ram-bhakti.md)
+[Start here](../README.md) · [Previous chapter](02-ramayana-poets-and-tellings.md) · [Next chapter](04-ram-bhakti.md)

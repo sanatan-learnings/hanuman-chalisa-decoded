@@ -199,4 +199,4 @@ Neither estimate establishes a calendar date for Shri Ram’s life.
 
 ---
 
-[Start here](../README.md) · [Next chapter](02-understanding-our-scriptures.md)
+[Start here](../README.md) · [Next chapter](02-ramayana-poets-and-tellings.md)
