@@ -10,7 +10,7 @@ This chapter provides a reading route through the [Hanuman Chalisa on Hanumanji.
 
 Understanding a familiar prayer can make recitation more attentive and personal. For a newcomer, it offers a way into Hanumanji's devotion to Shri Ram through questions about courage, learning, humility, trust and service.
 
-Choose a verse that interests you, or follow the prayer in order. Give yourself time to understand the words before deciding what they mean for your own life.
+Give yourself time to understand the words before deciding what they mean for your own life.
 
 ## 1. What is the Hanuman Chalisa?
 
@@ -50,9 +50,7 @@ Open a verse from the [index](https://hanumanji.ai/chalisa/?lang=en). This graph
 
 </details>
 
-Keep the different layers in view: a literal translation explains the wording; interpretation and application explore its significance. Where a story raises questions, return to its cited scripture and distinguish that account from a later retelling.
-
-After reading a page, pause and ask: *What does this verse help me understand about Hanumanji, devotion or a choice in my own life?*
+A literal translation explains the wording; interpretation and application explore its significance. [Part 6](06-interactive-exploration.md#3-check-the-source) provides a practical way to check the sources behind an explanation.
 
 Not every verse refers to a particular event. Some express praise, prayer or a devotional assurance.
 
@@ -73,29 +71,17 @@ These are suggested stopping points for this guide. Read in order or choose a ve
 
 Use the website's **Previous**, **Next** or **All Verses** links to continue. [Part 3](03-who-is-hanumanji.md) supplies the background to Hanumanji's origins and childhood.
 
-As you read, ask what his deeds reveal about service to Shri Ram. Bring questions about protection and grace into discussion, distinguishing the verse's words from different interpretations. At the closing doha, consider what it might mean for this prayer to accompany your daily life.
-
-## 5. Bringing it back to the whole prayer
-
-Return to the complete Chalisa after exploring individual verses:
-
-- How does the opening request for help connect with the qualities praised throughout?
-- How do Hanumanji's stories deepen the meaning of service and devotion?
-- What do you notice when you recite or listen again with understanding?
-
-If it fits your practice, close with a complete recitation.
-
 ## Reflection and Connection
 
-Choose one question to reflect on privately or discuss:
+Return to the complete prayer after exploring individual verses. Choose one question for private reflection or discussion:
 
-- Which line would you like to understand more deeply, and why?
-- Has learning a verse's meaning changed how you hear or recite it?
-- What could devotion look like in one decision you face this week?
+- How does the opening request for help connect with the qualities praised throughout?
+- What do Hanumanji's deeds help you understand about devotion and service to Shri Ram?
+- What do you notice when you hear or recite a familiar line with a fuller understanding of its meaning?
 
-**A small step:** choose one verse, explore its page and return to it during the week. If it fits your practice, recite it with attention and offer one act of service inspired by it.
+**A small step:** revisit one verse during the week. If it fits your practice, include it in a complete recitation and notice how it connects with the rest of the prayer.
 
-[Part 6 — Interactive exploration](06-interactive-exploration.md) provides the outline for group activities; [Part 7 — Living the Chalisa](07-living-the-chalisa.md) will develop a sustained personal practice.
+Continue to [Part 6 — Interactive exploration](06-interactive-exploration.md) for a shared activity, or [Part 7 — Living the Chalisa](07-living-the-chalisa.md) for personal practice.
 
 ## Sources and Further Reading
 
@@ -105,7 +91,6 @@ Choose one question to reflect on privately or discuss:
 - [Hanumanji.ai: Chalisa index](https://hanumanji.ai/chalisa/?lang=en) and [complete prayer](https://hanumanji.ai/chalisa/full-chalisa/?lang=en).
 - Example pages: [chaupai 2](https://hanumanji.ai/chalisa/chaupai-02/?lang=en) for identity and service; [chaupai 7](https://hanumanji.ai/chalisa/chaupai-07/?lang=en) for learning in service; [chaupai 18](https://hanumanji.ai/chalisa/chaupai-18/?lang=en) for the Sun episode and additional Puranic context.
 - [Hanuman Chalisa booklet, Vedanta Society of Southern California](https://vedanta.org/wp-content/uploads/2018/03/hanuman-chalisa-booklet-1.4.pdf): an additional reading reference for the two opening dohas, forty chaupais and closing doha.
-- Check the scriptural and devotional sources attached to each story. A linked explanation is an interpretation to examine, alongside the original text.
 - [Issue #37: add a reflection to each verse](https://github.com/sanatan-learnings/hanuman-gpt/issues/37) tracks the requested enhancement; it is not presented here as an existing feature.
 - The guide's personal questions and suggested actions are contemporary reflections.
 
