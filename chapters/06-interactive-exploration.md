@@ -27,13 +27,13 @@ Read your chosen verse page, then agree on one question you want to investigate.
 
 Use [Hanumanji.ai](https://hanumanji.ai/) for a follow-up question. For example:
 
-> Which passage describes the story connected with this verse? Name the text and give a passage reference so we can read it ourselves.
+> Which sources support this explanation? Identify the text and passage so we can read it ourselves.
 
 ## 3. Check the source
 
 For a story or scriptural claim, open the cited passage and ask:
 
-- **Which text?** Valmiki Ramayana, Ramcharitmanas or a later devotional tradition?
+- **Which text?** Valmiki Ramayana, Ramcharitmanas, a Purana or a later devotional tradition?
 - **Where is it?** Check the Kanda, sarga and verse where applicable, or the relevant passage in another text.
 - **What does it say?** Read the surrounding context and compare it with the explanation.
 
