@@ -32,17 +32,18 @@ Hanumanji belongs to the Treta Yuga setting of Shri Ram's story. An exact calend
 
 Several places preserve birthplace traditions: **Anjanadri near Hampi** in Karnataka, **Anjaneri near Nashik** in Maharashtra, **Anjan Dham** in Jharkhand and **Tirumala** in Andhra Pradesh. These are important places of devotion; their competing claims do not establish one universally accepted historical location. ([Karnataka Tourism](https://karnatakatourism.org/en/attractions/anjanadri-hill/); [report on the competing traditions](https://www.tribuneindia.com/news/nation/ttd-declares-anjanadri-in-tirumala-is-hanumans-birthplace-242216/))
 
-## Anjana, Kesari, Vayu Dev and Mahadev: how do they connect?
+## Shiva's avatar, Vayu Putra and Kesari's son: how can all three be true?
 
-The Chalisa uses several names for Hanumanji because they express different relationships:
+These names describe **different relationships that coexist in devotional understanding**:
 
-- **Anjana** is his mother. **Anjaneya** and **Anjani Putra** identify him as her son.
-- **Kesari**, a vanara chief, is his father. **Kesari Nandan** means Kesari's son. Vanaras are the monkey-like beings who play a central role in the Ramayana.
-- **Vayu Dev**, the wind deity, has a divine role in his birth. **Vayu Putra**, **Pavan Sut**, **Pavanputra** and **Maruti** recall this connection.
+- **Shiva's avatar** describes his divine identity. The Shiva Purana presents Hanumanji as a manifestation, or *amsha* (portion), of Shiva, born to assist Shri Ram. **Mahadev** and **Shankar** are names for Shiva; the Chalisa's expression **Shankar Suvan** recalls this connection.
+- **Vayu Putra / Pavanputra** means son of Vayu Dev, the wind deity, who has a divine role in his birth. **Pavan Sut** and **Maruti** also recall this relationship.
+- **Kesari Putra / Kesari Nandan** means son of Kesari, his father and a vanara chief. Vanaras are the monkey-like beings who play a central role in the Ramayana.
+- **Anjana Putra / Anjaneya** means son of Anjana, his mother. The Chalisa calls him **Anjani Putra**.
 
-Jambavan recounts Anjana, Kesari and Vayu's place in Hanumanji's origins in [Kishkindha Kanda, sarga 66](https://sanskritdocuments.org/sites/valmikiramayan/kish/sarga66/kishkindharoman66.htm).
+In devotional understanding, Hanumanji can therefore be **Shiva's manifestation, Vayu's son, and the son of Anjana and Kesari**.
 
-**Mahadev** is a name for Shiva. The Shiva Purana's incarnation account explains the Shaiva understanding of Hanumanji as a manifestation of Shiva. The Chalisa's expression **Shankar Suvan** is commonly understood in that devotional setting. These relationships coexist in worship, even though the texts tell his birth in different ways.
+The [Shiva Purana, Shatarudra Samhita, section 20](https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226416.html) emphasizes his identity as Shiva's manifestation. Jambavan's account in the [Valmiki Ramayana, Kishkindha Kanda, sarga 66](https://sanskritdocuments.org/sites/valmikiramayan/kish/sarga66/kishkindharoman66.htm) emphasizes Anjana, Kesari and Vayu. These texts preserve distinct birth accounts, while devotional tradition brings these relationships together.
 
 ## Why did he leap toward the Sun—and how did he get his name?
 
