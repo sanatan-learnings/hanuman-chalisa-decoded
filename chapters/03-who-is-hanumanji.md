@@ -56,6 +56,12 @@ Brahma asks the gods to bless Hanumanji, reassuring Vayu after his son's injury.
 
 These blessings build on the extraordinary abilities Hanumanji already displays in reaching toward the Sun. ([Uttara Kanda, sarga 36](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424802.html))
 
+## Why did he forget his strength?
+
+The young Hanumanji disturbs sages during their practices. They curse him to forget his own strength, but include a condition: **when someone reminds him of his glory and capabilities, his strength will grow again.** This condition appears in a traditional Sanskrit text of [Uttara Kanda, sarga 36](https://srivaishnavan.com/36-sarga-%E0%A4%89%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%B0%E0%A4%95%E0%A4%BE%E0%A4%A3%E0%A5%8D%E0%A4%A1%E0%A4%83/).
+
+Much later, during the search for Sita, **Jambavan becomes that reminder**. He recounts Hanumanji's origins and abilities, encouraging him to cross the ocean to Lanka. Hanumanji already possesses the strength; Jambavan helps him recognize it and act. ([Kishkindha Kanda, sarga 66](https://sanskritdocuments.org/sites/valmikiramayan/kish/sarga66/kishkindharoman66.htm))
+
 ## How did Surya Dev become his teacher?
 
 In a traditional telling, **Anjana encourages Hanumanji to seek Surya Dev as his guru, or teacher**. The Sun travels across the world and witnesses its happenings, making him a source of knowledge in this telling. Eager to learn, Hanumanji approaches him and asks to study the scriptures.
@@ -64,29 +70,13 @@ Surya explains the difficulty: his duties require him to keep travelling across 
 
 **Hanumanji offers to keep pace with him, always facing his teacher.** Pleased by his determination, Surya accepts him as his disciple, and the lessons continue as they travel. ([Traditional retelling by Zo Newell](https://yogainternational.com/article/view/the-ancient-origins-of-surya-namaskar-sun-salutation/))
 
-Versions differ in how they describe this feat; some picture him expanding his form between the eastern and western mountains. ([Retelling by Devdutt Pattanaik](https://devdutt.com/designing-the-surya-namaskar/))
+The fuller conversation is a traditional retelling; the scriptural passages establish Surya as his teacher. The different accounts are explained in [Sources and Further Reading](#sources-and-further-reading).
 
-**The teacher–student relationship has a scriptural basis.** Uttara Kanda, sarga 36, records Surya's promise to teach Hanumanji when he is ready and describes his study of grammar while travelling between the mountains of sunrise and sunset. The [Shiva Purana, Shatarudra Samhita, section 20, verse 11](https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226416.html) also says he went to learn from the Sun at his mother's direction. The fuller conversation above belongs to traditional retellings. ([Uttara Kanda, sarga 36](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424802.html))
+## Looking ahead: later blessings and continuing presence
 
-Later, Shri Ram recognizes this learning through his command of language. ([Kishkindha Kanda, sarga 3, verses 28–32](https://sanskritdocuments.org/sites/valmikiramayan/kish/sarga3/kishkindharoman3.htm))
+Before following Hanumanji into Shri Ram's service, we look ahead to two later blessings. Their stories will return during the verse-by-verse exploration.
 
-For reflection: Hanumanji brings dedication to learning as well as to serving Shri Ram.
-
-## Why did he forget his strength?
-
-The young Hanumanji disturbs sages during their practices. They curse him to forget his own strength, but include a condition: **when someone reminds him of his glory and capabilities, his strength will grow again.** This condition appears in a traditional Sanskrit text of [Uttara Kanda, sarga 36](https://srivaishnavan.com/36-sarga-%E0%A4%89%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%B0%E0%A4%95%E0%A4%BE%E0%A4%A3%E0%A5%8D%E0%A4%A1%E0%A4%83/).
-
-Much later, during the search for Sita, **Jambavan becomes that reminder**. He recounts Hanumanji's origins and abilities, encouraging him to cross the ocean to Lanka. Hanumanji already possesses the strength; Jambavan helps him recognize it and act. ([Kishkindha Kanda, sarga 66](https://sanskritdocuments.org/sites/valmikiramayan/kish/sarga66/kishkindharoman66.htm))
-
-## How did Hanumanji become connected with Sugriv?
-
-**Sugriv is Vali's younger brother and Surya Dev's son in the epic's divine genealogy; Vali is Indra's son.** ([Bala Kanda, sarga 17, verse 10](https://sanskritdocuments.org/sites/valmikiramayan/baala/sarga17/balaroman17.htm)) The Shiva Purana describes Hanumanji joining Sugriv at Surya's direction, with Anjana's permission, and becoming his minister. ([Shatarudra Samhita, section 20, verses 12–14](https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226416.html))
-
-A devotional retelling explains this through **guru-dakshina**, an offering of gratitude to one's teacher. After completing his studies, Hanumanji insists on offering something to Surya. Surya asks him to support and protect Sugriv. Hanumanji's service becomes his expression of gratitude. ([Traditional retelling](https://www.hinduscriptures.in/gods/devta/hanuman))
-
-When Sugriv is living in exile at Rishyamuka, afraid of Vali, Hanumanji remains his trusted adviser. On seeing Shri Ram and Lakshman approach, Sugriv sends Hanumanji to discover who they are. **His loyalty to Sugriv brings him to his first narrated meeting with Shri Ram.** ([Valmiki Ramayana, Kishkindha Kanda, sargas 2–3](https://sanskritdocuments.org/sites/valmikiramayan/kish/sarga2/kishkindharoman2.htm))
-
-## What about the eight siddhis and nine nidhis?
+### What about the eight siddhis and nine nidhis?
 
 Later in his story, another blessing comes from **Sita Mata**, also called **Janaki**. Chaupai 31 says:
 
@@ -101,15 +91,25 @@ The background is Hanumanji's meeting with Sita Mata in Lanka. In the Ramcharitm
 
 **The Chalisa explicitly names the eight siddhis and nine nidhis; the Ramcharitmanas scene expresses Sita's blessing in different words.** The emphasis in the Chalisa is Hanumanji's ability to bestow these gifts upon others.
 
-### The eight siddhis and nine nidhis
-
 ![Two panels explain the eight siddhis and name the nine nidhis. Siddhis: Anima, becoming small; Mahima, becoming large; Garima, becoming heavy; Laghima, becoming light; Prapti, reaching the inaccessible; Prakamya, accomplishing one's will; Ishitva, mastery over natural forces; Vashitva, bringing beings or forces under control. Nidhi name meanings and associations: Padma, lotus; Mahapadma, great lotus; Shankha, conch; Makara, mythical aquatic creature; Kachchhapa, tortoise; Mukunda, meaning uncertain; Kunda, jasmine; Nila, blue gem or sapphire; Kharva, dwarf. Lists and interpretations vary.](../assets/images/hanumanji-siddhis-and-nidhis.png)
 
 The childhood blessing passage does not individually assign these eight siddhis to particular gods. The nidhi labels explain their names and traditional associations; descriptions of the treasures vary across texts. ([Uttara Kanda, sarga 36](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424802.html); [devotional commentary](https://nkbashram.org/hanuman-chalisa); [Skanda Purana's list](https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc371735.html); [Oxford discussion of the nidhi names](https://blogs.orient.ox.ac.uk/kila/2023/07/13/schrodingers-treasures/))
 
-## Why is he called a Chiranjivi?
+### Why is he called a Chiranjivi?
 
 **Chiranjivi** means “long-lived.” Near the end of Uttara Kanda, Shri Ram asks Hanumanji to remain as long as Ram's story is told in the world. Hanumanji accepts, grounding the devotional understanding of his continuing presence and service. ([Uttara Kanda, sarga 108](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424883.html))
+
+## How did Hanumanji become connected with Sugriv?
+
+Returning to the end of his education, Surya's guidance leads Hanumanji into Sugriv's service.
+
+**Sugriv is Vali's younger brother and Surya Dev's son in the epic's divine genealogy; Vali is Indra's son.** ([Bala Kanda, sarga 17, verse 10](https://sanskritdocuments.org/sites/valmikiramayan/baala/sarga17/balaroman17.htm)) The Shiva Purana describes Hanumanji joining Sugriv at Surya's direction, with Anjana's permission, and becoming his minister. ([Shatarudra Samhita, section 20, verses 12–14](https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226416.html))
+
+A devotional retelling explains this through **guru-dakshina**, an offering of gratitude to one's teacher. After completing his studies, Hanumanji insists on offering something to Surya. Surya asks him to support and protect Sugriv. Hanumanji's service becomes his expression of gratitude. ([Traditional retelling](https://www.hinduscriptures.in/gods/devta/hanuman))
+
+When Sugriv is living in exile at Rishyamuka, afraid of Vali, Hanumanji remains his trusted adviser. On seeing Shri Ram and Lakshman approach, Sugriv sends Hanumanji to discover who they are. **His loyalty to Sugriv brings him to his first narrated meeting with Shri Ram.** ([Valmiki Ramayana, Kishkindha Kanda, sargas 2–3](https://sanskritdocuments.org/sites/valmikiramayan/kish/sarga2/kishkindharoman2.htm))
+
+[Part 4 — Hanumanji's journey of Ram bhakti](04-ram-bhakti.md) takes up his meeting with Shri Ram and the devotion that follows.
 
 ## Bringing it back to the Chalisa
 
@@ -128,8 +128,6 @@ The verse identifies him as Shri Ram's messenger, an abode of incomparable stren
 Here, heroic strength is paired with sound understanding and the removal of misguided thinking. A contemporary application is to seek both courage to act and discernment about what to do.
 
 *These are the guide's own paraphrases. See the [Hanuman Chalisa text](https://vedanta.org/wp-content/uploads/2018/03/hanuman-chalisa-booklet-1.4.pdf) for the verses.*
-
-[Part 4 — Hanumanji's journey of Ram bhakti](04-ram-bhakti.md) takes up his meeting with Shri Ram and the devotion that follows.
 
 ## Reflection and Connection
 
@@ -169,10 +167,15 @@ The Uttara Kanda references follow Hari Prasad Shastri's translation unless othe
 - [Skanda Purana, Vaishnava Khanda, Ayodhya-mahatmya, section 7](https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc371735.html): a traditional list of the nine nidhis.
 - [Rob Mayer, Oxford: Schrödinger's Treasures](https://blogs.orient.ox.ac.uk/kila/2023/07/13/schrodingers-treasures/): the variety of descriptions and interpretations of the treasures.
 
-**Traditional retellings of Surya as teacher**
+**Surya as teacher: scripture and traditional retellings**
+
+**The teacher–student relationship has a scriptural basis.** Uttara Kanda, sarga 36, records Surya's promise to teach Hanumanji when he is ready and describes his study of grammar while travelling between the mountains of sunrise and sunset. The [Shiva Purana, Shatarudra Samhita, section 20, verse 11](https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226416.html) also says he went to learn from the Sun at his mother's direction. The fuller conversation above belongs to traditional retellings. ([Uttara Kanda, sarga 36](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424802.html))
+
+Versions differ in how they describe this feat; some picture him expanding his form between the eastern and western mountains. ([Retelling by Devdutt Pattanaik](https://devdutt.com/designing-the-surya-namaskar/))
+
+Later, Shri Ram recognizes this learning through his command of language. ([Kishkindha Kanda, sarga 3, verses 28–32](https://sanskritdocuments.org/sites/valmikiramayan/kish/sarga3/kishkindharoman3.htm))
 
 - [Indian Scriptures: Hanuman, Surya as his teacher](https://www.hinduscriptures.in/gods/devta/hanuman): the guru-dakshina telling connecting his education to service of Sugriv. The Shiva Purana reference above supports Surya's direction to join Sugriv without narrating this full conversation.
-
 - [Zo Newell, Yoga International](https://yogainternational.com/article/view/the-ancient-origins-of-surya-namaskar-sun-salutation/): the moving teacher and Hanumanji's determination to keep up.
 - [Devdutt Pattanaik, Designing the Surya Namaskar](https://devdutt.com/designing-the-surya-namaskar/): includes the variant involving the eastern and western horizons. These are modern retellings, separate from the primary Uttara Kanda reference.
 
