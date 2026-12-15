@@ -4,11 +4,15 @@
 
 Perhaps you have heard an episode from family, watched it on screen, or encountered it while exploring the Hanuman Chalisa—and then heard it told differently elsewhere. Where do these accounts come from?
 
+## How does this connect with me?
+
+A story you hear at home may differ from one you see on screen or read in a text. Knowing its source helps you understand those differences and explore your tradition with curiosity. It also deepens the stories behind the Chalisa’s words and Hanumanji’s devotion to Shri Ram.
+
+## Two tellings at the heart of this guide
+
 Two names you will often encounter are **Valmiki Ramayana** and **Ramcharitmanas**. They are distinct works, composed in different languages and with different ways of telling Shri Ram’s story. Understanding who composed them, what each emphasizes and how their stories were passed on helps us recognize the sources behind the Chalisa’s references.
 
 ![Two tellings of Shri Ram’s story: Valmiki Ramayana, attributed to Maharishi Valmiki, is in Sanskrit and explores Shri Ram’s life, dharma and Hanumanji’s service. Ramcharitmanas, by Goswami Tulsidas, retells the story in Awadhi with an emphasis on devotion and grace. The Hanuman Chalisa is a separate hymn traditionally attributed to Tulsidas.](../assets/images/ramayana-two-tellings.png)
-
-Awadhi is a North Indian language; Tulsidas composed the Ramcharitmanas in the 16th century CE.
 
 There are many other Ramayana tellings across languages and traditions. This guide focuses on these two because they help us understand the stories, characters and Ram bhakti behind the Hanuman Chalisa. Knowing which work an account comes from also helps explain why familiar episodes sometimes differ.
 
@@ -55,13 +59,11 @@ This passage explains the epic’s sacred account of Valmiki’s knowledge. Hist
 
 ### Passing the story on
 
-Valmiki composes the epic and teaches it to Lava and Kusha for recitation. They share it through song, and Shri Ram invites them to sing before him and his assembly ([Bala Kanda, sarga 4](https://sanskritdocuments.org/sites/valmikiramayan/baala/sarga4/balaroman4.htm)). Tradition remembers 24,000 shlokas. The historical study of how the text developed and was transmitted is a different inquiry from this sacred origin account.
-
-Textual references: Bala Kanda, sargas 1–4; Brahma’s assurance especially 1.2.31–35 and yogic insight 1.3.2–7, with numbering checked against the chosen edition. Sources: [Bala Kanda, sarga 2](https://sanskritdocuments.org/sites/valmikiramayan/baala/sarga2/balasans2.htm) and [Bala Kanda, sarga 3](https://sanskritdocuments.org/sites/valmikiramayan/baala/sarga3/balasans3.htm)
+Valmiki composes the epic and teaches it to Lava and Kusha for recitation. They share it through song, and Shri Ram invites them to sing before him and his assembly ([Bala Kanda, sarga 4](https://sanskritdocuments.org/sites/valmikiramayan/baala/sarga4/balaroman4.htm)). Their performance shows how the narrative is shared through listening and recitation.
 
 ## Ramcharitmanas (रामचरितमानस)
 
-Goswami Tulsidas composed this Awadhi devotional retelling in the 16th century CE. It is not a literal translation of Valmiki’s epic; it emphasizes bhakti, grace and Shri Ram’s divinity. Awadhi made the narrative accessible to a wider audience.
+Goswami Tulsidas composed this devotional retelling in Awadhi, a North Indian language, in the 16th century CE. It is not a literal translation of Valmiki’s epic; it emphasizes bhakti, grace and Shri Ram’s divinity. Awadhi made the narrative accessible to a wider audience.
 
 For the fuller story of his life, Ratnavali’s influence, Hanumanji’s guidance and the devotional accounts of the Hanuman Chalisa’s composition, see [Part 4 — Goswami Tulsidas: life and spiritual journey](04-goswami-tulsidas.md). The **Hanuman Chalisa** is also traditionally attributed to him.
 
@@ -71,11 +73,9 @@ For the fuller story of his life, Ratnavali’s influence, Hanumanji’s guidanc
 
 He also recalls hearing the story from his guru as a child and coming to understand it through repeated listening. His composition draws on the Ramayana and other sacred sources, giving the story a fresh expression in Awadhi. Writing in a spoken language allowed people beyond Sanskrit-learning circles to hear, sing and reflect on it.
 
-Later devotional biographies add accounts of Shiva directing him to compose in the people’s language, and Ratnavali’s words turning his attachment toward Ram bhakti. These describe his spiritual journey in the devotional tradition; his own statement of inner joy gives us a direct explanation of his purpose as a poet.
+Later devotional biographies add accounts of divine guidance and his turn toward Ram bhakti. Part 4 explores those life stories; here, his own statement helps us understand his purpose as a poet.
 
-Verse count: one commonly circulated enumeration gives 10,902 poetic units: 9,388 chaupais, 1,172 dohas, 87 sorathas, 208 chhands and 47 shlokas. This breakdown is edition- and counting-dependent and should be verified against the edition used in the session, not treated as a universal exact total.
-
-Chaupai is the principal narrative metre; doha is a couplet; soratha reverses the doha’s metrical pattern; chhand denotes other metrical forms; shloka is a Sanskrit verse form. The Chalisa, traditionally attributed to Tulsidas, uses 40 chaupais and three dohas.
+The narrative uses chaupais and dohas, poetic forms also found in the Hanuman Chalisa. [Part 5](05-understanding-the-hanuman-chalisa.md) introduces the prayer’s structure.
 
 ## How does the story unfold? The seven Kandas
 
@@ -90,21 +90,21 @@ The sixth Kanda is called **Yuddha Kanda** in Valmiki Ramayana and **Lanka Kanda
 <details>
 <summary>Read the seven-Kanda summaries as text</summary>
 
-Bal Kanda (बाल काण्ड): Ram’s birth, childhood and marriage.
+Bala Kanda (बाल काण्ड): Shri Ram’s birth, childhood and marriage.
 
 Ayodhya Kanda (अयोध्या काण्ड): exile, Dasharatha’s death and Bharat’s devotion.
 
 Aranya Kanda (अरण्य काण्ड): forest life and Sita’s abduction.
 
-Kishkindha Kanda (किष्किन्धा काण्ड): meeting Hanuman and Sugriv, and the search for Sita.
+Kishkindha Kanda (किष्किन्धा काण्ड): meeting Hanumanji and Sugriv, and the search for Sita.
 
-Sundara Kanda (सुन्दर काण्ड): Hanuman’s journey to Lanka, meeting Sita and returning with news.
+Sundara Kanda (सुन्दर काण्ड): Hanumanji’s journey to Lanka, meeting Sita and returning with news.
 
 Yuddha Kanda / Lanka Kanda (युद्ध / लंका काण्ड): battle with Ravan and Sita’s rescue.
 
 Uttara Kanda (उत्तर काण्ड): subsequent events and teachings, with differences between the two works.
 
-Sundara Kanda is particularly important for understanding the Chalisa: it illustrates courage, discernment, humility and service to Ram.
+Sundara Kanda is particularly important for understanding the Chalisa: it illustrates courage, discernment, humility and service to Shri Ram.
 
 </details>
 
@@ -118,7 +118,7 @@ Choose one question to reflect on privately or discuss:
 2. **Compassion becoming action:** Valmiki’s compassion finds expression in poetry. When has someone else’s suffering moved you to create, speak up or help?
 3. **Passing the story on:** What would you want someone younger than you to understand about Hanumanji—and how would you share it?
 
-**Try one small step:** choose a verse of the Hanuman Chalisa that interests you. Read its meaning, identify one quality of Hanumanji it praises, and share what it means to you with someone you trust.
+**A small step:** choose a familiar Ramayana episode and identify which text or devotional tradition tells it. Share one detail you learned about its source.
 
 <details>
 <summary>More questions to explore</summary>
@@ -130,7 +130,18 @@ Choose one question to reflect on privately or discuss:
 
 </details>
 
+Continue to [Part 3 — Who is Hanumanji?](03-who-is-hanumanji.md) to follow his origins, childhood and entry into Shri Ram’s service.
+
 ## Sources and Further Reading
+
+<details>
+<summary>Poetic forms and optional verse-count note</summary>
+
+Verse count: one commonly circulated enumeration gives 10,902 poetic units: 9,388 chaupais, 1,172 dohas, 87 sorathas, 208 chhands and 47 shlokas. This edition- and counting-dependent breakdown is retained as an unverified reference note, rather than a universal exact total.
+
+Chaupai is the principal narrative metre; doha is a couplet; soratha reverses the doha’s metrical pattern; chhand denotes other metrical forms; shloka is a Sanskrit verse form. [Part 5](05-understanding-the-hanuman-chalisa.md) introduces the Chalisa’s poetic forms and structure.
+
+</details>
 
 <details>
 <summary>Sources for the seven-Kanda structure</summary>
