@@ -74,9 +74,27 @@ Surya explains the difficulty: his duties require him to keep travelling across 
 
 The fuller conversation is a traditional retelling; the scriptural passages establish Surya as his teacher. The different accounts are explained in [Sources and Further Reading](#sources-and-further-reading).
 
+## How did Hanumanji become connected with Sugriv?
+
+After his education, Surya's guidance leads Hanumanji into Sugriv's service.
+
+**Sugriv is Vali's younger brother and Surya Dev's son in the epic's divine genealogy; Vali is Indra's son.** ([Bala Kanda, sarga 17, verse 10](https://sanskritdocuments.org/sites/valmikiramayan/baala/sarga17/balaroman17.htm)) The Shiva Purana describes Hanumanji joining Sugriv at Surya's direction, with Anjana's permission, and becoming his minister. ([Shatarudra Samhita, section 20, verses 12–14](https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226416.html))
+
+A devotional retelling explains this through **guru-dakshina**, an offering of gratitude to one's teacher. After completing his studies, Hanumanji insists on offering something to Surya. Surya asks him to support and protect Sugriv. Hanumanji's service becomes his expression of gratitude. ([Traditional retelling](https://www.hinduscriptures.in/gods/devta/hanuman))
+
+When Sugriv is living in exile at Rishyamuka, afraid of Vali, Hanumanji remains his trusted adviser. On seeing Shri Ram and Lakshman approach, Sugriv sends Hanumanji to discover who they are. **His loyalty to Sugriv brings him to his first narrated meeting with Shri Ram.** ([Valmiki Ramayana, Kishkindha Kanda, sargas 2–3](https://sanskritdocuments.org/sites/valmikiramayan/kish/sarga2/kishkindharoman2.htm))
+
+## What happens when Hanumanji meets Shri Ram?
+
+Near Rishyamuka, Hanumanji approaches Shri Ram and Lakshman disguised as an ascetic and asks who they are. Shri Ram praises his learning and careful speech. Having heard their story, Hanumanji brings them to Sugriv, helping begin their alliance. ([Valmiki Ramayana, Kishkindha Kanda, sarga 3](https://sanskritdocuments.org/sites/valmikiramayan/kish/sarga3/kishkindharoman3.htm))
+
+The Ramcharitmanas makes the encounter deeply personal: Hanumanji recognizes his Lord, falls at his feet and expresses his dependence on Shri Ram's grace. ([Kishkindha Kanda, around doha 2](https://www.hariomgroup.org/hariombooks_shastra/Ramcharitmanas/Mool-Paath/Kiskindha-Kand.pdf#page=4))
+
+Devotional tradition understands this meeting as the unfolding of his divine purpose. Sugriv facilitates the encounter, while Jambavan later helps him recognize his strength. **Hanumanji's relationship with Shri Ram gives his knowledge, strength and actions their direction.**
+
 ## Looking ahead: later blessings and continuing presence
 
-Before following Hanumanji into Shri Ram's service, we look ahead to two later blessings. Their stories will return during the verse-by-verse exploration.
+His first meeting with Shri Ram begins the service celebrated throughout the Chalisa. Two later blessings help explain other names and gifts associated with him; their stories will return during the verse exploration.
 
 ### What about the eight siddhis and nine nidhis?
 
@@ -132,24 +150,6 @@ Hanumanji's extraordinary abilities arise from his divine origins and blessings.
 
 **Chiranjivi** means “long-lived.” Near the end of Uttara Kanda, Shri Ram asks Hanumanji to remain as long as Ram's story is told in the world. Hanumanji accepts, grounding the devotional understanding of his continuing presence and service. ([Uttara Kanda, sarga 108](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424883.html))
 
-## How did Hanumanji become connected with Sugriv?
-
-Returning to the end of his education, Surya's guidance leads Hanumanji into Sugriv's service.
-
-**Sugriv is Vali's younger brother and Surya Dev's son in the epic's divine genealogy; Vali is Indra's son.** ([Bala Kanda, sarga 17, verse 10](https://sanskritdocuments.org/sites/valmikiramayan/baala/sarga17/balaroman17.htm)) The Shiva Purana describes Hanumanji joining Sugriv at Surya's direction, with Anjana's permission, and becoming his minister. ([Shatarudra Samhita, section 20, verses 12–14](https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226416.html))
-
-A devotional retelling explains this through **guru-dakshina**, an offering of gratitude to one's teacher. After completing his studies, Hanumanji insists on offering something to Surya. Surya asks him to support and protect Sugriv. Hanumanji's service becomes his expression of gratitude. ([Traditional retelling](https://www.hinduscriptures.in/gods/devta/hanuman))
-
-When Sugriv is living in exile at Rishyamuka, afraid of Vali, Hanumanji remains his trusted adviser. On seeing Shri Ram and Lakshman approach, Sugriv sends Hanumanji to discover who they are. **His loyalty to Sugriv brings him to his first narrated meeting with Shri Ram.** ([Valmiki Ramayana, Kishkindha Kanda, sargas 2–3](https://sanskritdocuments.org/sites/valmikiramayan/kish/sarga2/kishkindharoman2.htm))
-
-## What happens when Hanumanji meets Shri Ram?
-
-Near Rishyamuka, Hanumanji approaches Shri Ram and Lakshman disguised as an ascetic and asks who they are. Shri Ram praises his learning and careful speech. Having heard their story, Hanumanji brings them to Sugriv, helping begin their alliance. ([Valmiki Ramayana, Kishkindha Kanda, sarga 3](https://sanskritdocuments.org/sites/valmikiramayan/kish/sarga3/kishkindharoman3.htm))
-
-The Ramcharitmanas makes the encounter deeply personal: Hanumanji recognizes his Lord, falls at his feet and expresses his dependence on Shri Ram's grace. ([Kishkindha Kanda, around doha 2](https://www.hariomgroup.org/hariombooks_shastra/Ramcharitmanas/Mool-Paath/Kiskindha-Kand.pdf#page=4))
-
-Devotional tradition understands this meeting as the unfolding of his divine purpose. Sugriv facilitates the encounter, while Jambavan later helps him recognize his strength. **Hanumanji's relationship with Shri Ram gives his knowledge, strength and actions their direction.**
-
 ## Bringing it back to the Chalisa
 
 > राम दूत अतुलित बल धामा। अंजनि पुत्र पवनसुत नामा॥
@@ -159,19 +159,7 @@ Devotional tradition understands this meeting as the unfolding of his divine pur
 
 The verse identifies him as Shri Ram's messenger, an abode of incomparable strength, Anjana's son and the son of Vayu. **Ram doot—Shri Ram's messenger—gives that strength its direction.**
 
-> महाबीर बिक्रम बजरंगी। कुमति निवार सुमति के संगी॥
->
-> *Mahabir bikram Bajrangi, kumati nivar sumati ke sangi.*  
-> — Chaupai 3
-
-Here, heroic strength is paired with sound understanding and the removal of misguided thinking. A contemporary application is to seek both courage to act and discernment about what to do.
-
-> विद्यावान गुनी अति चातुर। राम काज करिबे को आतुर॥
->
-> *Vidyavan guni ati chatur, Ram kaj karibe ko atur.*  
-> — Chaupai 7
-
-Learned, virtuous and discerning, Hanumanji is eager to carry out Shri Ram's work. His education finds expression in devoted service.
+[Chaupai 3](https://hanumanji.ai/chalisa/chaupai-03/?lang=en) pairs strength with sound understanding; [chaupai 7](https://hanumanji.ai/chalisa/chaupai-07/?lang=en) connects learning with eagerness to serve Shri Ram. Together with chaupai 2, they show how his abilities find purpose in devotion.
 
 *These are the guide's own paraphrases. See the [Hanuman Chalisa text](https://vedanta.org/wp-content/uploads/2018/03/hanuman-chalisa-booklet-1.4.pdf) for the verses.*
 
@@ -183,7 +171,9 @@ Reflect privately or discuss:
 - Who helps you recognize your abilities? Whom could you encourage in turn?
 - Where do you need more courage, and where do you need more restraint?
 
-**Try one small act of seva this week.** Use an ability to help someone—explain a difficult topic, listen attentively or complete a task quietly. If it fits your practice, offer the act to Shri Ram.
+**A small step:** remind someone of an ability they may be overlooking, using a concrete example of something they have done. Consider how that encouragement could help them act.
+
+[Part 4 — Goswami Tulsidas](04-goswami-tulsidas.md) introduces the poet whose devotion gave expression to the Hanuman Chalisa.
 
 ## Sources and Further Reading
 
