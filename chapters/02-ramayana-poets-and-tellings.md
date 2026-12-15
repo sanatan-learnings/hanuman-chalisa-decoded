@@ -63,6 +63,8 @@ Textual references: Bala Kanda, sargas 1–4; Brahma’s assurance especially 1.
 
 Goswami Tulsidas composed this Awadhi devotional retelling in the 16th century CE. It is not a literal translation of Valmiki’s epic; it emphasizes bhakti, grace and Shri Ram’s divinity. Awadhi made the narrative accessible to a wider audience.
 
+For the fuller story of his life, Ratnavali’s influence, Hanumanji’s guidance and the devotional accounts of the Hanuman Chalisa’s composition, see [Part 4 — Goswami Tulsidas: life and spiritual journey](04-goswami-tulsidas.md). The **Hanuman Chalisa** is also traditionally attributed to him.
+
 ### What inspired Tulsidas to write the Ramcharitmanas?
 
 **His devotion to Shri Ram is the starting point.** In the opening Sanskrit verses, Tulsidas describes his purpose as **svantah sukhaya (स्वान्तःसुखाय)**—for the joy of his own heart. Retelling Shri Ram’s story is itself an expression of love and devotion. ([Bala Kanda, opening shloka 7](https://www.ramcharit.in/%E0%A4%A8%E0%A4%BE%E0%A4%A8%E0%A4%BE%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%A8%E0%A4%BF%E0%A4%97%E0%A4%AE%E0%A4%BE%E0%A4%97%E0%A4%AE%E0%A4%B8%E0%A4%AE%E0%A5%8D%E0%A4%AE%E0%A4%A4%E0%A4%82/).)
@@ -70,8 +72,6 @@ Goswami Tulsidas composed this Awadhi devotional retelling in the 16th century C
 He also recalls hearing the story from his guru as a child and coming to understand it through repeated listening. His composition draws on the Ramayana and other sacred sources, giving the story a fresh expression in Awadhi. Writing in a spoken language allowed people beyond Sanskrit-learning circles to hear, sing and reflect on it.
 
 Later devotional biographies add accounts of Shiva directing him to compose in the people’s language, and Ratnavali’s words turning his attachment toward Ram bhakti. These describe his spiritual journey in the devotional tradition; his own statement of inner joy gives us a direct explanation of his purpose as a poet.
-
-The **Hanuman Chalisa** is also traditionally attributed to Tulsidas. Explore his life, devotion and other works in [Part 4 — Goswami Tulsidas](04-goswami-tulsidas.md).
 
 Verse count: one commonly circulated enumeration gives 10,902 poetic units: 9,388 chaupais, 1,172 dohas, 87 sorathas, 208 chhands and 47 shlokas. This breakdown is edition- and counting-dependent and should be verified against the edition used in the session, not treated as a universal exact total.
 
