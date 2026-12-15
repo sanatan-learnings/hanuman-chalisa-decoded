@@ -14,6 +14,12 @@ Write to readers with respect: use clear language, concrete examples and honest 
 
 The guide has seven parts. Part 4 covers Tulsidas's life and the devotional composition traditions. Part 5 introduces the Chalisa's language and structure and serves as a reading companion to the existing verse explanations on Hanumanji.ai. Match its description of the verse-page sections to the website's current format. Distinguish existing features from planned enhancements, including the per-verse reflections requested in hanuman-gpt issue #37; avoid promising a second set of verse explanations in this repository. Part 3 combines Hanumanji's origins, childhood, education and first meeting with Shri Ram; Ram bhakti is introduced there and explored further through the Chalisa verses. Part 2 combines the two Ramayana tellings with the seven-Kanda overview; that overview is a section within Part 2. Keep chapter numbers, filenames, README navigation and cross-links aligned whenever the structure changes.
 
+## Avoiding repetition
+
+Give each chapter a distinct job. Part 5 explains the prayer, the verse-page format and the reading route; Part 6 provides a shared activity, source-checking steps and reflection on learning together. Link back to explanations rather than teaching them again. Within a chapter, gather reflection questions and the suggested action under Reflection and Connection.
+
+Retain repetition that serves access or navigation: alternative text, an expandable text version of a graphic, clickable verse links and source references.
+
 ## The chapter reading flow
 
 Use the following sequence as a flexible editorial pattern. Adapt its length and headings to the subject. Do not add a debate, graphic or activity just to fill a slot.
