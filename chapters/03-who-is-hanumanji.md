@@ -52,7 +52,7 @@ The epic connects his name with the injured jaw. ([Kishkindha Kanda, sarga 66, v
 
 Brahma asks the gods to bless Hanumanji, reassuring Vayu after his son's injury.
 
-![After Brahma revives Hanumanji and Vayu restores the wind, the gods bless him for his future service to Shri Ram. Indra grants protection from his vajra; Surya grants radiance, learning and eloquence; Varuna grants protection from his waters and noose; Yama grants freedom from disease and protection from being slain in battle; Shiva and Brahma grant protection from their weapons; Vishvakarma grants protection from the celestial weapons he creates.](../assets/images/hanumanji-divine-blessings.png)
+![After Brahma revives Hanumanji and Vayu restores the wind, the gods bless him for his future service to Shri Ram. Indra grants protection from his vajra; Surya grants radiance, learning and eloquence; Varuna grants protection from his waters and noose; Yama grants freedom from disease and protection from being slain in battle; Shiva and Brahma grant protection from their weapons; Vishvakarma grants protection from the celestial weapons he creates.](../assets/images/hanumanji-divine-blessings-v2.png)
 
 These blessings build on the extraordinary abilities Hanumanji already displays in reaching toward the Sun. ([Uttara Kanda, sarga 36](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424802.html))
 
@@ -89,12 +89,22 @@ Later in his story, another blessing comes from **Sita Mata**, also called **Jan
 
 In plain language: Sita Mata grants Hanumanji the boon of **bestowing the eight siddhis and nine nidhis**. *Data* means “giver” or “bestower.” ([Hanuman Chalisa, chaupai 31](https://vedanta.org/wp-content/uploads/2018/03/hanuman-chalisa-booklet-1.4.pdf))
 
-- **Eight siddhis:** extraordinary yogic abilities, including becoming extremely small or vast.
-- **Nine nidhis:** divine treasures traditionally associated with Kubera, the deity of wealth. ([Devotional commentary on chaupai 31](https://nkbashram.org/hanuman-chalisa))
-
 The background is Hanumanji's meeting with Sita Mata in Lanka. In the Ramcharitmanas, he reassures her and credits Shri Ram's grace for his abilities. She blesses him with strength, virtue, freedom from ageing and death, and Shri Ram's continuing grace. ([Sundara Kanda, chaupais following doha 16, PDF page 10](https://www.hariomgroup.org/hariombooks_shastra/Ramcharitmanas/Mool-Paath/Sundar-Kand.pdf#page=10))
 
 **The Chalisa explicitly names the eight siddhis and nine nidhis; the Ramcharitmanas scene expresses Sita's blessing in different words.** The emphasis in the Chalisa is Hanumanji's ability to bestow these gifts upon others.
+
+### The eight siddhis
+
+![A common devotional list of eight siddhis: Anima, becoming extremely small; Mahima, becoming immensely large; Garima, becoming extraordinarily heavy; Laghima, becoming extraordinarily light; Prapti, reaching or obtaining what is otherwise inaccessible; Prakamya, accomplishing what one wills; Ishitva, lordship or mastery over natural forces; Vashitva, bringing beings or forces under control.](../assets/images/hanumanji-eight-siddhis.png)
+
+The childhood blessing passage describes his abilities without individually assigning these eight siddhis to particular gods. ([Uttara Kanda, sarga 36](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424802.html); [devotional commentary on chaupai 31](https://nkbashram.org/hanuman-chalisa))
+
+### The nine nidhis
+
+![Nine divine treasures traditionally associated with Kubera: Padma, Mahapadma, Shankha, Makara, Kachchhapa, Mukunda, Kunda, Nila and Kharva. Descriptions and symbolic interpretations vary across texts. Chaupai 31 attributes Hanumanji's ability to bestow them to Sita Mata's boon.](../assets/images/hanumanji-nine-nidhis.png)
+
+[The traditional list in Skanda Purana](https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc371735.html) · [Further context on differing descriptions of the nidhis](https://blogs.orient.ox.ac.uk/kila/2023/07/13/schrodingers-treasures/)
+
 
 ## Why is he called a Chiranjivi?
 
@@ -151,6 +161,11 @@ The Uttara Kanda references follow Hari Prasad Shastri's translation unless othe
 **Shiva Purana**
 
 - [Shatarudra Samhita, section 20](https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226416.html): Shiva's manifestation as Hanumanji, his service to Shri Ram and education under Surya. This is a distinct sacred origin account.
+
+**The nine nidhis**
+
+- [Skanda Purana, Vaishnava Khanda, Ayodhya-mahatmya, section 7](https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc371735.html): a traditional list of the nine nidhis.
+- [Rob Mayer, Oxford: Schrödinger's Treasures](https://blogs.orient.ox.ac.uk/kila/2023/07/13/schrodingers-treasures/): the variety of descriptions and interpretations of the treasures.
 
 **Traditional retellings of Surya as teacher**
 
