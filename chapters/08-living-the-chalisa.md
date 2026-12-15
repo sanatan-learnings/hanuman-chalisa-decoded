@@ -1,4 +1,4 @@
-# Part 9 — Living the Hanuman Chalisa
+# Part 8 — Living the Hanuman Chalisa
 
 > Working outline — reflection and session resources.
 
@@ -12,8 +12,8 @@ Interactive companion: [https://hanumanji.ai/](https://hanumanji.ai/) — explor
 
 # Appendix — Pending session resources
 
-Outline to develop: verse-by-verse worksheet; Sanskrit/Awadhi pronunciation and transliteration guide; selected edition and verse-number crosswalk; facilitator prompts and source-checked story cards. Parts 6–9 retain their working outlines; Part 7’s full commentary remains the next major writing stage.
+Outline to develop: verse-by-verse worksheet; Sanskrit/Awadhi pronunciation and transliteration guide; selected edition and verse-number crosswalk; facilitator prompts and source-checked story cards. Parts 5–8 retain their working outlines; Part 6’s full commentary remains the next major writing stage.
 
 ---
 
-[Start here](../README.md) · [Previous chapter](08-interactive-exploration.md)
+[Start here](../README.md) · [Previous chapter](07-interactive-exploration.md)

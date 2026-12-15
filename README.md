@@ -25,27 +25,26 @@ Explore the chronology, scriptures and seven Kandas of the Ramayana.
 - [Part 1 — Yugas & chronology](chapters/01-yugas-and-chronology.md)
 - [Part 2 — The Ramayana: Its Poets and Tellings](chapters/02-ramayana-poets-and-tellings.md)
 
-**Parts 3–5 · Hanumanji and Tulsidas**
+**Parts 3–4 · Hanumanji and Tulsidas**
 
 Discover Hanumanji’s birth, powers and Ram bhakti, followed by Tulsidas and his devotional journey.
 
 - [Part 3 — Who is Hanumanji?](chapters/03-who-is-hanumanji.md)
-- [Part 4 — Ram Bhakti](chapters/04-ram-bhakti.md)
-- [Part 5 — Tulsidas](chapters/05-goswami-tulsidas.md)
+- [Part 4 — Tulsidas](chapters/04-goswami-tulsidas.md)
 
-**Parts 6–7 · Understanding the Chalisa**
+**Parts 5–6 · Understanding the Chalisa**
 
 Explore its origin, structure and verse-by-verse explanation through recitation, meaning, associated stories, reflection and practical application.
 
-- [Part 6 — Chalisa origins](chapters/06-chalisa-origins.md)
-- [Part 7 — Verse by verse](chapters/07-verse-by-verse.md)
+- [Part 5 — Chalisa origins](chapters/05-chalisa-origins.md)
+- [Part 6 — Verse by verse](chapters/06-verse-by-verse.md)
 
-**Parts 8–9 · Reflection and practice**
+**Parts 7–8 · Reflection and practice**
 
 Bring the learning into conversation through Hanumanji.ai activities, group discussion and reflections on courage, discernment, humility and service.
 
-- [Part 8 — Hanumanji.ai](chapters/08-interactive-exploration.md)
-- [Part 9 — Living the Chalisa](chapters/09-living-the-chalisa.md)
+- [Part 7 — Hanumanji.ai](chapters/07-interactive-exploration.md)
+- [Part 8 — Living the Chalisa](chapters/08-living-the-chalisa.md)
 
 ## Feedback
 

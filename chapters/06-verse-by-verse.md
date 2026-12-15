@@ -1,4 +1,4 @@
-# Part 7 — Decoding all 40 chaupais and 3 dohas
+# Part 6 — Decoding all 40 chaupais and 3 dohas
 
 > Outline — the full commentary on all 40 chaupais and 3 dohas is pending.
 
@@ -6,4 +6,4 @@ For each verse: पाठ (recitation), अर्थ (meaning), कथा (assoc
 
 ---
 
-[Start here](../README.md) · [Previous chapter](06-chalisa-origins.md) · [Next chapter](08-interactive-exploration.md)
+[Start here](../README.md) · [Previous chapter](05-chalisa-origins.md) · [Next chapter](07-interactive-exploration.md)

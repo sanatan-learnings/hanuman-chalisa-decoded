@@ -1,8 +1,8 @@
-# Part 8 — Interactive exploration using Hanumanji.ai
+# Part 7 — Interactive exploration using Hanumanji.ai
 
 > Working outline — activities and facilitator prompts.
 
-## 8. Questions to explore together
+## Questions to explore together
 
 Why does someone with extraordinary powers choose to serve rather than rule? What is the difference between possessing strength and knowing how to use it? Have you ever needed someone like Jambavan to remind you of your own potential?
 
@@ -14,4 +14,4 @@ Facilitator prompts: What changes when power serves a purpose? Who has been your
 
 ---
 
-[Start here](../README.md) · [Previous chapter](07-verse-by-verse.md) · [Next chapter](09-living-the-chalisa.md)
+[Start here](../README.md) · [Previous chapter](06-verse-by-verse.md) · [Next chapter](08-living-the-chalisa.md)

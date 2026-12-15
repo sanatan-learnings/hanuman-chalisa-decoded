@@ -71,7 +71,7 @@ He also recalls hearing the story from his guru as a child and coming to underst
 
 Later devotional biographies add accounts of Shiva directing him to compose in the people’s language, and Ratnavali’s words turning his attachment toward Ram bhakti. These describe his spiritual journey in the devotional tradition; his own statement of inner joy gives us a direct explanation of his purpose as a poet.
 
-The **Hanuman Chalisa** is also traditionally attributed to Tulsidas. Explore his life, devotion and other works in [Part 5 — Goswami Tulsidas](05-goswami-tulsidas.md).
+The **Hanuman Chalisa** is also traditionally attributed to Tulsidas. Explore his life, devotion and other works in [Part 4 — Goswami Tulsidas](04-goswami-tulsidas.md).
 
 Verse count: one commonly circulated enumeration gives 10,902 poetic units: 9,388 chaupais, 1,172 dohas, 87 sorathas, 208 chhands and 47 shlokas. This breakdown is edition- and counting-dependent and should be verified against the edition used in the session, not treated as a universal exact total.
 

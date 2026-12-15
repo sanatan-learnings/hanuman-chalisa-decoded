@@ -1,4 +1,4 @@
-# Part 5 — Goswami Tulsidas: life and spiritual journey
+# Part 4 — Goswami Tulsidas: life and spiritual journey
 
 ## Who was the poet behind the Hanuman Chalisa—and what inspired his prayer?
 
@@ -119,7 +119,7 @@ Choose one question to reflect on privately or discuss:
 
 </details>
 
-[Part 6](06-chalisa-origins.md) turns to the Chalisa’s language, name and structure before we explore the verses themselves.
+[Part 5](05-chalisa-origins.md) turns to the Chalisa’s language, name and structure before we explore the verses themselves.
 
 ## Sources and Further Reading
 
@@ -153,4 +153,4 @@ Choose one question to reflect on privately or discuss:
 
 ---
 
-[Start here](../README.md) · [Previous chapter](04-ram-bhakti.md) · [Next chapter](06-chalisa-origins.md)
+[Start here](../README.md) · [Previous chapter](03-who-is-hanumanji.md) · [Next chapter](05-chalisa-origins.md)

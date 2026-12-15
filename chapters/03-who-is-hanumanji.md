@@ -142,7 +142,13 @@ A devotional retelling explains this through **guru-dakshina**, an offering of g
 
 When Sugriv is living in exile at Rishyamuka, afraid of Vali, Hanumanji remains his trusted adviser. On seeing Shri Ram and Lakshman approach, Sugriv sends Hanumanji to discover who they are. **His loyalty to Sugriv brings him to his first narrated meeting with Shri Ram.** ([Valmiki Ramayana, Kishkindha Kanda, sargas 2–3](https://sanskritdocuments.org/sites/valmikiramayan/kish/sarga2/kishkindharoman2.htm))
 
-[Part 4 — Hanumanji's journey of Ram bhakti](04-ram-bhakti.md) takes up his meeting with Shri Ram and the devotion that follows.
+## What happens when Hanumanji meets Shri Ram?
+
+Near Rishyamuka, Hanumanji approaches Shri Ram and Lakshman disguised as an ascetic and asks who they are. Shri Ram praises his learning and careful speech. Having heard their story, Hanumanji brings them to Sugriv, helping begin their alliance. ([Valmiki Ramayana, Kishkindha Kanda, sarga 3](https://sanskritdocuments.org/sites/valmikiramayan/kish/sarga3/kishkindharoman3.htm))
+
+The Ramcharitmanas makes the encounter deeply personal: Hanumanji recognizes his Lord, falls at his feet and expresses his dependence on Shri Ram's grace. ([Kishkindha Kanda, around doha 2](https://www.hariomgroup.org/hariombooks_shastra/Ramcharitmanas/Mool-Paath/Kiskindha-Kand.pdf#page=4))
+
+Devotional tradition understands this meeting as the unfolding of his divine purpose. Sugriv facilitates the encounter, while Jambavan later helps him recognize his strength. **Hanumanji's relationship with Shri Ram gives his knowledge, strength and actions their direction.**
 
 ## Bringing it back to the Chalisa
 
@@ -159,6 +165,13 @@ The verse identifies him as Shri Ram's messenger, an abode of incomparable stren
 > — Chaupai 3
 
 Here, heroic strength is paired with sound understanding and the removal of misguided thinking. A contemporary application is to seek both courage to act and discernment about what to do.
+
+> विद्यावान गुनी अति चातुर। राम काज करिबे को आतुर॥
+>
+> *Vidyavan guni ati chatur, Ram kaj karibe ko atur.*  
+> — Chaupai 7
+
+Learned, virtuous and discerning, Hanumanji is eager to carry out Shri Ram's work. His education finds expression in devoted service.
 
 *These are the guide's own paraphrases. See the [Hanuman Chalisa text](https://vedanta.org/wp-content/uploads/2018/03/hanuman-chalisa-booklet-1.4.pdf) for the verses.*
 
@@ -189,6 +202,7 @@ The Uttara Kanda references follow Hari Prasad Shastri's translation unless othe
 
 **Ramcharitmanas**
 
+- [Kishkindha Kanda, around doha 2, PDF page 4](https://www.hariomgroup.org/hariombooks_shastra/Ramcharitmanas/Mool-Paath/Kiskindha-Kand.pdf#page=4): Hanumanji recognizes Shri Ram and expresses dependence on his grace.
 - [Sundara Kanda, chaupais following doha 16, PDF page 10](https://www.hariomgroup.org/hariombooks_shastra/Ramcharitmanas/Mool-Paath/Sundar-Kand.pdf#page=10): Sita Mata blesses Hanumanji after he reassures her in Lanka.
 
 **Shiva Purana**
@@ -217,7 +231,7 @@ Later, Shri Ram recognizes this learning through his command of language. ([Kish
 **Hanuman Chalisa**
 
 - [Neem Karoli Baba Ashram and Hanuman Temple: commentary on chaupai 31](https://nkbashram.org/hanuman-chalisa): a devotional explanation of the siddhis and nidhis.
-- [Text and transliteration, Vedanta Society of Southern California](https://vedanta.org/wp-content/uploads/2018/03/hanuman-chalisa-booklet-1.4.pdf): chaupais 2, 3, 6, 18 and 31 inform this chapter. The English explanations in this guide are our own paraphrases; the linked publication's translation retains its own rights.
+- [Text and transliteration, Vedanta Society of Southern California](https://vedanta.org/wp-content/uploads/2018/03/hanuman-chalisa-booklet-1.4.pdf): chaupais 2, 3, 6, 7, 18 and 31 inform this chapter. The English explanations in this guide are our own paraphrases; the linked publication's translation retains its own rights.
 
 </details>
 
@@ -234,4 +248,4 @@ Later, Shri Ram recognizes this learning through his command of language. ([Kish
 
 ---
 
-[Start here](../README.md) · [Previous chapter](02-ramayana-poets-and-tellings.md) · [Next chapter](04-ram-bhakti.md)
+[Start here](../README.md) · [Previous chapter](02-ramayana-poets-and-tellings.md) · [Next chapter](04-goswami-tulsidas.md)
