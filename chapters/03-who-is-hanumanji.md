@@ -52,7 +52,7 @@ The epic connects his name with the injured jaw. ([Kishkindha Kanda, sarga 66, v
 
 Brahma asks the gods to bless Hanumanji, reassuring Vayu after his son's injury.
 
-![After Brahma revives Hanumanji and Vayu restores the wind, the gods bless him for his future service to Shri Ram. Indra grants protection from his vajra; Surya grants radiance, learning and eloquence; Varuna grants protection from his waters and noose; Yama grants freedom from disease and protection from being slain in battle; Shiva and Brahma grant protection from their weapons; Vishvakarma grants protection from the celestial weapons he creates.](../assets/images/hanumanji-divine-blessings-v2.png)
+![After Brahma revives Hanumanji and Vayu restores the wind, the gods bless him for his future service to Shri Ram. Indra grants protection from his vajra; Surya grants radiance, learning and eloquence; Varuna grants protection from his waters and noose; Yama grants freedom from disease and protection from being slain in battle; Shiva and Brahma grant protection from their weapons; Vishvakarma grants protection from the celestial weapons he creates.](../assets/images/hanumanji-divine-blessings-heptagon.png)
 
 These blessings build on the extraordinary abilities Hanumanji already displays in reaching toward the Sun. ([Uttara Kanda, sarga 36](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424802.html))
 
@@ -80,7 +80,7 @@ Much later, during the search for Sita, **Jambavan becomes that reminder**. He r
 
 ## How did Hanumanji become connected with Sugriv?
 
-**Sugriv is Vali's younger brother and is associated with Surya Dev as his son.** The Shiva Purana describes Hanumanji joining Sugriv at Surya's direction, with Anjana's permission, and becoming his minister. ([Shatarudra Samhita, section 20, verses 12–14](https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226416.html))
+**Sugriv is Vali's younger brother and Surya Dev's son in the epic's divine genealogy; Vali is Indra's son.** ([Bala Kanda, sarga 17, verse 10](https://sanskritdocuments.org/sites/valmikiramayan/baala/sarga17/balaroman17.htm)) The Shiva Purana describes Hanumanji joining Sugriv at Surya's direction, with Anjana's permission, and becoming his minister. ([Shatarudra Samhita, section 20, verses 12–14](https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226416.html))
 
 A devotional retelling explains this through **guru-dakshina**, an offering of gratitude to one's teacher. After completing his studies, Hanumanji insists on offering something to Surya. Surya asks him to support and protect Sugriv. Hanumanji's service becomes his expression of gratitude. ([Traditional retelling](https://www.hinduscriptures.in/gods/devta/hanuman))
 
@@ -101,18 +101,11 @@ The background is Hanumanji's meeting with Sita Mata in Lanka. In the Ramcharitm
 
 **The Chalisa explicitly names the eight siddhis and nine nidhis; the Ramcharitmanas scene expresses Sita's blessing in different words.** The emphasis in the Chalisa is Hanumanji's ability to bestow these gifts upon others.
 
-### The eight siddhis
+### The eight siddhis and nine nidhis
 
-![A common devotional list of eight siddhis: Anima, becoming extremely small; Mahima, becoming immensely large; Garima, becoming extraordinarily heavy; Laghima, becoming extraordinarily light; Prapti, reaching or obtaining what is otherwise inaccessible; Prakamya, accomplishing what one wills; Ishitva, lordship or mastery over natural forces; Vashitva, bringing beings or forces under control.](../assets/images/hanumanji-eight-siddhis.png)
+![Two panels explain the eight siddhis and name the nine nidhis. Siddhis: Anima, becoming small; Mahima, becoming large; Garima, becoming heavy; Laghima, becoming light; Prapti, reaching the inaccessible; Prakamya, accomplishing one's will; Ishitva, mastery over natural forces; Vashitva, bringing beings or forces under control. Nidhi name meanings and associations: Padma, lotus; Mahapadma, great lotus; Shankha, conch; Makara, mythical aquatic creature; Kachchhapa, tortoise; Mukunda, meaning uncertain; Kunda, jasmine; Nila, blue gem or sapphire; Kharva, dwarf. Lists and interpretations vary.](../assets/images/hanumanji-siddhis-and-nidhis.png)
 
-The childhood blessing passage describes his abilities without individually assigning these eight siddhis to particular gods. ([Uttara Kanda, sarga 36](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424802.html); [devotional commentary on chaupai 31](https://nkbashram.org/hanuman-chalisa))
-
-### The nine nidhis
-
-![Nine divine treasures traditionally associated with Kubera: Padma, Mahapadma, Shankha, Makara, Kachchhapa, Mukunda, Kunda, Nila and Kharva. Descriptions and symbolic interpretations vary across texts. Chaupai 31 attributes Hanumanji's ability to bestow them to Sita Mata's boon.](../assets/images/hanumanji-nine-nidhis.png)
-
-[The traditional list in Skanda Purana](https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc371735.html) · [Further context on differing descriptions of the nidhis](https://blogs.orient.ox.ac.uk/kila/2023/07/13/schrodingers-treasures/)
-
+The childhood blessing passage does not individually assign these eight siddhis to particular gods. The nidhi labels explain their names and traditional associations; descriptions of the treasures vary across texts. ([Uttara Kanda, sarga 36](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424802.html); [devotional commentary](https://nkbashram.org/hanuman-chalisa); [Skanda Purana's list](https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc371735.html); [Oxford discussion of the nidhi names](https://blogs.orient.ox.ac.uk/kila/2023/07/13/schrodingers-treasures/))
 
 ## Why is he called a Chiranjivi?
 
