@@ -36,12 +36,9 @@ Several places preserve birthplace traditions: **Anjanadri near Hampi** in Karna
 
 These names describe **different relationships that coexist in devotional understanding**:
 
-- **Shiva's avatar** describes his divine identity. The Shiva Purana presents Hanumanji as a manifestation, or *amsha* (portion), of Shiva, born to assist Shri Ram. **Mahadev** and **Shankar** are names for Shiva; the Chalisa's expression **Shankar Suvan** recalls this connection.
-- **Vayu Putra / Pavanputra** means son of Vayu Dev, the wind deity, who has a divine role in his birth. **Pavan Sut** and **Maruti** also recall this relationship.
-- **Kesari Putra / Kesari Nandan** means son of Kesari, his father and a vanara chief. Vanaras are the monkey-like beings who play a central role in the Ramayana.
-- **Anjana Putra / Anjaneya** means son of Anjana, his mother. The Chalisa calls him **Anjani Putra**.
+![Hanumanji, devoted to Shri Ram, connected to Shiva as his divine manifestation, Vayu Dev as divine father, Anjana as mother and Kesari as father. The diagram includes the names Avatar or amsha of Shiva, Vayu Putra or Pavanputra, Anjaneya or Anjani Putra, and Kesari Putra or Kesari Nandan.](../assets/images/hanumanji-relationships.png)
 
-In devotional understanding, Hanumanji can therefore be **Shiva's manifestation, Vayu's son, and the son of Anjana and Kesari**.
+An *amsha* is a portion or manifestation. **Mahadev** and **Shankar** are names for Shiva; the Chalisa's expression **Shankar Suvan** recalls this connection. **Pavan Sut** and **Maruti** also recall his relationship with Vayu Dev. Kesari is a vanara chief; vanaras are the monkey-like beings central to the Ramayana.
 
 The [Shiva Purana, Shatarudra Samhita, section 20](https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226416.html) emphasizes his identity as Shiva's manifestation. Jambavan's account in the [Valmiki Ramayana, Kishkindha Kanda, sarga 66](https://sanskritdocuments.org/sites/valmikiramayan/kish/sarga66/kishkindharoman66.htm) emphasizes Anjana, Kesari and Vayu. These texts preserve distinct birth accounts, while devotional tradition brings these relationships together.
 
