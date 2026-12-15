@@ -2,140 +2,83 @@
 
 ## What makes Hanumanji powerful—and what gives that power a purpose?
 
-You may recognize Hanumanji carrying a mountain, leaping across the ocean or kneeling before Shri Ram. How do these images belong to the same person?
-
-His story brings together extraordinary strength, a student's eagerness to learn and a devotee's willingness to serve. This chapter explores his origins and childhood, the meaning of his names, and how those beginnings prepare us to understand the Hanuman Chalisa.
+You may recognize Hanumanji carrying a mountain, leaping across the ocean or kneeling before Shri Ram. His origins and childhood help explain how extraordinary strength, learning and devotion come together in the Hanuman Chalisa.
 
 ## How does this connect with me?
 
-You may be figuring out what you are good at, whose guidance to trust or what deserves your effort. Hanumanji's story invites us to explore those questions through **bhakti—devotion—and seva—service**.
-
-- **Strength needs direction.** What do you use your abilities for? Who benefits from them?
-- **Being capable and being a learner belong together.** Hanumanji's learning is as important to his story as his physical power.
-- **Encouragement matters.** Sometimes another person helps us recognize a capacity we have stopped seeing in ourselves.
-
-For Hanumanji, these qualities find their purpose in devotion to Shri Ram. That relationship connects the childhood stories to the Chalisa we recite today.
-
-## Why did Hanumanji incarnate?
-
-In devotional language, an **avatar** is a divine descent or manifestation. The Shiva Purana presents Hanumanji as Shiva's manifestation, born to assist Shri Ram, Vishnu's incarnation. His arrival is understood through the service he will offer. ([Shiva Purana, Shatarudra Samhita, section 20](https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226416.html))
-
-This gives us a starting point: Hanumanji's power has a purpose beyond himself. As we read about his abilities, we can also ask what he does with them.
-
-The accounts below draw chiefly on the Valmiki Ramayana and Shiva Purana. They preserve different sacred tellings; we identify those differences where they affect the story.
-
-## When and where was he born?
-
-Hanumanji belongs to the Treta Yuga setting of Shri Ram's story. An exact calendar year for his birth has not been historically established; [Part 1](01-yugas-and-chronology.md) explains why traditional chronology and modern dating proposals give different kinds of answers.
-
-**Hanuman Jayanti**, the celebration of his birth, is commonly observed on **Chaitra Purnima**, the full moon of Chaitra, roughly **March or April**. Regional traditions observe other dates. ([Festival background](https://www.drikpanchang.com/festivals/hanuman-jayanti/info/hanuman-jayanti.html))
-
-Several places preserve birthplace traditions: **Anjanadri near Hampi** in Karnataka, **Anjaneri near Nashik** in Maharashtra, **Anjan Dham** in Jharkhand and **Tirumala** in Andhra Pradesh. These are important places of devotion; their competing claims do not establish one universally accepted historical location. ([Karnataka Tourism](https://karnatakatourism.org/en/attractions/anjanadri-hill/); [report on the competing traditions](https://www.tribuneindia.com/news/nation/ttd-declares-anjanadri-in-tirumala-is-hanumans-birthplace-242216/))
+You may be discovering your abilities, choosing whose guidance to trust or wondering where to direct your effort. Hanumanji's story invites us to consider how we use our strengths through **bhakti—devotion—and seva—service**.
 
 ## Shiva's avatar, Vayu Putra and Kesari's son: how can all three be true?
 
-These names describe **different relationships that coexist in devotional understanding**:
+An **avatar** is a divine descent or manifestation; an **amsha** is a portion or manifestation. The Shiva Purana describes Hanumanji as Shiva's manifestation, born to assist Shri Ram. His divine identity and parental relationships coexist in devotional understanding:
 
-![Hanumanji, devoted to Shri Ram, connected to Shiva as his divine manifestation, Vayu Dev as divine father, Anjana as mother and Kesari as father. The diagram includes the names Avatar or amsha of Shiva, Vayu Putra or Pavanputra, Anjaneya or Anjani Putra, and Kesari Putra or Kesari Nandan.](../assets/images/hanumanji-relationships.png)
+![Hanumanji, devoted to Shri Ram, connected to Shiva as his divine manifestation, Vayu Dev as divine father, Anjana as mother and Kesari as father. Names include Avatar or amsha of Shiva, Vayu Putra or Pavanputra, Anjaneya or Anjani Putra, and Kesari Putra or Kesari Nandan.](../assets/images/hanumanji-relationships.png)
 
-An *amsha* is a portion or manifestation. **Mahadev** and **Shankar** are names for Shiva; the Chalisa's expression **Shankar Suvan** recalls this connection. **Pavan Sut** and **Maruti** also recall his relationship with Vayu Dev. Kesari is a vanara chief; vanaras are the monkey-like beings central to the Ramayana.
+**Mahadev** and **Shankar** are names for Shiva; **Shankar Suvan** in the Chalisa recalls this connection. **Pavan Sut** and **Maruti** also refer to Hanumanji's relationship with Vayu Dev. Kesari is a vanara chief; vanaras are the monkey-like beings central to the Ramayana.
 
-The [Shiva Purana, Shatarudra Samhita, section 20](https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226416.html) emphasizes his identity as Shiva's manifestation. Jambavan's account in the [Valmiki Ramayana, Kishkindha Kanda, sarga 66](https://sanskritdocuments.org/sites/valmikiramayan/kish/sarga66/kishkindharoman66.htm) emphasizes Anjana, Kesari and Vayu. These texts preserve distinct birth accounts, while devotional tradition brings these relationships together.
+The birth accounts differ: the [Shiva Purana, Shatarudra Samhita, section 20](https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226416.html) describes Shiva's incarnation, while [Kishkindha Kanda, sarga 66](https://sanskritdocuments.org/sites/valmikiramayan/kish/sarga66/kishkindharoman66.htm) recounts Anjana, Kesari and Vayu's roles.
 
-## Why did he leap toward the Sun—and how did he get his name?
+## When and where was he born?
 
-As a child, Hanumanji sees the rising Sun and takes it for a fruit. He leaps toward it. Indra, king of the devas, intervenes with his **vajra**, or thunderbolt; Hanumanji falls and injures his jaw. Vayu, distressed, withdraws the wind, and living beings suffer. The gods intervene and bless the child.
+Hanumanji belongs to the Treta Yuga setting of Shri Ram's story. His exact birth year has not been historically established; [Part 1](01-yugas-and-chronology.md) explores the chronology.
 
-Jambavan tells this story in [Kishkindha Kanda, sarga 66, verses 21–29](https://sanskritdocuments.org/sites/valmikiramayan/kish/sarga66/kishkindharoman66.htm). The epic connects Hanumanji's name with the injured jaw.
+**Hanuman Jayanti** is commonly celebrated on **Chaitra Purnima**, the full moon of Chaitra, roughly **March or April**. Regional traditions observe other dates. ([Festival background](https://www.drikpanchang.com/festivals/hanuman-jayanti/info/hanuman-jayanti.html))
 
-**Hanu** means “jaw”; **Hanuman** is commonly explained as “one with a prominent or large jaw.” The linguistic meaning and the story behind the name help explain each other. ([Sanskrit dictionary entry](https://kosha.app/word/sa/%E0%A4%B9%E0%A4%A8%E0%A5%81%E0%A4%AE%E0%A4%A4%E0%A5%8D?q=%E0%A4%B9%E0%A4%A8%E0%A5%81%E0%A4%AE%E0%A4%A4%E0%A4%BE&scope=kosha))
+Birthplace traditions include **Anjanadri near Hampi**, **Anjaneri near Nashik**, **Anjan Dham in Jharkhand** and **Tirumala**. No single historical location is universally established. ([Karnataka Tourism](https://karnatakatourism.org/en/attractions/anjanadri-hill/); [competing traditions](https://www.tribuneindia.com/news/nation/ttd-declares-anjanadri-in-tirumala-is-hanumans-birthplace-242216/))
 
-Was Anjaneya his original birth name? It means “son of Anjana.” The passages cited here explain his names and relationships without identifying a separate, universally agreed birth name.
+## What happened when he reached for the Sun?
 
-## What blessings did the gods give him?
+As a child, Hanumanji mistakes the rising Sun for a fruit and leaps toward it. Indra, king of the devas, intervenes with his **vajra**, or thunderbolt. Hanumanji falls and injures his jaw. Vayu, distressed, withdraws the wind, causing living beings to suffer. The gods intervene and bless the child. ([Kishkindha Kanda, sarga 66, verses 21–29](https://sanskritdocuments.org/sites/valmikiramayan/kish/sarga66/kishkindharoman66.htm))
 
-Uttara Kanda describes the gods restoring Hanumanji and granting boons: Indra protects him from the vajra; Surya grants radiance and promises learning and eloquence; Brahma and other deities grant further protections. ([Uttara Kanda, sarga 36](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424802.html))
+The epic connects his name with this injury. **Hanu** means “jaw”; **Hanuman** is commonly explained as “one with a prominent or large jaw.” Anjaneya means “son of Anjana”; the cited passages do not identify a separate, universally agreed birth name. ([Sanskrit dictionary](https://kosha.app/word/sa/%E0%A4%B9%E0%A4%A8%E0%A5%81%E0%A4%AE%E0%A4%A4%E0%A5%8D?q=%E0%A4%B9%E0%A4%A8%E0%A5%81%E0%A4%AE%E0%A4%A4%E0%A4%BE&scope=kosha))
 
-These blessings prepare him for the tasks ahead. Notice that knowledge and speech appear alongside physical protection.
+Uttara Kanda details the boons: Indra grants protection from the vajra, Surya promises radiance and learning, and Brahma and other deities grant further protections. ([Uttara Kanda, sarga 36](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424802.html))
+
+*Chaupai 18 recalls this Sun-as-fruit episode. Its devotional wording does not establish a scientific measurement of the Earth–Sun distance.*
 
 ## How did Surya Dev become his teacher?
 
-Surya Dev, the Sun deity, becomes Hanumanji's teacher. Uttara Kanda describes him studying grammar with Surya and travelling from sunrise to sunset as he learns. The Shiva Purana also describes his education under the Sun. ([Uttara Kanda, sarga 36](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424802.html); [Shiva Purana, section 20, verse 11](https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226416.html))
-
-When Shri Ram later hears him speak, he recognizes his command of the Vedas and grammar. His education becomes visible in the care with which he communicates. ([Kishkindha Kanda, sarga 3, verses 28–32](https://sanskritdocuments.org/sites/valmikiramayan/kish/sarga3/kishkindharoman3.htm))
-
-For a reader today, this offers a useful reflection: how we listen, choose words and speak to someone can be an expression of care.
+Surya Dev, the Sun deity, teaches Hanumanji. Uttara Kanda describes him studying grammar while travelling from sunrise to sunset. Later, Shri Ram recognizes his knowledge of the Vedas and grammar through his speech. ([Uttara Kanda, sarga 36](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424802.html); [Kishkindha Kanda, sarga 3, verses 28–32](https://sanskritdocuments.org/sites/valmikiramayan/kish/sarga3/kishkindharoman3.htm))
 
 ## Why did he forget his strength?
 
-In Uttara Kanda, the young Hanumanji disturbs sages and their practices. They curse him to lose awareness of his strength for a time, until it comes to be remembered. ([Uttara Kanda, sarga 36](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424802.html))
+The young Hanumanji disturbs sages during their practices. In Uttara Kanda, they curse him to lose awareness of his strength for a time, until it comes to be remembered. Much later, during the search for Sita, Jambavan reminds him of his abilities and encourages him to cross the ocean. ([Uttara Kanda, sarga 36](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424802.html); [Kishkindha Kanda, sarga 66](https://sanskritdocuments.org/sites/valmikiramayan/kish/sarga66/kishkindharoman66.htm))
 
-Much later, during the search for Sita, Jambavan reminds him of his birth, abilities and capacity to cross the ocean. Hanumanji already possesses that strength; Jambavan's encouragement helps bring it into action. ([Kishkindha Kanda, sarga 66](https://sanskritdocuments.org/sites/valmikiramayan/kish/sarga66/kishkindharoman66.htm))
-
-The episode gives us something to reflect on: guidance can help us recognize what we are capable of and use it in service.
-
-## How did he meet Shri Ram?
-
-While serving Sugriv, Hanumanji approaches Shri Ram and Lakshman as Sugriv's envoy, disguised as an ascetic. Their conversation begins a relationship central to the Ramayana and the Chalisa. ([Kishkindha Kanda, sarga 3](https://sanskritdocuments.org/sites/valmikiramayan/kish/sarga3/kishkindharoman3.htm))
-
-[Part 4 — Hanumanji's journey of Ram bhakti](04-ram-bhakti.md) explores that meeting and how his devotion expresses itself through action.
+Hanumanji already possesses the strength. Jambavan helps him recognize it and act.
 
 ## Why is he called a Chiranjivi?
 
-**Chiranjivi** means “long-lived”; in devotional usage, Hanumanji is revered as continuing to live and serve across the ages.
-
-Near the end of Uttara Kanda, Shri Ram asks him to remain as long as Ram's story is told in the world. Hanumanji accepts. His continuing presence is connected to continuing devotion. ([Uttara Kanda, sarga 108](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424883.html))
-
-For devotees, this expresses the assurance that Hanumanji remains connected with Shri Ram's name and story.
+**Chiranjivi** means “long-lived.” Near the end of Uttara Kanda, Shri Ram asks Hanumanji to remain as long as Ram's story is told in the world. Hanumanji accepts, grounding the devotional understanding of his continuing presence and service. ([Uttara Kanda, sarga 108](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424883.html))
 
 ## Bringing it back to the Chalisa
-
-### His identity begins with service
 
 > राम दूत अतुलित बल धामा। अंजनि पुत्र पवनसुत नामा॥
 >
 > *Ram doot atulit bal dhama, Anjani putra Pavansut nama.*  
 > — Chaupai 2
 
-In plain language: Hanumanji is Shri Ram's messenger, an abode of incomparable strength, Anjana's son and the son of the wind deity.
-
-We now have the background to recognize these relationships. **Ram doot—Shri Ram's messenger—also tells us what his strength serves.**
-
-### Strength and understanding belong together
+The verse identifies him as Shri Ram's messenger, an abode of incomparable strength, Anjana's son and the son of Vayu. **Ram doot—Shri Ram's messenger—gives that strength its direction.**
 
 > महाबीर बिक्रम बजरंगी। कुमति निवार सुमति के संगी॥
 >
 > *Mahabir bikram Bajrangi, kumati nivar sumati ke sangi.*  
 > — Chaupai 3
 
-The verse praises his heroic strength and his association with sound understanding, dispelling misguided thinking. A contemporary reflection is to ask for both the courage to act and the discernment to choose an action well.
+Here, heroic strength is paired with sound understanding and the removal of misguided thinking. A contemporary application is to seek both courage to act and discernment about what to do.
 
-Two other verses now have more context:
+*These are the guide's own paraphrases. See the [Hanuman Chalisa text](https://vedanta.org/wp-content/uploads/2018/03/hanuman-chalisa-booklet-1.4.pdf) for the verses.*
 
-- **Chaupai 6** names Shankar and Kesari, recalling his divine and family relationships.
-- **Chaupai 18** recalls the Sun-as-fruit episode. It is devotional poetry; treating its wording as a scientifically established Earth–Sun measurement goes beyond what the verse establishes.
-
-*The explanations above are paraphrases for this guide. See the [Hanuman Chalisa text](https://vedanta.org/wp-content/uploads/2018/03/hanuman-chalisa-booklet-1.4.pdf) for the verses.*
+How does this devotion begin? Hanumanji first approaches Shri Ram and Lakshman as Sugriv's envoy, disguised as an ascetic. [Part 4 — Hanumanji's journey of Ram bhakti](04-ram-bhakti.md) explores their meeting, narrated in Kishkindha Kanda, sarga 3.
 
 ## Reflection and Connection
 
 Reflect privately or discuss:
 
-- Which quality draws you toward Hanumanji: courage, curiosity, learning, humility or devotion? What in his story makes you choose it?
-- Who has helped you recognize a strength you had overlooked? How could you offer that kind of encouragement to someone else?
-- What might change if you asked, “How can I use this ability in service?” before asking, “Will people notice me?”
-
-**Try one small act of seva this week.** Use an ability you already have to help someone: explain a difficult topic, complete a task quietly or listen with attention. If it fits your practice, begin by offering the act to Shri Ram. Afterwards, consider what you learned about your intention.
-
-<details>
-<summary>Questions for deeper exploration</summary>
-
-- How does being a devoted student fit with being extraordinarily powerful?
+- Which part of Hanumanji's story connects with something you are experiencing?
+- Who helps you recognize your abilities? Whom could you encourage in turn?
 - Where do you need more courage, and where do you need more restraint?
-- How do you understand the relationship between divine blessing and personal effort?
-- What does Hanumanji's wish to remain connected with Shri Ram's story suggest about devotion?
 
-</details>
+**Try one small act of seva this week.** Use an ability to help someone—explain a difficult topic, listen attentively or complete a task quietly. If it fits your practice, offer the act to Shri Ram.
 
 ## Sources and Further Reading
 
