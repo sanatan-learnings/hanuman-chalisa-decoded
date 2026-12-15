@@ -106,8 +106,6 @@ The Valmiki Ramayana’s composition and transmission, and Tulsidas’s later co
 
 In life, you will encounter thoughtful people who disagree, evidence that leaves gaps, and questions without a clear answer. It is okay to say, **“I do not know yet.”** You can listen, examine the reasoning and stay open to learning without feeling pressured to choose a side immediately.
 
-Living with ambiguity means allowing a question to remain open while continuing to seek understanding. You can change your mind as you learn more.
-
 The Ramayana timeline gives us a chance to practise that patience. We can acknowledge the unresolved dates and still ask a question that speaks directly to our lives: **What can Hanumanji teach me about how to live?**
 
 His courage, humility, discernment, selfless service and devotion to Shri Ram give us something to reflect on and put into practice today. We do not have to settle every chronology question before beginning that exploration.
@@ -132,9 +130,9 @@ Choose one question to think about or discuss:
 2. How do you respond when two people you respect give different answers? Can you leave the question open while continuing to learn?
 3. Even while the timeline remains unresolved, which part of Hanumanji’s example feels most relevant to you today: learning, courage, humility, seva (selfless service), or bhakti (devotion)? Why?
 
-**Try one small step:** choose a skill you already have and use it to help someone this week. If you recite the Chalisa, return to chaupai 7 and reflect on offering that effort to Shri Ram.
+**A small step:** write down one timeline claim you have heard, the source offered for it and one question you still have. Practise leaving that question open while continuing to learn.
 
-The next chapter introduces the scriptures and storytellers behind the accounts we will explore.
+[Part 2 — The Ramayana: Its Poets and Tellings](02-ramayana-poets-and-tellings.md) introduces the texts behind these accounts and how their stories came to be told.
 
 ## Sources and Further Reading
 
