@@ -1,36 +1,48 @@
 # Part 3 — Who is Hanumanji?
 
-## What makes Hanumanji powerful—and what gives that power a purpose?
+## Where does Hanumanji's story begin?
 
-You may recognize Hanumanji carrying a mountain, leaping across the ocean or kneeling before Shri Ram. His origins and childhood help explain how extraordinary strength, learning and devotion come together in the Hanuman Chalisa.
+Before the ocean crossing and the mountain he carries, there is a birth story, a family and a child who reaches for the Sun. We begin there to understand the names we encounter in the Hanuman Chalisa.
 
 ## How does this connect with me?
 
-You may be discovering your abilities, choosing whose guidance to trust or wondering where to direct your effort. Hanumanji's story invites us to consider how we use our strengths through **bhakti—devotion—and seva—service**.
+Our names and family stories can shape how we understand ourselves. Hanumanji's childhood also opens questions about curiosity, learning and discovering our abilities. As his story unfolds, these lead us toward **bhakti—devotion—and seva—service**.
 
-## Shiva's avatar, Vayu Putra and Kesari's son: how can all three be true?
+## Where and when was he born?
 
-An **avatar** is a divine descent or manifestation; an **amsha** is a portion or manifestation. The Shiva Purana describes Hanumanji as Shiva's manifestation, born to assist Shri Ram. His divine identity and parental relationships coexist in devotional understanding:
-
-![Hanumanji, devoted to Shri Ram, connected to Shiva as his divine manifestation, Vayu Dev as divine father, Anjana as mother and Kesari as father. Names include Avatar or amsha of Shiva, Vayu Putra or Pavanputra, Anjaneya or Anjani Putra, and Kesari Putra or Kesari Nandan.](../assets/images/hanumanji-relationships.png)
-
-**Mahadev** and **Shankar** are names for Shiva; **Shankar Suvan** in the Chalisa recalls this connection. **Pavan Sut** and **Maruti** also refer to Hanumanji's relationship with Vayu Dev. Kesari is a vanara chief; vanaras are the monkey-like beings central to the Ramayana.
-
-The birth accounts differ: the [Shiva Purana, Shatarudra Samhita, section 20](https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226416.html) describes Shiva's incarnation, while [Kishkindha Kanda, sarga 66](https://sanskritdocuments.org/sites/valmikiramayan/kish/sarga66/kishkindharoman66.htm) recounts Anjana, Kesari and Vayu's roles.
-
-## When and where was he born?
+Birthplace traditions include **Anjanadri near Hampi**, **Anjaneri near Nashik**, **Anjan Dham in Jharkhand** and **Tirumala**. No single historical location is universally established. ([Karnataka Tourism](https://karnatakatourism.org/en/attractions/anjanadri-hill/); [competing traditions](https://www.tribuneindia.com/news/nation/ttd-declares-anjanadri-in-tirumala-is-hanumans-birthplace-242216/))
 
 Hanumanji belongs to the Treta Yuga setting of Shri Ram's story. His exact birth year has not been historically established; [Part 1](01-yugas-and-chronology.md) explores the chronology.
 
 **Hanuman Jayanti** is commonly celebrated on **Chaitra Purnima**, the full moon of Chaitra, roughly **March or April**. Regional traditions observe other dates. ([Festival background](https://www.drikpanchang.com/festivals/hanuman-jayanti/info/hanuman-jayanti.html))
 
-Birthplace traditions include **Anjanadri near Hampi**, **Anjaneri near Nashik**, **Anjan Dham in Jharkhand** and **Tirumala**. No single historical location is universally established. ([Karnataka Tourism](https://karnatakatourism.org/en/attractions/anjanadri-hill/); [competing traditions](https://www.tribuneindia.com/news/nation/ttd-declares-anjanadri-in-tirumala-is-hanumans-birthplace-242216/))
+## Who were his parents?
 
-## What happened when he reached for the Sun?
+**Anjana** is his mother and **Kesari**, a vanara chief, is his father. Vanaras are the monkey-like beings central to the Ramayana. **Vayu Dev**, the wind deity, has a divine role in his birth, giving him the name **Vayu Putra**, or son of Vayu.
 
-As a child, Hanumanji mistakes the rising Sun for a fruit and leaps toward it. Indra, king of the devas, intervenes with his **vajra**, or thunderbolt. Hanumanji falls and injures his jaw. Vayu, distressed, withdraws the wind, causing living beings to suffer. The gods intervene and bless the child. ([Kishkindha Kanda, sarga 66, verses 21–29](https://sanskritdocuments.org/sites/valmikiramayan/kish/sarga66/kishkindharoman66.htm))
+## How was he born?
 
-The epic connects his name with this injury. **Hanu** means “jaw”; **Hanuman** is commonly explained as “one with a prominent or large jaw.” Anjaneya means “son of Anjana”; the cited passages do not identify a separate, universally agreed birth name. ([Sanskrit dictionary](https://kosha.app/word/sa/%E0%A4%B9%E0%A4%A8%E0%A5%81%E0%A4%AE%E0%A4%A4%E0%A5%8D?q=%E0%A4%B9%E0%A4%A8%E0%A5%81%E0%A4%AE%E0%A4%A4%E0%A4%BE&scope=kosha))
+In Jambavan's account, Vayu describes a union with Anjana through the mind and assures her that she will bear a son with exceptional strength and intelligence. Anjana later gives birth in a mountain cave. ([Kishkindha Kanda, sarga 66, verses 17–20](https://sanskritdocuments.org/sites/valmikiramayan/kish/sarga66/kishkindharoman66.htm))
+
+The Shiva Purana gives a distinct sacred birth account: Shiva manifests as Hanumanji through Anjana to assist Shri Ram. This is the basis for revering him as Shiva's **avatar**, a divine descent or manifestation, or **amsha**, a portion or manifestation. ([Shiva Purana, Shatarudra Samhita, section 20](https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226416.html))
+
+The diagram brings these relationships together as they are understood in devotion:
+
+![Hanumanji, devoted to Shri Ram, connected to Shiva as his divine manifestation, Vayu Dev as divine father, Anjana as mother and Kesari as father. Names include Avatar or amsha of Shiva, Vayu Putra or Pavanputra, Anjaneya or Anjani Putra, and Kesari Putra or Kesari Nandan.](../assets/images/hanumanji-relationships.png)
+
+**Mahadev** and **Shankar** are names for Shiva; **Shankar Suvan** in the Chalisa recalls this connection. **Pavan Sut** and **Maruti** also refer to his relationship with Vayu Dev.
+
+## What was his original name?
+
+You may hear **Anjaneya** used for the young Hanumanji. It means “son of Anjana.” The cited birth passages do not establish a separate, universally agreed original name; Anjaneya identifies his parentage.
+
+The name **Hanuman** is explained through the childhood episode that follows.
+
+## How did he get the name Hanuman?
+
+As a child, Hanumanji mistakes the rising Sun for a fruit and leaps toward it. Indra, king of the devas, intervenes with his **vajra**, or thunderbolt. Hanumanji falls and injures his jaw. Vayu, distressed, withdraws the wind, causing living beings to suffer. The gods intervene and bless the child.
+
+The epic connects his name with the injured jaw. ([Kishkindha Kanda, sarga 66, verses 21–29](https://sanskritdocuments.org/sites/valmikiramayan/kish/sarga66/kishkindharoman66.htm)) **Hanu** means “jaw”; **Hanuman** is commonly explained as “one with a prominent or large jaw.” ([Sanskrit dictionary](https://kosha.app/word/sa/%E0%A4%B9%E0%A4%A8%E0%A5%81%E0%A4%AE%E0%A4%A4%E0%A5%8D?q=%E0%A4%B9%E0%A4%A8%E0%A5%81%E0%A4%AE%E0%A4%A4%E0%A4%BE&scope=kosha))
 
 Uttara Kanda details the boons: Indra grants protection from the vajra, Surya promises radiance and learning, and Brahma and other deities grant further protections. ([Uttara Kanda, sarga 36](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424802.html))
 
