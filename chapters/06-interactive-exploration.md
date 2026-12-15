@@ -1,4 +1,4 @@
-# Part 7 — Interactive exploration using Hanumanji.ai
+# Part 6 — Interactive exploration using Hanumanji.ai
 
 > Working outline — activities and facilitator prompts.
 
@@ -6,7 +6,9 @@
 
 Why does someone with extraordinary powers choose to serve rather than rule? What is the difference between possessing strength and knowing how to use it? Have you ever needed someone like Jambavan to remind you of your own potential?
 
-Use [https://hanumanji.ai/](https://hanumanji.ai/) to explore assigned verses in small groups, ask questions, compare interpretations and verify textual references. Invite each group to share a surprising discovery and a practical lesson.
+Start with [Explore the Hanuman Chalisa on Hanumanji.ai](https://hanumanji.ai/chalisa/?lang=en). Choose an assigned verse from the index, explore its meaning, then use [Hanumanji.ai](https://hanumanji.ai/) for follow-up questions. Compare interpretations and check the cited textual references. Invite each group to share a surprising discovery and a practical lesson.
+
+**Activity flow: choose a verse → explore its meaning → check the source → reflect and share.**
 
 Activity outline: (1) Assign each group one verse—chaupai 2 (identity), 3 (strength and discernment), 7 (service), or 18 (the Sun story). (2) Ask Hanumanji.ai for a plain-language meaning and the associated textual passage. (3) Open the cited scripture and check the Kanda, sarga and context; identify whether the answer draws on Valmiki, Tulsidas or later tradition. (4) Share one insight, one question and one action for modern life. If a citation cannot be located, record it as unverified. Do not assume the tool has checked its own answers.
 
@@ -14,4 +16,4 @@ Facilitator prompts: What changes when power serves a purpose? Who has been your
 
 ---
 
-[Start here](../README.md) · [Previous chapter](06-verse-by-verse.md) · [Next chapter](08-living-the-chalisa.md)
+[Start here](../README.md) · [Previous chapter](05-understanding-the-hanuman-chalisa.md) · [Next chapter](07-living-the-chalisa.md)

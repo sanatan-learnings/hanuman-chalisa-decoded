@@ -119,7 +119,7 @@ Choose one question to reflect on privately or discuss:
 
 </details>
 
-[Part 5](05-chalisa-origins.md) turns to the Chalisa’s language, name and structure before we explore the verses themselves.
+[Part 5 — Understanding the Hanuman Chalisa](05-understanding-the-hanuman-chalisa.md) introduces the prayer's language and structure and sets out the verse-by-verse exploration.
 
 ## Sources and Further Reading
 
@@ -153,4 +153,4 @@ Choose one question to reflect on privately or discuss:
 
 ---
 
-[Start here](../README.md) · [Previous chapter](03-who-is-hanumanji.md) · [Next chapter](05-chalisa-origins.md)
+[Start here](../README.md) · [Previous chapter](03-who-is-hanumanji.md) · [Next chapter](05-understanding-the-hanuman-chalisa.md)

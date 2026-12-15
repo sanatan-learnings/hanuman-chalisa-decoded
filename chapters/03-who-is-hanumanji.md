@@ -102,7 +102,7 @@ The background is Hanumanji's meeting with Sita Mata in Lanka. In the Ramcharitm
 
 The graphic compares selected interpretations of the nidhis. **Seven descriptions draw on the Markandeya Purana; the two marked with an asterisk follow an alternative Sikh interpretation summarized by Rob Mayer at Oxford.** These are different readings, rather than one fixed Puranic list.
 
-![Eight siddhis are extraordinary abilities: becoming small, large, heavy or light; reaching the inaccessible; accomplishing one's will; mastery over natural forces; and bringing beings or forces under control. Nine nidhi interpretations: Padma, prosperity shared through generosity; Mahapadma, jewels supporting sacred causes; Shankha, wealth enjoyed without sharing; Makara, wealth tied to arms; Kachchhapa, wealth hoarded in fear; Mukunda, wealth supporting music and arts; Kunda, prosperity through gem trading; Nila, trade supporting public works; Kharva, riches in many forms. Kunda and Kharva use the alternative interpretation marked with an asterisk.](../assets/images/hanumanji-siddhis-and-nidhis-v2.png)
+![Eight siddhis are extraordinary abilities: becoming small, large, heavy or light; reaching the inaccessible; accomplishing one's will; mastery over natural forces; and bringing beings or forces under control. Nine nidhi interpretations: Padma, prosperity shared through generosity; Mahapadma, jewels supporting sacred causes; Shankha, wealth enjoyed without sharing; Makara, wealth tied to arms; Kachchhapa, guarded or hoarded wealth; Mukunda, wealth supporting music and arts; Kunda, prosperity through gem trading; Nila, trade supporting public works; Kharva, riches in many forms. Kunda and Kharva use the alternative interpretation marked with an asterisk.](../assets/images/hanumanji-siddhis-and-nidhis-v3.png)
 
 <details>
 <summary>What do these nidhi descriptions mean?</summary>
@@ -111,7 +111,7 @@ The graphic compares selected interpretations of the nidhis. **Seven description
 - **Mahapadma — jewels supporting sacred causes:** prosperity through gems, pearls and coral, supporting religious communities.
 - **Shankha — wealth enjoyed without sharing:** a cautionary portrait of someone who keeps comforts for themselves while neglecting family and others.
 - **Makara — wealth tied to arms:** resources connected with weapons, rulers and warfare, carrying the risks of conflict.
-- **Kachchhapa — wealth hoarded in fear:** fear of loss leads someone to neither enjoy nor share their resources.
+- **Kachchhapa — guarded or hoarded wealth:** in this Puranic portrait, fear of loss leads someone to neither enjoy nor share their resources. The hoarding is a caution about one's relationship with wealth.
 - **Mukunda — wealth supporting music and arts:** patronage of musicians, dancers and performers.
 - **Nila — trade supporting public works:** commerce that enables ponds, embankments, tree planting and places for public enjoyment.
 

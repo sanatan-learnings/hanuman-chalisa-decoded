@@ -12,7 +12,7 @@ Write to readers with respect: use clear language, concrete examples and honest 
 
 ## Chapter organization
 
-The guide has eight parts. Part 3 combines Hanumanji's origins, childhood, education and first meeting with Shri Ram; Ram bhakti is introduced there and explored further through the Chalisa verses. Part 2 combines the two Ramayana tellings with the seven-Kanda overview; that overview is a section within Part 2. Keep chapter numbers, filenames, README navigation and cross-links aligned whenever the structure changes.
+The guide has seven parts. Part 4 covers Tulsidas's life and the devotional composition traditions. Part 5 combines the Chalisa's language and structure with its planned verse-by-verse commentary. Part 3 combines Hanumanji's origins, childhood, education and first meeting with Shri Ram; Ram bhakti is introduced there and explored further through the Chalisa verses. Part 2 combines the two Ramayana tellings with the seven-Kanda overview; that overview is a section within Part 2. Keep chapter numbers, filenames, README navigation and cross-links aligned whenever the structure changes.
 
 ## The chapter reading flow
 

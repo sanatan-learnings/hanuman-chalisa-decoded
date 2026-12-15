@@ -32,19 +32,18 @@ Discover Hanumanji’s birth, powers and Ram bhakti, followed by Tulsidas and hi
 - [Part 3 — Who is Hanumanji?](chapters/03-who-is-hanumanji.md)
 - [Part 4 — Tulsidas](chapters/04-goswami-tulsidas.md)
 
-**Parts 5–6 · Understanding the Chalisa**
+**Part 5 · Understanding the Chalisa**
 
-Explore its origin, structure and verse-by-verse explanation through recitation, meaning, associated stories, reflection and practical application.
+Explore its language and structure, then follow the planned verse-by-verse journey through recitation, meaning, associated stories, reflection and practice.
 
-- [Part 5 — Chalisa origins](chapters/05-chalisa-origins.md)
-- [Part 6 — Verse by verse](chapters/06-verse-by-verse.md)
+- [Part 5 — Understanding the Hanuman Chalisa](chapters/05-understanding-the-hanuman-chalisa.md)
 
-**Parts 7–8 · Reflection and practice**
+**Parts 6–7 · Reflection and practice**
 
 Bring the learning into conversation through Hanumanji.ai activities, group discussion and reflections on courage, discernment, humility and service.
 
-- [Part 7 — Hanumanji.ai](chapters/07-interactive-exploration.md)
-- [Part 8 — Living the Chalisa](chapters/08-living-the-chalisa.md)
+- [Part 6 — Hanumanji.ai](chapters/06-interactive-exploration.md)
+- [Part 7 — Living the Chalisa](chapters/07-living-the-chalisa.md)
 
 ## Feedback
 
