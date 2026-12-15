@@ -58,13 +58,15 @@ These blessings build on the extraordinary abilities Hanumanji already displays 
 
 ## How did Surya Dev become his teacher?
 
-In a traditional telling, Hanumanji approaches Surya Dev, the Sun deity, and asks to learn the scriptures. Surya explains the difficulty: his duties require him to keep travelling across the sky, so he cannot stop for lessons.
+In a traditional telling, **Anjana encourages Hanumanji to seek Surya Dev as his guru, or teacher**. The Sun travels across the world and witnesses its happenings, making him a source of knowledge in this telling. Eager to learn, Hanumanji approaches him and asks to study the scriptures.
+
+Surya explains the difficulty: his duties require him to keep travelling across the sky, so he cannot stop for lessons.
 
 **Hanumanji offers to keep pace with him, always facing his teacher.** Pleased by his determination, Surya accepts him as his disciple, and the lessons continue as they travel. ([Traditional retelling by Zo Newell](https://yogainternational.com/article/view/the-ancient-origins-of-surya-namaskar-sun-salutation/))
 
 Versions differ in how they describe this feat; some picture him expanding his form between the eastern and western mountains. ([Retelling by Devdutt Pattanaik](https://devdutt.com/designing-the-surya-namaskar/))
 
-**The teacher–student relationship has a scriptural basis.** Uttara Kanda, sarga 36, records Surya's promise to teach Hanumanji when he is ready and describes his study of grammar while travelling between the mountains of sunrise and sunset. The fuller conversation above belongs to traditional retellings. ([Uttara Kanda, sarga 36](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424802.html))
+**The teacher–student relationship has a scriptural basis.** Uttara Kanda, sarga 36, records Surya's promise to teach Hanumanji when he is ready and describes his study of grammar while travelling between the mountains of sunrise and sunset. The [Shiva Purana, Shatarudra Samhita, section 20, verse 11](https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226416.html) also says he went to learn from the Sun at his mother's direction. The fuller conversation above belongs to traditional retellings. ([Uttara Kanda, sarga 36](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424802.html))
 
 Later, Shri Ram recognizes this learning through his command of language. ([Kishkindha Kanda, sarga 3, verses 28–32](https://sanskritdocuments.org/sites/valmikiramayan/kish/sarga3/kishkindharoman3.htm))
 
