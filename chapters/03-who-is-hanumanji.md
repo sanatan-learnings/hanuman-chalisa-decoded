@@ -42,7 +42,9 @@ The name **Hanuman** is explained through the childhood episode that follows.
 
 ## How did he get the name Hanuman?
 
-As a child, Hanumanji mistakes the rising Sun for a fruit and leaps toward it. Indra, king of the devas, intervenes with his **vajra**, or thunderbolt. Hanumanji falls and injures his jaw. Vayu, distressed, withdraws the wind, causing living beings to suffer.
+The childhood Sun episode connects his name with the divine blessings that follow. Indra's **vajra** is his thunderbolt.
+
+![Four scenes show young Hanumanji mistaking the rising Sun for a fruit and leaping toward it; Indra striking with his vajra and Hanumanji falling with an injured jaw; Vayu holding the injured child and withdrawing the wind; and Brahma reviving Hanumanji as Vayu restores the wind, followed by the gods' boons.](../assets/images/hanumanji-sun-episode.png)
 
 The epic connects his name with the injured jaw. ([Kishkindha Kanda, sarga 66, verses 21–29](https://sanskritdocuments.org/sites/valmikiramayan/kish/sarga66/kishkindharoman66.htm)) **Hanu** means “jaw”; **Hanuman** is commonly explained as “one with a prominent or large jaw.” ([Sanskrit dictionary](https://kosha.app/word/sa/%E0%A4%B9%E0%A4%A8%E0%A5%81%E0%A4%AE%E0%A4%A4%E0%A5%8D?q=%E0%A4%B9%E0%A4%A8%E0%A5%81%E0%A4%AE%E0%A4%A4%E0%A4%BE&scope=kosha))
 
