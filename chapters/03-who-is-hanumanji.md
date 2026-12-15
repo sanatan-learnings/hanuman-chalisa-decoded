@@ -18,7 +18,9 @@ Hanumanji belongs to the Treta Yuga setting of Shri Ram's story. His exact birth
 
 ## Who were his parents?
 
-**Anjana** is his mother and **Kesari**, a vanara chief, is his father. Vanaras are the monkey-like beings central to the Ramayana. **Vayu Dev**, the wind deity, has a divine role in his birth, giving him the name **Vayu Putra**, or son of Vayu.
+Hanumanji was born to **Anjana**, **Kesari's** wife, through **Vayu Dev's** divine intervention. **Kesari is recognized as his father, while Vayu is revered as his divine father**, giving him the name **Vayu Putra**, or son of Vayu.
+
+Kesari is a vanara chief; vanaras are the monkey-like beings central to the Ramayana. Vayu Dev is the wind deity.
 
 ## How was he born?
 
