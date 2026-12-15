@@ -78,6 +78,14 @@ The young Hanumanji disturbs sages during their practices. They curse him to for
 
 Much later, during the search for Sita, **Jambavan becomes that reminder**. He recounts Hanumanji's origins and abilities, encouraging him to cross the ocean to Lanka. Hanumanji already possesses the strength; Jambavan helps him recognize it and act. ([Kishkindha Kanda, sarga 66](https://sanskritdocuments.org/sites/valmikiramayan/kish/sarga66/kishkindharoman66.htm))
 
+## How did Hanumanji become connected with Sugriv?
+
+**Sugriv is Vali's younger brother and is associated with Surya Dev as his son.** The Shiva Purana describes Hanumanji joining Sugriv at Surya's direction, with Anjana's permission, and becoming his minister. ([Shatarudra Samhita, section 20, verses 12–14](https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226416.html))
+
+A devotional retelling explains this through **guru-dakshina**, an offering of gratitude to one's teacher. After completing his studies, Hanumanji insists on offering something to Surya. Surya asks him to support and protect Sugriv. Hanumanji's service becomes his expression of gratitude. ([Traditional retelling](https://www.hinduscriptures.in/gods/devta/hanuman))
+
+When Sugriv is living in exile at Rishyamuka, afraid of Vali, Hanumanji remains his trusted adviser. On seeing Shri Ram and Lakshman approach, Sugriv sends Hanumanji to discover who they are. **His loyalty to Sugriv brings him to his first narrated meeting with Shri Ram.** ([Valmiki Ramayana, Kishkindha Kanda, sargas 2–3](https://sanskritdocuments.org/sites/valmikiramayan/kish/sarga2/kishkindharoman2.htm))
+
 ## What about the eight siddhis and nine nidhis?
 
 Later in his story, another blessing comes from **Sita Mata**, also called **Janaki**. Chaupai 31 says:
@@ -128,7 +136,7 @@ Here, heroic strength is paired with sound understanding and the removal of misg
 
 *These are the guide's own paraphrases. See the [Hanuman Chalisa text](https://vedanta.org/wp-content/uploads/2018/03/hanuman-chalisa-booklet-1.4.pdf) for the verses.*
 
-How does this devotion begin? Hanumanji first approaches Shri Ram and Lakshman as Sugriv's envoy, disguised as an ascetic. [Part 4 — Hanumanji's journey of Ram bhakti](04-ram-bhakti.md) explores their meeting, narrated in Kishkindha Kanda, sarga 3.
+[Part 4 — Hanumanji's journey of Ram bhakti](04-ram-bhakti.md) takes up his meeting with Shri Ram and the devotion that follows.
 
 ## Reflection and Connection
 
@@ -148,6 +156,7 @@ Reflect privately or discuss:
 **Valmiki Ramayana**
 
 - [Kishkindha Kanda, sarga 66](https://sanskritdocuments.org/sites/valmikiramayan/kish/sarga66/kishkindharoman66.htm): Jambavan recounts Hanumanji's origins, childhood and capabilities before the ocean crossing.
+- [Kishkindha Kanda, sarga 2](https://sanskritdocuments.org/sites/valmikiramayan/kish/sarga2/kishkindharoman2.htm): Sugriv's concern on seeing the brothers and his instructions to Hanumanji.
 - [Kishkindha Kanda, sarga 3](https://sanskritdocuments.org/sites/valmikiramayan/kish/sarga3/kishkindharoman3.htm): first meeting with Shri Ram and Lakshman; Shri Ram's assessment of his learning and speech.
 - [Uttara Kanda, sarga 36](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424802.html): divine boons, the sages' curse and education under Surya Dev.
 - [Uttara Kanda, sarga 108](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424883.html): Shri Ram's instruction that Hanumanji remain while his story is told.
@@ -168,6 +177,8 @@ The Uttara Kanda references follow Hari Prasad Shastri's translation unless othe
 - [Rob Mayer, Oxford: Schrödinger's Treasures](https://blogs.orient.ox.ac.uk/kila/2023/07/13/schrodingers-treasures/): the variety of descriptions and interpretations of the treasures.
 
 **Traditional retellings of Surya as teacher**
+
+- [Indian Scriptures: Hanuman, Surya as his teacher](https://www.hinduscriptures.in/gods/devta/hanuman): the guru-dakshina telling connecting his education to service of Sugriv. The Shiva Purana reference above supports Surya's direction to join Sugriv without narrating this full conversation.
 
 - [Zo Newell, Yoga International](https://yogainternational.com/article/view/the-ancient-origins-of-surya-namaskar-sun-salutation/): the moving teacher and Hanumanji's determination to keep up.
 - [Devdutt Pattanaik, Designing the Surya Namaskar](https://devdutt.com/designing-the-surya-namaskar/): includes the variant involving the eastern and western horizons. These are modern retellings, separate from the primary Uttara Kanda reference.
