@@ -42,13 +42,29 @@ The name **Hanuman** is explained through the childhood episode that follows.
 
 ## How did he get the name Hanuman?
 
-As a child, Hanumanji mistakes the rising Sun for a fruit and leaps toward it. Indra, king of the devas, intervenes with his **vajra**, or thunderbolt. Hanumanji falls and injures his jaw. Vayu, distressed, withdraws the wind, causing living beings to suffer. The gods intervene and bless the child.
+As a child, Hanumanji mistakes the rising Sun for a fruit and leaps toward it. Indra, king of the devas, intervenes with his **vajra**, or thunderbolt. Hanumanji falls and injures his jaw. Vayu, distressed, withdraws the wind, causing living beings to suffer.
 
 The epic connects his name with the injured jaw. ([Kishkindha Kanda, sarga 66, verses 21–29](https://sanskritdocuments.org/sites/valmikiramayan/kish/sarga66/kishkindharoman66.htm)) **Hanu** means “jaw”; **Hanuman** is commonly explained as “one with a prominent or large jaw.” ([Sanskrit dictionary](https://kosha.app/word/sa/%E0%A4%B9%E0%A4%A8%E0%A5%81%E0%A4%AE%E0%A4%A4%E0%A5%8D?q=%E0%A4%B9%E0%A4%A8%E0%A5%81%E0%A4%AE%E0%A4%A4%E0%A4%BE&scope=kosha))
 
-Uttara Kanda details the boons: Indra grants protection from the vajra, Surya promises radiance and learning, and Brahma and other deities grant further protections. ([Uttara Kanda, sarga 36](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424802.html))
-
 *Chaupai 18 recalls this Sun-as-fruit episode. Its devotional wording does not establish a scientific measurement of the Earth–Sun distance.*
+
+## How did the gods bless him?
+
+Uttara Kanda continues the story: **Brahma revives Hanumanji, and Vayu restores the wind.** Brahma asks the gods to bless the child, reassuring Vayu and preparing Hanumanji for his future service to Shri Ram.
+
+Among the blessings described:
+
+| Deity | Blessing |
+|---|---|
+| **Indra** | Protection from his vajra |
+| **Surya** | Radiance, learning and eloquence |
+| **Varuna** | Protection from his waters and noose |
+| **Yama** | Freedom from disease and protection from being slain in battle |
+| **Shiva** | Protection from his weapons |
+| **Vishvakarma** | Protection from the celestial weapons he creates |
+| **Brahma** | Protection from his weapons |
+
+These blessings build on the extraordinary abilities Hanumanji already displays in reaching toward the Sun. ([Uttara Kanda, sarga 36](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424802.html))
 
 ## How did Surya Dev become his teacher?
 
@@ -59,6 +75,24 @@ Surya Dev, the Sun deity, teaches Hanumanji. Uttara Kanda describes him studying
 The young Hanumanji disturbs sages during their practices. In Uttara Kanda, they curse him to lose awareness of his strength for a time, until it comes to be remembered. Much later, during the search for Sita, Jambavan reminds him of his abilities and encourages him to cross the ocean. ([Uttara Kanda, sarga 36](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424802.html); [Kishkindha Kanda, sarga 66](https://sanskritdocuments.org/sites/valmikiramayan/kish/sarga66/kishkindharoman66.htm))
 
 Hanumanji already possesses the strength. Jambavan helps him recognize it and act.
+
+## What about the eight siddhis and nine nidhis?
+
+Later in his story, another blessing comes from **Sita Mata**, also called **Janaki**. Chaupai 31 says:
+
+> अष्ट सिद्धि नौ निधि के दाता।  
+> अस बर दीन जानकी माता॥
+>
+> *Ashta siddhi nau nidhi ke data, asa bar din Janaki mata.*
+
+In plain language: Sita Mata grants Hanumanji the boon of **bestowing the eight siddhis and nine nidhis**. *Data* means “giver” or “bestower.” ([Hanuman Chalisa, chaupai 31](https://vedanta.org/wp-content/uploads/2018/03/hanuman-chalisa-booklet-1.4.pdf))
+
+- **Eight siddhis:** extraordinary yogic abilities, including becoming extremely small or vast.
+- **Nine nidhis:** divine treasures traditionally associated with Kubera, the deity of wealth. ([Devotional commentary on chaupai 31](https://nkbashram.org/hanuman-chalisa))
+
+The background is Hanumanji's meeting with Sita Mata in Lanka. In the Ramcharitmanas, he reassures her and credits Shri Ram's grace for his abilities. She blesses him with strength, virtue, freedom from ageing and death, and Shri Ram's continuing grace. ([Sundara Kanda, chaupais following doha 16, PDF page 10](https://www.hariomgroup.org/hariombooks_shastra/Ramcharitmanas/Mool-Paath/Sundar-Kand.pdf#page=10))
+
+**The Chalisa explicitly names the eight siddhis and nine nidhis; the Ramcharitmanas scene expresses Sita's blessing in different words.** The emphasis in the Chalisa is Hanumanji's ability to bestow these gifts upon others.
 
 ## Why is he called a Chiranjivi?
 
@@ -108,13 +142,18 @@ Reflect privately or discuss:
 
 The Uttara Kanda references follow Hari Prasad Shastri's translation; sarga numbering can vary across editions. Uttara Kanda is traditionally included in the epic, while its textual history is discussed separately in [Part 2](02-ramayana-poets-and-tellings.md).
 
+**Ramcharitmanas**
+
+- [Sundara Kanda, chaupais following doha 16, PDF page 10](https://www.hariomgroup.org/hariombooks_shastra/Ramcharitmanas/Mool-Paath/Sundar-Kand.pdf#page=10): Sita Mata blesses Hanumanji after he reassures her in Lanka.
+
 **Shiva Purana**
 
 - [Shatarudra Samhita, section 20](https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226416.html): Shiva's manifestation as Hanumanji, his service to Shri Ram and education under Surya. This is a distinct sacred origin account.
 
 **Hanuman Chalisa**
 
-- [Text and transliteration, Vedanta Society of Southern California](https://vedanta.org/wp-content/uploads/2018/03/hanuman-chalisa-booklet-1.4.pdf): chaupais 2, 3, 6 and 18 inform this chapter. The English explanations in this guide are our own paraphrases; the linked publication's translation retains its own rights.
+- [Neem Karoli Baba Ashram and Hanuman Temple: commentary on chaupai 31](https://nkbashram.org/hanuman-chalisa): a devotional explanation of the siddhis and nidhis.
+- [Text and transliteration, Vedanta Society of Southern California](https://vedanta.org/wp-content/uploads/2018/03/hanuman-chalisa-booklet-1.4.pdf): chaupais 2, 3, 6, 18 and 31 inform this chapter. The English explanations in this guide are our own paraphrases; the linked publication's translation retains its own rights.
 
 </details>
 
