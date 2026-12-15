@@ -50,25 +50,25 @@ The epic connects his name with the injured jaw. ([Kishkindha Kanda, sarga 66, v
 
 ## How did the gods bless him?
 
-Uttara Kanda continues the story: **Brahma revives Hanumanji, and Vayu restores the wind.** Brahma asks the gods to bless the child, reassuring Vayu and preparing Hanumanji for his future service to Shri Ram.
+Brahma asks the gods to bless Hanumanji, reassuring Vayu after his son's injury.
 
-Among the blessings described:
-
-| Deity | Blessing |
-|---|---|
-| **Indra** | Protection from his vajra |
-| **Surya** | Radiance, learning and eloquence |
-| **Varuna** | Protection from his waters and noose |
-| **Yama** | Freedom from disease and protection from being slain in battle |
-| **Shiva** | Protection from his weapons |
-| **Vishvakarma** | Protection from the celestial weapons he creates |
-| **Brahma** | Protection from his weapons |
+![After Brahma revives Hanumanji and Vayu restores the wind, the gods bless him for his future service to Shri Ram. Indra grants protection from his vajra; Surya grants radiance, learning and eloquence; Varuna grants protection from his waters and noose; Yama grants freedom from disease and protection from being slain in battle; Shiva and Brahma grant protection from their weapons; Vishvakarma grants protection from the celestial weapons he creates.](../assets/images/hanumanji-divine-blessings.png)
 
 These blessings build on the extraordinary abilities Hanumanji already displays in reaching toward the Sun. ([Uttara Kanda, sarga 36](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424802.html))
 
 ## How did Surya Dev become his teacher?
 
-Surya Dev, the Sun deity, teaches Hanumanji. Uttara Kanda describes him studying grammar while travelling from sunrise to sunset. Later, Shri Ram recognizes his knowledge of the Vedas and grammar through his speech. ([Uttara Kanda, sarga 36](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424802.html); [Kishkindha Kanda, sarga 3, verses 28–32](https://sanskritdocuments.org/sites/valmikiramayan/kish/sarga3/kishkindharoman3.htm))
+In a traditional telling, Hanumanji approaches Surya Dev, the Sun deity, and asks to learn the scriptures. Surya explains the difficulty: his duties require him to keep travelling across the sky, so he cannot stop for lessons.
+
+**Hanumanji offers to keep pace with him, always facing his teacher.** Pleased by his determination, Surya accepts him as his disciple, and the lessons continue as they travel. ([Traditional retelling by Zo Newell](https://yogainternational.com/article/view/the-ancient-origins-of-surya-namaskar-sun-salutation/))
+
+Versions differ in how they describe this feat; some picture him expanding his form between the eastern and western mountains. ([Retelling by Devdutt Pattanaik](https://devdutt.com/designing-the-surya-namaskar/))
+
+**The teacher–student relationship has a scriptural basis.** Uttara Kanda, sarga 36, records Surya's promise to teach Hanumanji when he is ready and describes his study of grammar while travelling between the mountains of sunrise and sunset. The fuller conversation above belongs to traditional retellings. ([Uttara Kanda, sarga 36](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424802.html))
+
+Later, Shri Ram recognizes this learning through his command of language. ([Kishkindha Kanda, sarga 3, verses 28–32](https://sanskritdocuments.org/sites/valmikiramayan/kish/sarga3/kishkindharoman3.htm))
+
+For reflection: Hanumanji brings dedication to learning as well as to serving Shri Ram.
 
 ## Why did he forget his strength?
 
@@ -149,6 +149,11 @@ The Uttara Kanda references follow Hari Prasad Shastri's translation; sarga numb
 **Shiva Purana**
 
 - [Shatarudra Samhita, section 20](https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226416.html): Shiva's manifestation as Hanumanji, his service to Shri Ram and education under Surya. This is a distinct sacred origin account.
+
+**Traditional retellings of Surya as teacher**
+
+- [Zo Newell, Yoga International](https://yogainternational.com/article/view/the-ancient-origins-of-surya-namaskar-sun-salutation/): the moving teacher and Hanumanji's determination to keep up.
+- [Devdutt Pattanaik, Designing the Surya Namaskar](https://devdutt.com/designing-the-surya-namaskar/): includes the variant involving the eastern and western horizons. These are modern retellings, separate from the primary Uttara Kanda reference.
 
 **Hanuman Chalisa**
 
