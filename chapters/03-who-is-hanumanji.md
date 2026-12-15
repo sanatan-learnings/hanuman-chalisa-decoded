@@ -78,7 +78,14 @@ Before following Hanumanji into Shri Ram's service, we look ahead to two later b
 
 ### What about the eight siddhis and nine nidhis?
 
-Later in his story, another blessing comes from **Sita Mata**, also called **Janaki**. Chaupai 31 says:
+Later in his story, another blessing comes from **Sita Mata**, also called **Janaki**.
+
+Before unpacking the verse:
+
+- **Siddhi (सिद्धि)** means **accomplishment or attainment**; here it refers to an extraordinary yogic ability. ([Sanskrit meaning](https://yogastudies.org/sanskrit/siddhi/))
+- **Nidhi (निधि)** means **treasure or a store of wealth**. ([Sanskrit meaning](https://kosha.sanskrit.today/word/sa/%E0%A4%A8%E0%A4%BF%E0%A4%A7%E0%A4%BF))
+
+Chaupai 31 says:
 
 > अष्ट सिद्धि नौ निधि के दाता।  
 > अस बर दीन जानकी माता॥
@@ -91,9 +98,33 @@ The background is Hanumanji's meeting with Sita Mata in Lanka. In the Ramcharitm
 
 **The Chalisa explicitly names the eight siddhis and nine nidhis; the Ramcharitmanas scene expresses Sita's blessing in different words.** The emphasis in the Chalisa is Hanumanji's ability to bestow these gifts upon others.
 
-![Two panels explain the eight siddhis and name the nine nidhis. Siddhis: Anima, becoming small; Mahima, becoming large; Garima, becoming heavy; Laghima, becoming light; Prapti, reaching the inaccessible; Prakamya, accomplishing one's will; Ishitva, mastery over natural forces; Vashitva, bringing beings or forces under control. Nidhi name meanings and associations: Padma, lotus; Mahapadma, great lotus; Shankha, conch; Makara, mythical aquatic creature; Kachchhapa, tortoise; Mukunda, meaning uncertain; Kunda, jasmine; Nila, blue gem or sapphire; Kharva, dwarf. Lists and interpretations vary.](../assets/images/hanumanji-siddhis-and-nidhis.png)
+The graphic compares selected interpretations of the nidhis. **Seven descriptions draw on the Markandeya Purana; the two marked with an asterisk follow an alternative Sikh interpretation summarized by Rob Mayer at Oxford.** These are different readings, rather than one fixed Puranic list.
 
-Hanumanji's extraordinary abilities arise from his divine origins and blessings. The sources cited here do not describe a separate event in which he acquires all eight siddhis and nine nidhis, or explain the acquisition of each individually. **Chaupai 31 attributes his ability to bestow them to Sita Mata's boon.** The nidhi labels explain their names and traditional associations; descriptions of the treasures vary across texts. ([Uttara Kanda, sarga 36](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424802.html); [devotional commentary](https://nkbashram.org/hanuman-chalisa); [Skanda Purana's list](https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc371735.html); [Oxford discussion of the nidhi names](https://blogs.orient.ox.ac.uk/kila/2023/07/13/schrodingers-treasures/))
+![Eight siddhis are extraordinary abilities: becoming small, large, heavy or light; reaching the inaccessible; accomplishing one's will; mastery over natural forces; and bringing beings or forces under control. Nine nidhi interpretations: Padma, prosperity shared through generosity; Mahapadma, jewels supporting sacred causes; Shankha, wealth enjoyed without sharing; Makara, wealth tied to arms; Kachchhapa, wealth hoarded in fear; Mukunda, wealth supporting music and arts; Kunda, prosperity through gem trading; Nila, trade supporting public works; Kharva, riches in many forms. Kunda and Kharva use the alternative interpretation marked with an asterisk.](../assets/images/hanumanji-siddhis-and-nidhis-v2.png)
+
+<details>
+<summary>What do these nidhi descriptions mean?</summary>
+
+- **Padma — prosperity shared through generosity:** wealth in gold and other metals, used for charitable and sacred purposes.
+- **Mahapadma — jewels supporting sacred causes:** prosperity through gems, pearls and coral, supporting religious communities.
+- **Shankha — wealth enjoyed without sharing:** a cautionary portrait of someone who keeps comforts for themselves while neglecting family and others.
+- **Makara — wealth tied to arms:** resources connected with weapons, rulers and warfare, carrying the risks of conflict.
+- **Kachchhapa — wealth hoarded in fear:** fear of loss leads someone to neither enjoy nor share their resources.
+- **Mukunda — wealth supporting music and arts:** patronage of musicians, dancers and performers.
+- **Nila — trade supporting public works:** commerce that enables ponds, embankments, tree planting and places for public enjoyment.
+
+These seven descriptions paraphrase [Markandeya Purana, section 68](https://www.wisdomlib.org/hinduism/book/the-markandeya-purana/d/doc117129.html).
+
+- **Kunda* — prosperity through gem trading:** an alternative reading associates this treasure with successful trade in precious gems.
+- **Kharva* — riches in many forms:** the same reading understands this treasure as varied kinds of wealth.
+
+These two interpretations are attributed to a Sikh analysis cited in [Rob Mayer's Oxford discussion](https://blogs.orient.ox.ac.uk/kila/2023/07/13/schrodingers-treasures/).
+
+The portraits include generosity, enjoyment, ambition and hoarding. They invite reflection on **how wealth shapes its holder and how it is used**.
+
+</details>
+
+Hanumanji's extraordinary abilities arise from his divine origins and blessings. The sources cited here do not describe a separate event in which he acquires all eight siddhis and nine nidhis, or explain the acquisition of each individually. **Chaupai 31 attributes his ability to bestow them to Sita Mata's boon.** ([Uttara Kanda, sarga 36](https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424802.html); [devotional commentary](https://nkbashram.org/hanuman-chalisa))
 
 ### Why is he called a Chiranjivi?
 
@@ -164,6 +195,8 @@ The Uttara Kanda references follow Hari Prasad Shastri's translation unless othe
 
 **The nine nidhis**
 
+- [Markandeya Purana, section 68, F. E. Pargiter translation](https://www.wisdomlib.org/hinduism/book/the-markandeya-purana/d/doc117129.html): descriptions of eight nidhis and their effects on wealth and conduct. This list includes Nandaka, rather than Kunda, and omits Kharva. The graphic uses its seven names shared with the familiar nine-name list; Kunda and Kharva are explicitly marked as alternative interpretations from the Oxford discussion.
+- [Siddhi: Centre for Yoga Studies](https://yogastudies.org/sanskrit/siddhi/) and [Nidhi: Sanskrit dictionary](https://kosha.sanskrit.today/word/sa/%E0%A4%A8%E0%A4%BF%E0%A4%A7%E0%A4%BF): English meanings of the two terms.
 - [Skanda Purana, Vaishnava Khanda, Ayodhya-mahatmya, section 7](https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc371735.html): a traditional list of the nine nidhis.
 - [Rob Mayer, Oxford: Schrödinger's Treasures](https://blogs.orient.ox.ac.uk/kila/2023/07/13/schrodingers-treasures/): the variety of descriptions and interpretations of the treasures.
 
