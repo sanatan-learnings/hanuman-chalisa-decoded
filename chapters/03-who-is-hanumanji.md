@@ -14,7 +14,7 @@ Birthplace traditions include **Anjanadri near Hampi**, **Anjaneri near Nashik**
 
 Hanumanji belongs to the Treta Yuga setting of Shri Ram's story. His exact birth year has not been historically established; [Part 1](01-yugas-and-chronology.md) explores the chronology.
 
-**Hanuman Jayanti** is commonly celebrated on **Chaitra Purnima**, the full moon of Chaitra, roughly **March or April**. Regional traditions observe other dates. ([Festival background](https://www.drikpanchang.com/festivals/hanuman-jayanti/info/hanuman-jayanti.html))
+**Hanuman Jayanti is the festival celebrating Hanumanji's birth.** Devotees mark the day with prayers, recitation of the Hanuman Chalisa and visits to Hanuman temples; some also fast. It is commonly observed on **Chaitra Purnima**, the full moon of the Hindu month of Chaitra, roughly **March or April**, although regional traditions celebrate on other dates. ([Festival background](https://www.drikpanchang.com/festivals/hanuman-jayanti/info/hanuman-jayanti.html))
 
 ## Who were his parents?
 
