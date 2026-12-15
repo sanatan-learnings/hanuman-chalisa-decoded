@@ -1,78 +1,63 @@
 # Part 4 — Goswami Tulsidas: life and spiritual journey
 
-## Who was the poet behind the Hanuman Chalisa—and what inspired his prayer?
+## Who was the poet behind the Hanuman Chalisa, and what inspired his prayer?
 
-You may know the Hanuman Chalisa by its opening words, a familiar tune, or someone in your family who recites it. But who was Tulsidas, the poet whose name appears near its end?
+Near the end of the Hanuman Chalisa, Tulsidas names himself as a servant of Hari and asks Hanumanji to dwell in his heart. Who was this poet, and how did devotion to Shri Ram shape his life?
 
-His life is remembered through both his writings and devotional stories about his transformation, his longing for Shri Ram, and Hanumanji’s guidance. One especially well-known account places him in prison under Emperor Akbar, praying to Hanumanji.
-
-This chapter explores the person behind that tradition, the prison story and its different versions, and what the Chalisa itself reveals about the devotee’s voice.
+This chapter follows his spiritual journey and the devotional stories surrounding the Chalisa's composition. His writings and the stories devotees tell about him offer different ways to understand the person behind the prayer.
 
 ## How does this connect with me?
 
-Have you ever cared about something so deeply that it changed your direction? Or faced a situation in which your usual confidence was not enough?
+Something you love can shape your direction: the people you care about, the approval you seek or the work you hope to do. Tulsidas's journey invites a question about where that love leads.
 
-Tulsidas’s devotional journey invites us to consider:
-
-- **Where we direct our attention and love.** What deserves the energy we give it?
-- **Where we turn for guidance.** Who helps us see beyond our immediate fears or desires?
-- **How we respond to difficulty.** What helps us remain humble, seek support and take the next step?
-
-For Tulsidas, these questions centre on **Ram bhakti—devotion to Shri Ram**. Hanumanji is remembered as his guide toward that devotion, and the Chalisa gives readers a language for expressing praise, dependence and trust.
+For him, the answer was **Ram bhakti — devotion to Shri Ram**. His story connects love with purpose, guidance with growth, and prayer with the humility to ask for help.
 
 ## 1. Who was Goswami Tulsidas?
 
-Goswami Tulsidas was a North Indian poet-saint active in the sixteenth and early seventeenth centuries, closely associated with Ayodhya and Varanasi. His best-known work, the **Ramcharitmanas**, retells Shri Ram’s story in Awadhi, bringing it to listeners and readers beyond Sanskrit-learning circles. It is a devotional retelling, rather than a direct translation of Valmiki’s Sanskrit Ramayana. He also wrote in Braj Bhasha, another North Indian literary language.
+Goswami Tulsidas was a North Indian poet-saint active in the sixteenth and early seventeenth centuries, closely associated with Ayodhya and Varanasi. He wrote in Awadhi and Braj Bhasha, North Indian literary languages. His precise birth year and birthplace are disputed; much of his familiar life story comes from later devotional biographies.
 
-His precise birth year and birthplace are disputed. Much of the familiar life story comes from later devotional biographies, which preserve how devotees remember him.
+His best-known work, the **Ramcharitmanas**, retells Shri Ram's story in Awadhi, making it accessible to many listeners and readers who did not know Sanskrit. [Part 2](02-ramayana-poets-and-tellings.md) explains its relationship with Valmiki Ramayana.
 
-Among his major works are:
+His other major works include:
 
-- **Ramcharitmanas:** Shri Ram’s story, explored through devotion and dharma.
 - **Vinaya Patrika:** prayers and petitions.
 - **Kavitavali, Gitavali and Dohavali:** poetry, songs and couplets.
 
 The **Hanuman Chalisa is traditionally attributed to him**. It is a separate hymn, rather than an extract from the Ramcharitmanas.
 
-## 2. How did his love turn toward Shri Ram?
+## 2. How did Ratnavali change his direction?
 
-A widely told devotional account describes Tulsidas as intensely attached to his wife, **Ratnavali**. Unable to bear her absence, he goes to see her at her parents’ home. She challenges him to turn such powerful love toward Shri Ram.
+A widely told devotional account describes Tulsidas as intensely attached to his wife, **Ratnavali**. When she visits her parents, he cannot bear her absence and makes a difficult journey to see her.
 
-The account remembers her words as a turning point toward renunciation and devotion. Its significance lies in the redirection of love; the episode belongs to later devotional biography.
+She challenges him: if he directed such powerful love toward Shri Ram, how might his life change? The account remembers her words as a turning point toward renunciation and devotion. [Philip Lutgendorf recounts this episode](https://publishing.cdlib.org/ucpressebooks/public/book/the-life-of-a-text-performing-the-ramcaritmanas-of-tulsidas.html) among the legends surrounding the poet's life.
 
-For reflection, the question is not whether caring for family is wrong. It is whether attachment can narrow our lives, and how love might grow into generosity, devotion and service.
+The account invites reflection on how attachment shapes our choices and how love can grow into generosity, devotion and service.
 
-## 3. Why is Hanumanji central to his journey?
+## 3. How did Hanumanji guide him toward Shri Ram?
 
-In devotional accounts, Tulsidas longs for **darshan**, an encounter with the divine presence. Hanumanji guides him toward Shri Ram, especially in the stories associated with Chitrakoot.
+In devotional accounts associated with **Chitrakoot**, Tulsidas longs for **darshan — an encounter with the divine presence**. Hanumanji guides him toward Shri Ram.
 
-These accounts present Hanumanji as a compassionate guide: one whose own devotion helps another devotee draw closer to Shri Ram. They give a devotional setting for the Chalisa’s intimate appeal to him.
+This gives a setting for the Chalisa's appeal to Hanumanji: a devotee turns to the one whose own life is devoted to serving Shri Ram. Hanumanji helps another seeker draw closer to the Lord he loves.
 
-Tulsidas’s own opening statement in the Ramcharitmanas describes composing for **svantah sukhaya—for the joy of his own heart**. His poetry gives expression to devotion. [Part 2](02-ramayana-poets-and-tellings.md) explores this inspiration in more detail.
+Tulsidas expresses his own inspiration in the opening of the Ramcharitmanas: **svantah sukhaya — for the joy of his own heart**. Poetry becomes an expression of his devotion. [Read the opening shloka](https://www.ramcharit.in/नानापुराणनिगमागमसम्मतं/); [Part 2](02-ramayana-poets-and-tellings.md) explores that inspiration further.
 
-## 4. Did he compose the Hanuman Chalisa in Akbar’s prison?
+## 4. What is the story of the Chalisa and Akbar's prison?
 
-**A popular devotional tradition places its composition during imprisonment under Akbar at Fatehpur Sikri.** The sources cited here preserve the story as a devotional account; they do not establish the imprisonment or composition setting as verified historical events.
+**A popular devotional tradition places the Chalisa's composition during imprisonment under Akbar at Fatehpur Sikri.** Its exact date, place and immediate occasion of composition are not established by the sources reviewed here.
 
 ### The story as it is told
 
-In this account, Akbar hears of Tulsidas and demands a demonstration of miraculous power. Tulsidas declines to perform a miracle on command, placing his trust in Shri Ram, and is imprisoned.
+Akbar hears of Tulsidas and demands a demonstration of miraculous power. Tulsidas declines to perform a miracle on command, placing his trust in Shri Ram, and is imprisoned.
 
-In captivity, he turns to Hanumanji in prayer. The story remembers forty days of devotion; in one telling, he composes one chaupai each day, giving the Chalisa its forty chaupais. A great troop of monkeys then overwhelms the imperial establishment. Akbar understands their arrival as a response to the saint’s prayer and releases him.
+In captivity, he turns to Hanumanji in prayer. The account remembers forty days of devotion; one telling describes him composing a chaupai each day. A great troop of monkeys overwhelms the imperial establishment, and Akbar releases him.
 
-Devotees hear in this account a relationship of trust: Tulsidas calls upon Hanumanji, and Hanumanji comes to the aid of Shri Ram’s devotee.
+Devotees hear in this story a relationship of trust: Tulsidas calls upon Hanumanji, who comes to the aid of Shri Ram's devotee.
 
-## 5. What can we say about the conditions in which it was written?
+The prison setting and daily-verse detail belong to the composition story. The Chalisa itself praises Hanumanji and asks for grace; it does not describe its writing circumstances. The sources below explain how different retellings recount the forty days.
 
-The exact date, place and immediate occasion of composition are not established by the sources reviewed for this guide. The prison tradition supplies one devotional explanation.
+## 5. What does the prayer reveal about its poet?
 
-The hymn itself gives us something we can read directly: praise of Hanumanji’s knowledge, strength and service, alongside requests for wisdom, help and grace. It does not narrate an imprisonment by Akbar or describe a daily writing schedule.
-
-That lets us distinguish **the story told about the prayer** from **the prayer’s own words**, while appreciating what each offers its readers.
-
-## Bringing it back to the Chalisa
-
-The second opening doha begins with a humble request for help:
+The **second opening doha** gives us a direct way to hear the devotee's voice:
 
 ![The second opening doha asks Hanumanji, son of Vayu, for strength, discernment and learning, and relief from suffering and harmful tendencies. Everyday reflections connect strength with courage to act, discernment with judgment to choose wisely, and learning with willingness to grow.](../assets/images/chalisa-second-doha.png)
 
@@ -86,40 +71,26 @@ The second opening doha begins with a humble request for help:
 
 </details>
 
-The devotee begins by acknowledging what they need to learn and asking for guidance.
-
-Near the end, chaupai 40 names Tulsidas:
+The prayer begins with a willingness to learn and receive guidance. Near its end, **chaupai 40** makes the relationship personal:
 
 > तुलसीदास सदा हरि चेरा। कीजै नाथ हृदय महँ डेरा॥
 
-In plain language, Tulsidas identifies himself as Hari’s devoted servant and asks Hanumanji to dwell in his heart. [Read the dohas and chaupai 40](https://vedanta.org/wp-content/uploads/2018/03/hanuman-chalisa-booklet-1.4.pdf).
+In plain language, Tulsidas identifies himself as Hari's devoted servant and asks Hanumanji to dwell in his heart. [Read the dohas and chaupai 40](https://vedanta.org/wp-content/uploads/2018/03/hanuman-chalisa-booklet-1.4.pdf).
 
-This gives us a way to enter the Chalisa ourselves: with a willingness to learn, the humility to seek guidance, and devotion that can shape our conduct.
-
-The prison account may prompt reflection on trust during difficulty. The verse brings that reflection inward: **What would it mean to make room for Hanumanji’s example in my everyday choices?**
+Together, these passages help us understand the devotional voice behind the Chalisa: someone who asks for help, expresses belonging and welcomes Hanumanji into his inner life.
 
 ## Reflection and Connection
 
-Choose one question to reflect on privately or discuss:
+Choose one question for private reflection or discussion:
 
-1. **Where does my energy go?** What receives most of my attention? Does that reflect what I value?
-2. **Who guides me?** Who helps me become more honest, courageous or compassionate? What makes me willing to listen?
-3. **How do I ask for help?** When something feels beyond my control, can I seek support without seeing that as a failure?
-4. **What does devotion look like in action?** How might remembering Hanumanji change one choice I make at home, in study, at work or with friends?
+- **Love and direction:** what receives most of your attention, and does it reflect what you value?
+- **Being open to guidance:** has someone helped you reconsider your direction? What made you willing to listen?
+- **Asking for help:** what does the second opening doha suggest about admitting your limitations?
+- **Devotion in difficulty:** what does Tulsidas's response in the prison story invite you to consider about trust and samarpan — surrender?
 
-**Try one small step:** choose one line from the Chalisa and learn its meaning. If prayer is part of your practice, offer it with attention; then choose one action that expresses the quality you are reflecting on.
+**A small step:** identify one situation in which you need strength, discernment or learning. If prayer is part of your practice, offer the second doha with that situation in mind; consider one practical step you can take alongside the prayer.
 
-<details>
-<summary>More questions to explore</summary>
-
-- What is the difference between devotion and trying to impress others?
-- Can a devotional story help you reflect even when its historical details remain uncertain?
-- Have you ever expressed something through music, poetry or prayer that ordinary conversation could not capture?
-- What does surrender, or samarpan, mean to you? How could trust and responsible action work together?
-
-</details>
-
-[Part 5 — Understanding the Hanuman Chalisa](05-understanding-the-hanuman-chalisa.md) introduces the prayer's language and structure and sets out the verse-by-verse exploration.
+[Part 5 — Understanding the Hanuman Chalisa](05-understanding-the-hanuman-chalisa.md) introduces the prayer's structure and guides you through its verse explanations on Hanumanji.ai.
 
 ## Sources and Further Reading
 
@@ -137,8 +108,8 @@ Choose one question to reflect on privately or discuss:
 
 - [Katya Langmuur, Becoming the Breath of Ram, University of Kent thesis (2011)](https://kar.kent.ac.uk/86439/) records the prison-and-monkeys account as a legend. The passage is searchable in the [thesis PDF](https://kar.kent.ac.uk/86439/1/544054.pdf#page=79).
 - [Shoba Bharath Singh, The Worship of Hanuman amongst Hindus in Durban (1998), printed p. 73](https://researchspace.ukzn.ac.za/server/api/core/bitstreams/717bd75e-2ca4-4998-a2b9-677777d16916/content#page=81) describes the story as loka katha, or popular narrative, and recounts forty days of recitation.
-- [A modern devotional rendering of the Tulsidas tradition](https://anantasatsang.org/scripture/bhaktamal/230) includes Hanumanji’s guidance, the Chitrakoot accounts and the version with one verse for each day of captivity. The site identifies its English account as a devotional rendering, not a scholarly translation.
-- These sources document the circulation and interpretation of the stories. A university study recounting a legend is not independent confirmation that the narrated events occurred. The daily-verse detail is attributed here to the modern retelling, rather than asserted to be wording verified in an early biography. Other accounts describe forty days of recitation without specifying one chaupai written each day. Forty chaupais is the hymn’s structure; it does not establish a composition schedule. The hymn also includes two opening dohas and one closing doha.
+- [A modern devotional rendering of the Tulsidas tradition](https://anantasatsang.org/scripture/bhaktamal/230) includes Hanumanji’s guidance, the Chitrakoot accounts and a popular composition narrative. The site identifies its English account as a devotional rendering, not a scholarly translation.
+- These sources document the circulation and interpretation of the stories. A university study recounting a legend is not independent confirmation that the narrated events occurred. Retellings differ: some describe forty days of recitation, while others connect the forty chaupais with days of captivity. A one-chaupai-per-day schedule has not been verified here in an early biography. The hymn’s verse count does not establish that schedule.
 
 </details>
 
