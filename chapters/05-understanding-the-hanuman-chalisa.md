@@ -61,7 +61,7 @@ These are suggested stopping points for this guide. Read in order or choose a ve
 ![A six-stop reading route: opening dohas prepare the heart; chaupais 1–10 introduce Hanumanji's qualities; 11–20 explore stories, service and grace; 21–30 explore refuge, protection and trust; 31–40 focus on gifts, devotion and appeals; the closing doha asks Hanumanji to dwell in the heart with Shri Ram, Lakshman and Sita. These are suggested reading groups for this guide.](../assets/images/chalisa-reading-route.png)
 
 <details>
-<summary>Open the verses</summary>
+<summary>Text alternative to the graphic</summary>
 
 - **Prepare the heart:** [opening doha 1 — Invocation to the Guru](https://hanumanji.ai/chalisa/doha-01/?lang=en) · [opening doha 2 — Prayer to Hanuman](https://hanumanji.ai/chalisa/doha-02/?lang=en).
 - **Meet Hanumanji:** [chaupai 1](https://hanumanji.ai/chalisa/chaupai-01/?lang=en) through [chaupai 10](https://hanumanji.ai/chalisa/chaupai-10/?lang=en).
