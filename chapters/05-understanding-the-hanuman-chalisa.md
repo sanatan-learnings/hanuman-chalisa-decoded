@@ -35,7 +35,7 @@ Open a verse from the [index](https://hanumanji.ai/chalisa/?lang=en). This graph
 ![Eight sections for exploring a verse on Hanumanji.ai: Original Text in Devanagari, Simplified Transliteration, Pronunciation Guide with audio, Word-by-Word Meaning, Literal Translation, Interpretive Meaning, Story Behind the Verse where provided, and Practical Application with Key Teaching and When to Use This Verse. Selected pages also include Puranic Context and Stories.](../assets/images/chalisa-verse-exploration.png)
 
 <details>
-<summary>Read the graphic as text</summary>
+<summary>Text alternative to the graphic</summary>
 
 1. **Original Text (Devanagari Script):** begin with the verse in its original script.
 2. **Simplified Transliteration:** follow the words in Roman letters.
@@ -60,7 +60,8 @@ These are suggested stopping points for this guide. Read in order or choose a ve
 
 ![A six-stop reading route: opening dohas prepare the heart; chaupais 1–10 introduce Hanumanji's qualities; 11–20 explore stories, service and grace; 21–30 explore refuge, protection and trust; 31–40 focus on gifts, devotion and appeals; the closing doha asks Hanumanji to dwell in the heart with Shri Ram, Lakshman and Sita. These are suggested reading groups for this guide.](../assets/images/chalisa-reading-route.png)
 
-**Open the verses:**
+<details>
+<summary>Open the verses</summary>
 
 - **Prepare the heart:** [opening doha 1 — Invocation to the Guru](https://hanumanji.ai/chalisa/doha-01/?lang=en) · [opening doha 2 — Prayer to Hanuman](https://hanumanji.ai/chalisa/doha-02/?lang=en).
 - **Meet Hanumanji:** [chaupai 1](https://hanumanji.ai/chalisa/chaupai-01/?lang=en) through [chaupai 10](https://hanumanji.ai/chalisa/chaupai-10/?lang=en).
@@ -68,6 +69,8 @@ These are suggested stopping points for this guide. Read in order or choose a ve
 - **Refuge, protection and trust:** [chaupai 21](https://hanumanji.ai/chalisa/chaupai-21/?lang=en) through [chaupai 30](https://hanumanji.ai/chalisa/chaupai-30/?lang=en).
 - **Gifts, devotion and appeals:** [chaupai 31](https://hanumanji.ai/chalisa/chaupai-31/?lang=en) through [chaupai 40](https://hanumanji.ai/chalisa/chaupai-40/?lang=en).
 - **Carry the prayer within:** [closing doha](https://hanumanji.ai/chalisa/doha-closing/?lang=en).
+
+</details>
 
 Use the website's **Previous**, **Next** or **All Verses** links to continue. [Part 3](03-who-is-hanumanji.md) supplies the background to Hanumanji's origins and childhood.
 
