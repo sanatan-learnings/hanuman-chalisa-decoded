@@ -84,7 +84,7 @@ Return to the complete prayer after exploring individual verses. Choose one ques
 
 **A small step:** revisit one verse during the week. If it fits your practice, include it in a complete recitation and notice how it connects with the rest of the prayer.
 
-Continue to [Part 6 — Interactive exploration](06-interactive-exploration.md) for a shared activity, or [Part 7 — Living the Chalisa](07-living-the-chalisa.md) for personal practice.
+Continue to [Part 6 — A guided journey through the Hanuman Chalisa](06-interactive-exploration.md) for a facilitated walkthrough of the whole prayer, or [Part 7 — Living the Chalisa](07-living-the-chalisa.md) for personal practice.
 
 ## Sources and Further Reading
 
