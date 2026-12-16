@@ -120,7 +120,7 @@ If it fits the gathering, return to the [complete Chalisa](https://hanumanji.ai/
 
 ## 3. Check the source
 
-Use [Hanumanji.ai](https://hanumanji.ai/) for questions that arise during the walkthrough. For example:
+Use [Ask Hanuman on Hanumanji.ai](https://hanumanji.ai/guidance/?lang=en) for questions that arise during the walkthrough. For example:
 
 > Which sources support this explanation? Identify the text and passage so we can read it ourselves.
 
@@ -142,6 +142,18 @@ After the closing doha, invite attendees to share:
 
 Everyone can choose how much to share.
 
+### Bring your own question to Ask Hanuman
+
+Visit [Ask Hanuman — spiritual guidance](https://hanumanji.ai/guidance/?lang=en) to ask about a verse or seek advice inspired by Hanumanji's wisdom and devotion to Shri Ram. This AI conversation offers a way to connect what you have explored with something on your mind.
+
+You might ask:
+
+- “I am afraid of failing at something important. What can Hanumanji's example teach me about courage and preparation?”
+- “How can I use my abilities to serve others while managing my studies or work?”
+- “How can the request for strength, discernment and learning guide a decision I am facing?”
+
+During a group pause or after the session, try a question in your own words. Consider the response alongside the verse you studied and choose one practical step to reflect on. You can keep the conversation private or share an insight with the group.
+
 **A small step:** choose one act of service inspired by the walkthrough. If you meet again, share what you learned from trying it.
 
 Continue to [Part 7 — Living the Chalisa](07-living-the-chalisa.md) to explore personal practice.
@@ -153,7 +165,7 @@ Continue to [Part 7 — Living the Chalisa](07-living-the-chalisa.md) to explore
 
 - [Hanumanji.ai: English Hanuman Chalisa](https://hanumanji.ai/chalisa/?lang=en) is the reading reference for this walkthrough. The links above lead to every doha and chaupai in order.
 - [Complete Chalisa on Hanumanji.ai](https://hanumanji.ai/chalisa/full-chalisa/?lang=en) brings the prayer together for continuous reading.
-- [Hanumanji.ai](https://hanumanji.ai/) supports follow-up questions; check the sources attached to its answers.
+- [Ask Hanuman — spiritual guidance](https://hanumanji.ai/guidance/?lang=en) offers AI conversations for questions and advice inspired by Hanumanji's teachings; check the sources attached to its answers.
 - [Part 5 — Understanding the Hanuman Chalisa](05-understanding-the-hanuman-chalisa.md) explains the verse-page sections and reading route.
 - [Part 3 — Who is Hanumanji?](03-who-is-hanumanji.md) supplies background to his origins, learning and service.
 - The focus labels and discussion prompts are this guide's facilitation suggestions. They accompany the linked explanations and are not translations of the verses or features claimed to exist on the website.
