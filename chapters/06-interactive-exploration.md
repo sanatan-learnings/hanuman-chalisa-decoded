@@ -1,35 +1,128 @@
-# Part 6 — Interactive exploration using Hanumanji.ai
+# Part 6 — A guided journey through the Hanuman Chalisa
 
-## What can we discover when we explore a verse together?
+## What unfolds when we walk through the whole prayer together?
 
-Explore one verse together, follow up on a question and compare what you discover. The activity builds on the reading companion in [Part 5](05-understanding-the-hanuman-chalisa.md), with space to examine sources and learn from one another.
+This chapter guides the facilitator and attendees through **both opening dohas, all forty chaupais in order, and the closing doha**, using the [English Chalisa pages on Hanumanji.ai](https://hanumanji.ai/chalisa/?lang=en).
+
+[Part 5](05-understanding-the-hanuman-chalisa.md) introduces the prayer and the website's verse explanations. Here, we follow the complete sequence together, connecting its words, stories and devotional meaning.
 
 ## How does this connect with me?
 
-A group may notice things you missed: an unfamiliar word, a different interpretation or a question that changes how you understand the verse. You can contribute even if you are encountering the Chalisa for the first time.
+A familiar line can take on new meaning when you understand what comes before and after it. Following the whole prayer lets you notice how praise, stories of service, trust and personal appeals belong together.
 
-**The activity:** choose a verse → explore its meaning → check the source → reflect and share.
+You can listen, recite if you wish, ask questions or reflect privately. No prior knowledge is required.
 
-## 1. Choose a verse
+## 1. How to lead the walkthrough
 
-Work in pairs or small groups, or adapt the activity for individual exploration. Choose from the [Chalisa index](https://hanumanji.ai/chalisa/?lang=en), or start here:
+Open the [Chalisa index](https://hanumanji.ai/chalisa/?lang=en) and begin with the first doha. For **each verse**:
 
-| Start here | A question to explore |
-|---|---|
-| [Chaupai 2](https://hanumanji.ai/chalisa/chaupai-02/?lang=en) · Identity | How do Hanumanji's names connect him with service and his origins? |
-| [Chaupai 3](https://hanumanji.ai/chalisa/chaupai-03/?lang=en) · Strength and discernment | How does strength relate to the ability to choose wisely? |
-| [Chaupai 7](https://hanumanji.ai/chalisa/chaupai-07/?lang=en) · Learning and service | What does it mean to be eager to serve Shri Ram? |
-| [Chaupai 18](https://hanumanji.ai/chalisa/chaupai-18/?lang=en) · The Sun episode | What does the childhood story help you understand about Hanumanji? |
+1. **Read or listen:** hear the words together; use transliteration and pronunciation support as needed.
+2. **Understand:** explain the important words and translation from its Hanumanji.ai page.
+3. **Connect:** explore the devotional meaning and any associated story, drawing on Parts 1–4 when useful.
+4. **Pause:** offer the prompt below for brief reflection, then continue to the next verse.
 
-## 2. Explore its meaning
+Read and explain every verse. The prompts are invitations; everyone need not answer each one aloud. Pause for a longer conversation after each group of ten chaupais.
 
-Read your chosen verse page, then agree on one question you want to investigate.
+The groups below organize the session, following Part 5's reading route. They are suggested stopping points for this guide. If the walkthrough spans several sessions, resume at the next verse.
 
-Use [Hanumanji.ai](https://hanumanji.ai/) for a follow-up question. For example:
+## 2. Walk through the complete prayer
 
-> Which sources support this explanation? Identify the text and passage so we can read it ourselves.
+### Begin with the two opening dohas
+
+- [Opening doha 1 — Invocation to the Guru](https://hanumanji.ai/chalisa/doha-01/?lang=en): explore the image of preparing the mind and heart. **Ask:** What helps you become ready to listen and learn?
+- [Opening doha 2 — Prayer to Hanuman](https://hanumanji.ai/chalisa/doha-02/?lang=en): consider the request for strength, discernment and learning. **Ask:** What would you like help understanding today?
+
+[Part 4](04-goswami-tulsidas.md) connects this humility with Tulsidas's devotional journey.
+
+### Chaupais 1–10 · Meeting Hanumanji
+
+Follow each link in order. Introduce his qualities and relationships, then notice how they find expression in service.
+
+| Verse | Focus | Prompt for the pause |
+|---|---|---|
+| [1](https://hanumanji.ai/chalisa/chaupai-01/?lang=en) | Knowledge and virtue | Why does the prayer begin by praising these qualities? |
+| [2](https://hanumanji.ai/chalisa/chaupai-02/?lang=en) | Identity and service | What do Hanumanji's names tell us about him? |
+| [3](https://hanumanji.ai/chalisa/chaupai-03/?lang=en) | Strength and judgment | How does courage work together with good judgment? |
+| [4](https://hanumanji.ai/chalisa/chaupai-04/?lang=en) | Sacred appearance | What details help you picture Hanumanji? |
+| [5](https://hanumanji.ai/chalisa/chaupai-05/?lang=en) | Emblems and attire | What do the objects he carries signify in the explanation? |
+| [6](https://hanumanji.ai/chalisa/chaupai-06/?lang=en) | Shiva and Kesari | How do these relationships connect with his origins? |
+| [7](https://hanumanji.ai/chalisa/chaupai-07/?lang=en) | Learning with purpose | What gives his learning a direction? |
+| [8](https://hanumanji.ai/chalisa/chaupai-08/?lang=en) | Listening with devotion | What does he love to hear, and whom does he hold in his heart? |
+| [9](https://hanumanji.ai/chalisa/chaupai-09/?lang=en) | Different forms | How does he respond differently to Sita and to Lanka? |
+| [10](https://hanumanji.ai/chalisa/chaupai-10/?lang=en) | Completing Shri Ram's work | What purpose directs his fierce strength? |
+
+**Group pause:** What have we learned about who Hanumanji is and whom he serves?
+
+### Chaupais 11–20 · Stories, service and grace
+
+Continue through the deeds and relationships recalled in the prayer. Use [Part 3](03-who-is-hanumanji.md) for the childhood and Sugriv background.
+
+| Verse | Focus | Prompt for the pause |
+|---|---|---|
+| [11](https://hanumanji.ai/chalisa/chaupai-11/?lang=en) | Helping Lakshman | What does the Sanjeevani episode reveal about service? |
+| [12](https://hanumanji.ai/chalisa/chaupai-12/?lang=en) | Shri Ram's affection | What does the comparison with Bharat communicate? |
+| [13](https://hanumanji.ai/chalisa/chaupai-13/?lang=en) | Praise and embrace | How does this verse deepen the relationship between devotee and Lord? |
+| [14](https://hanumanji.ai/chalisa/chaupai-14/?lang=en) | Divine praise | Who joins in praising Hanumanji? |
+| [15](https://hanumanji.ai/chalisa/chaupai-15/?lang=en) | The limits of words | Why might praise acknowledge that words are insufficient? |
+| [16](https://hanumanji.ai/chalisa/chaupai-16/?lang=en) | Helping Sugriv | How does bringing people together become an act of service? |
+| [17](https://hanumanji.ai/chalisa/chaupai-17/?lang=en) | Counsel to Vibhishan | What does this verse invite us to explore about guidance? |
+| [18](https://hanumanji.ai/chalisa/chaupai-18/?lang=en) | The childhood Sun episode | Which childhood story returns here? |
+| [19](https://hanumanji.ai/chalisa/chaupai-19/?lang=en) | The ring and ocean crossing | How do the ring and the mission connect him with Shri Ram? |
+| [20](https://hanumanji.ai/chalisa/chaupai-20/?lang=en) | Difficulty and grace | How does the prayer describe the relationship between effort and grace? |
+
+**Group pause:** What connects the different acts of service we have just explored?
+
+### Chaupais 21–30 · Refuge, protection and trust
+
+Read the devotional assurances in their own terms before inviting personal connections. Leave room for questions about protection, suffering and grace.
+
+| Verse | Focus | Prompt for the pause |
+|---|---|---|
+| [21](https://hanumanji.ai/chalisa/chaupai-21/?lang=en) | At Shri Ram's door | What does Hanumanji's role as guardian suggest about approaching Shri Ram? |
+| [22](https://hanumanji.ai/chalisa/chaupai-22/?lang=en) | Taking refuge | What does refuge mean in this devotional setting? |
+| [23](https://hanumanji.ai/chalisa/chaupai-23/?lang=en) | Power and restraint | What does it mean to govern one's own strength? |
+| [24](https://hanumanji.ai/chalisa/chaupai-24/?lang=en) | The protective name | What protection does the verse invoke? |
+| [25](https://hanumanji.ai/chalisa/chaupai-25/?lang=en) | Prayer amid suffering | How does the verse express trust during pain? |
+| [26](https://hanumanji.ai/chalisa/chaupai-26/?lang=en) | Thought, action and speech | What does remembering through all three involve? |
+| [27](https://hanumanji.ai/chalisa/chaupai-27/?lang=en) | Service to Shri Ram | How does this verse return our attention to Shri Ram? |
+| [28](https://hanumanji.ai/chalisa/chaupai-28/?lang=en) | Desire and fulfilment | What hopes might a devotee bring to prayer? |
+| [29](https://hanumanji.ai/chalisa/chaupai-29/?lang=en) | Across the four yugas | How does this connect with the framework in Part 1? |
+| [30](https://hanumanji.ai/chalisa/chaupai-30/?lang=en) | Protection and devotion | How do protection and service come together here? |
+
+**Group pause:** What questions about trust or refuge would you like to explore further?
+
+### Chaupais 31–40 · Gifts, devotion and concluding appeals
+
+Follow the movement from gifts and blessings toward devotion and Tulsidas's personal request.
+
+| Verse | Focus | Prompt for the pause |
+|---|---|---|
+| [31](https://hanumanji.ai/chalisa/chaupai-31/?lang=en) | Sita Mata's boon | What does the ability to bestow gifts add to our understanding of strength? |
+| [32](https://hanumanji.ai/chalisa/chaupai-32/?lang=en) | Devotion as nourishment | What does the image of an elixir suggest? |
+| [33](https://hanumanji.ai/chalisa/chaupai-33/?lang=en) | Through Hanumanji to Shri Ram | Where does devotion to Hanumanji lead? |
+| [34](https://hanumanji.ai/chalisa/chaupai-34/?lang=en) | Life, death and belonging | What hope does the verse express about remaining close to Shri Ram? |
+| [35](https://hanumanji.ai/chalisa/chaupai-35/?lang=en) | Focused devotion | How does the explanation understand wholehearted devotion here? |
+| [36](https://hanumanji.ai/chalisa/chaupai-36/?lang=en) | Remembering in difficulty | What recurring assurance returns at this point? |
+| [37](https://hanumanji.ai/chalisa/chaupai-37/?lang=en) | Grace like a guru's | Why does the devotee ask for a teacher's compassion? |
+| [38](https://hanumanji.ai/chalisa/chaupai-38/?lang=en) | Recitation and freedom | What does the verse say about repeated recitation and release from bondage? |
+| [39](https://hanumanji.ai/chalisa/chaupai-39/?lang=en) | Reading and attainment | What does the explanation say about accomplishment and Shiva's witness? |
+| [40](https://hanumanji.ai/chalisa/chaupai-40/?lang=en) | Tulsidas's personal prayer | What does asking Hanumanji to dwell in the heart mean to you? |
+
+**Group pause:** How do these final requests connect with the opening dohas?
+
+### Finish with the closing doha
+
+Read the [closing doha](https://hanumanji.ai/chalisa/doha-closing/?lang=en) together. Notice the request for Hanumanji to dwell in the heart with Shri Ram, Lakshman and Sita.
+
+Allow a quiet pause: **What would you like to carry from this prayer into your daily life?**
+
+If it fits the gathering, return to the [complete Chalisa](https://hanumanji.ai/chalisa/full-chalisa/?lang=en) for an uninterrupted recitation after the walkthrough.
 
 ## 3. Check the source
+
+Use [Hanumanji.ai](https://hanumanji.ai/) for questions that arise during the walkthrough. For example:
+
+> Which sources support this explanation? Identify the text and passage so we can read it ourselves.
 
 For a story or scriptural claim, open the cited passage and ask:
 
@@ -37,43 +130,35 @@ For a story or scriptural claim, open the cited passage and ask:
 - **Where is it?** Check the Kanda, sarga and verse where applicable, or the relevant passage in another text.
 - **What does it say?** Read the surrounding context and compare it with the explanation.
 
-For help with these texts and their divisions, return to [Part 2](02-ramayana-poets-and-tellings.md).
-
-If you cannot locate a citation, record it as **unverified** and keep the question open. Hanumanji.ai can help you explore; its answers still need checking.
-
-## 4. Share what you discovered
-
-Each person or group shares:
-
-- **One insight:** something you learned about Hanumanji's devotion to Shri Ram.
-- **One piece of evidence:** the passage you checked, or a citation you could not verify.
-- **One open question:** something you would like to explore further.
-
-Explain how the passage supports your insight. Everyone can choose how much to share.
+[Part 2](02-ramayana-poets-and-tellings.md) introduces the texts and their divisions. If a citation cannot be located, record it as **unverified**. Keep a list of questions for follow-up so the group can complete the prayer's sequence.
 
 ## Reflection and Connection
 
-After hearing the different contributions, consider:
+After the closing doha, invite attendees to share:
 
-- Did someone else's question change your interpretation? What made you reconsider?
-- Where did you disagree, and what helped you explore the difference respectfully?
-- How could your group's insight inform an act of service at school, work or home?
+- **One changed understanding:** which verse now means more to you?
+- **One connection:** what did the whole prayer reveal about Hanumanji's devotion to Shri Ram?
+- **One open question:** what would you like to explore further?
 
-**A small step:** choose one act of service inspired by the discussion. If you meet again, share what you learned from trying it.
+Everyone can choose how much to share.
+
+**A small step:** choose one act of service inspired by the walkthrough. If you meet again, share what you learned from trying it.
 
 Continue to [Part 7 — Living the Chalisa](07-living-the-chalisa.md) to explore personal practice.
 
 ## Sources and Further Reading
 
 <details>
-<summary>Activity resources and facilitation notes</summary>
+<summary>Reading reference and facilitator notes</summary>
 
-- [Hanumanji.ai: Chalisa verse index](https://hanumanji.ai/chalisa/?lang=en) — choose a verse and explore its explanation.
-- [Hanumanji.ai](https://hanumanji.ai/) — ask follow-up questions, then check the cited sources.
-- [Part 5 — Understanding the Hanuman Chalisa](05-understanding-the-hanuman-chalisa.md) — a guide to the website's verse explanations.
-- [Part 3 — Who is Hanumanji?](03-who-is-hanumanji.md) — background to Hanumanji's origins, learning and service.
-- For facilitators: invite different interpretations, allow participants to pass, and distinguish the text's meaning from contemporary reflections. An unresolved question is a useful outcome too.
-- These activities and reflection questions are contemporary learning suggestions.
+- [Hanumanji.ai: English Hanuman Chalisa](https://hanumanji.ai/chalisa/?lang=en) is the reading reference for this walkthrough. The links above lead to every doha and chaupai in order.
+- [Complete Chalisa on Hanumanji.ai](https://hanumanji.ai/chalisa/full-chalisa/?lang=en) brings the prayer together for continuous reading.
+- [Hanumanji.ai](https://hanumanji.ai/) supports follow-up questions; check the sources attached to its answers.
+- [Part 5 — Understanding the Hanuman Chalisa](05-understanding-the-hanuman-chalisa.md) explains the verse-page sections and reading route.
+- [Part 3 — Who is Hanumanji?](03-who-is-hanumanji.md) supplies background to his origins, learning and service.
+- The focus labels and discussion prompts are this guide's facilitation suggestions. They accompany the linked explanations and are not translations of the verses or features claimed to exist on the website.
+- Invite different interpretations, allow attendees to pass, and distinguish the verse's devotional meaning from contemporary applications. A verse need not recall a specific story; some express praise or prayer.
+- When discussing verses about suffering and protection, allow different experiences without asking attendees to disclose personal difficulties.
 
 </details>
 
