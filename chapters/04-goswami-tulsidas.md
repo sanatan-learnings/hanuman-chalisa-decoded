@@ -55,9 +55,15 @@ Devotees hear in this story a relationship of trust: Tulsidas calls upon Hanuman
 
 The prison setting and daily-verse detail belong to the composition story. The Chalisa itself praises Hanumanji and asks for grace; it does not describe its writing circumstances. The sources below explain how different retellings recount the forty days.
 
-## 5. What does the prayer reveal about its poet?
+## 5. How does Tulsidas's devotion speak through the Chalisa?
 
-The **second opening doha** gives us a direct way to hear the devotee's voice:
+**Chaupai 40** brings his devotion into his own words:
+
+> तुलसीदास सदा हरि चेरा। कीजै नाथ हृदय महँ डेरा॥
+
+Tulsidas calls himself Hari's devoted servant and asks Hanumanji to dwell in his heart. This is the personal relationship at the centre of his prayer.
+
+The **second opening doha** expresses the humility behind that relationship: he asks for strength, discernment and learning.
 
 ![The second opening doha asks Hanumanji, son of Vayu, for strength, discernment and learning, and relief from suffering and harmful tendencies. Everyday reflections connect strength with courage to act, discernment with judgment to choose wisely, and learning with willingness to grow.](../assets/images/chalisa-second-doha.png)
 
@@ -71,13 +77,7 @@ The **second opening doha** gives us a direct way to hear the devotee's voice:
 
 </details>
 
-The prayer begins with a willingness to learn and receive guidance. Near its end, **chaupai 40** makes the relationship personal:
-
-> तुलसीदास सदा हरि चेरा। कीजै नाथ हृदय महँ डेरा॥
-
-In plain language, Tulsidas identifies himself as Hari's devoted servant and asks Hanumanji to dwell in his heart. [Read the dohas and chaupai 40](https://vedanta.org/wp-content/uploads/2018/03/hanuman-chalisa-booklet-1.4.pdf).
-
-Together, these passages help us understand the devotional voice behind the Chalisa: someone who asks for help, expresses belonging and welcomes Hanumanji into his inner life.
+From asking for guidance to welcoming Hanumanji into his heart, these passages connect Tulsidas's devotional journey with the prayer we recite. [Read the dohas and chaupai 40](https://vedanta.org/wp-content/uploads/2018/03/hanuman-chalisa-booklet-1.4.pdf).
 
 ## Reflection and Connection
 
@@ -90,7 +90,7 @@ Choose one question for private reflection or discussion:
 
 **A small step:** identify one situation in which you need strength, discernment or learning. If prayer is part of your practice, offer the second doha with that situation in mind; consider one practical step you can take alongside the prayer.
 
-[Part 5 — Understanding the Hanuman Chalisa](05-understanding-the-hanuman-chalisa.md) introduces the prayer's structure and guides you through its verse explanations on Hanumanji.ai.
+With the poet's devotional journey in view, [Part 5 — Understanding the Hanuman Chalisa](05-understanding-the-hanuman-chalisa.md) turns to the prayer's structure and guides you through its verse explanations on Hanumanji.ai.
 
 ## Sources and Further Reading
 
