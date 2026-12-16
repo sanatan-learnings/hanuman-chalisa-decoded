@@ -18,7 +18,7 @@ The guide has seven parts. In README navigation, group Parts 1–2 as background
 
 Across Parts 1–6, keep the progression clear: chronology and open questions → texts and tellings → Hanumanji’s story → Tulsidas’s devotional journey → understanding the Chalisa → shared exploration. Link to the next chapter in a short transition. Keep optional counts and technical detail in expandable notes, and make each chapter’s suggested action specific to its subject.
 
-Give each chapter a distinct job. Part 5 explains the prayer, the verse-page format and the reading route; Part 6 provides a shared activity, source-checking steps and reflection on learning together. Link back to explanations rather than teaching them again. Within a chapter, gather reflection questions and the suggested action under Reflection and Connection.
+Give each chapter a distinct job. Part 5 explains the prayer, the verse-page format and the reading route; Part 6 leads the facilitator and attendees through both opening dohas, every chaupai from 1 to 40 in order, and the closing doha. It provides a focus and optional discussion prompt for each verse, group pauses and source-checking guidance. The core session is a complete guided walkthrough; choosing an individual verse can be an optional follow-up. Link back to explanations rather than teaching them again. Within a chapter, gather reflection questions and the suggested action under Reflection and Connection.
 
 Retain repetition that serves access or navigation: alternative text, an expandable text version of a graphic, clickable verse links and source references.
 
@@ -44,6 +44,8 @@ Accepting uncertainty does not make every claim equally supported. Explain the a
 Use this lesson when the content calls for it. Do not manufacture uncertainty around a clear textual statement.
 
 ## Sources and attribution
+
+Use [Hanumanji.ai’s English Chalisa pages](https://hanumanji.ai/chalisa/?lang=en) as the reading reference for the Chalisa walkthrough, linking directly to the relevant doha or chaupai. Facilitator prompts are this guide’s suggestions; do not describe them as existing website features. Retain primary scriptural references where they support background claims about other texts.
 
 - Prefer the relevant scripture and the researcher’s own publication or statement. Name the work and give the Kanda, sarga, verse or page when available; numbering can vary by edition.
 - Verify passages and factual claims before presenting them as checked. Clearly label an attribution known only through another author’s comparative account.
