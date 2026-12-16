@@ -34,10 +34,10 @@ Discover Hanumanji’s birth, powers and Ram bhakti, followed by Tulsidas and hi
 
 **Parts 5–6 · Understanding and exploring the Chalisa**
 
-Explore the prayer’s language and structure, follow its verse explanations on Hanumanji.ai, then deepen your understanding through questions, source exploration and group discussion.
+Explore the prayer’s language and structure, then join a guided walkthrough of both opening dohas, all forty chaupais in order and the closing doha, using Hanumanji.ai’s English verse explanations.
 
 - [Part 5 — Understanding the Hanuman Chalisa](chapters/05-understanding-the-hanuman-chalisa.md)
-- [Part 6 — Interactive exploration using Hanumanji.ai](chapters/06-interactive-exploration.md)
+- [Part 6 — A guided journey through the Hanuman Chalisa](chapters/06-interactive-exploration.md)
 
 **Part 7 · Living the Chalisa**
 
