@@ -10,8 +10,6 @@ The guide brings together shared **Foundations** and **text-specific reading pat
 
 **Hanuman Chalisa is the first reading path**, introducing the prayer and leading readers through its verses using Hanumanji.ai’s English explanations. Reading paths for other texts dedicated to Hanumanji are planned and will build on the shared Foundations.
 
-Originally published as **Hanuman Chalisa Decoded**, the existing chapters retain their Chalisa connections as the guide grows to include other texts.
-
 ## Why the background matters
 
 Learning about Hanumanji’s childhood, teachers and service to Shri Ram helps us understand the names and stories recalled in devotional texts. Learning about Valmiki, Tulsidas and different Ramayana tellings helps us recognize where those accounts come from and why they sometimes differ.
