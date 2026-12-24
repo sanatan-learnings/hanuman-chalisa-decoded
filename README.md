@@ -6,9 +6,11 @@
 
 Hanuman Guide explores Hanumanji’s stories, devotion to Shri Ram and the scriptural and devotional traditions that help us understand the prayers dedicated to him. It is designed for a conversation with Gen Z, welcoming both familiar readers and those encountering these stories for the first time.
 
-The guide brings together shared **Foundations** and a **Hanuman Chalisa** reading path. Foundations covers yugas and Ramayana chronology, the Ramayana’s poets and tellings, Hanumanji’s life and Tulsidas’s devotional journey. The Chalisa path introduces the prayer and leads readers through its verses using Hanumanji.ai’s English explanations.
+The guide brings together shared **Foundations** and **text-specific reading paths** for exploring Hanumanji’s stories, prayers and devotional traditions. Foundations covers yugas and Ramayana chronology, the Ramayana’s poets and tellings, Hanumanji’s life and Tulsidas’s devotional journey.
 
-Originally published as **Hanuman Chalisa Decoded**, the existing chapters retain their Chalisa connections. The broader name reflects the background they share with other Hanuman texts; dedicated reading paths for those texts are future work.
+**Hanuman Chalisa is the first reading path**, introducing the prayer and leading readers through its verses using Hanumanji.ai’s English explanations. Reading paths for other texts dedicated to Hanumanji are planned and will build on the shared Foundations.
+
+Originally published as **Hanuman Chalisa Decoded**, the existing chapters retain their Chalisa connections as the guide grows to include other texts.
 
 ## Why the background matters
 
