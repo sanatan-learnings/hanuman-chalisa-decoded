@@ -1,10 +1,10 @@
 # Editorial guide
 
-This guide describes how to develop *Hanuman Chalisa Decoded — Ancient Wisdom for Modern Life*. [Part 1](../chapters/01-yugas-and-chronology.md) is the working example of the reading experience we want.
+This guide describes how to develop *Hanuman Guide — Ancient Wisdom for Modern Life*. [Part 1](../chapters/01-yugas-and-chronology.md) is the working example of the reading experience we want.
 
 ## Purpose and audience
 
-Help Gen Z readers understand the Hanuman Chalisa’s words, stories, scriptural background and relevance to their lives. Welcome readers who already recite it and those encountering it for the first time.
+Help Gen Z readers understand Hanumanji’s stories, scriptural background, devotion and relevance to their lives. Shared Foundations introduces the background; text-specific paths connect it to particular prayers. The current reading path covers the Hanuman Chalisa. Welcome readers who already recite it and those encountering it for the first time.
 
 Keep Hanumanji’s devotion to Shri Ram at the heart of the guide. Personal reflection grows from the text and its devotional setting. Explain how learning can inform everyday choices while preserving the meaning of bhakti, seva and samarpan.
 
@@ -12,7 +12,7 @@ Write to readers with respect: use clear language, concrete examples and honest 
 
 ## Chapter organization
 
-The guide has seven parts. In README navigation, group Parts 1–2 as background and context, Parts 3–4 as Hanumanji and Tulsidas, Parts 5–6 as understanding and exploring the Chalisa, and Part 7 as living the Chalisa. Part 4 covers Tulsidas's life and the devotional composition traditions. Part 5 introduces the Chalisa's language and structure and serves as a reading companion to the existing verse explanations on Hanumanji.ai. Match its description of the verse-page sections to the website's current format. Distinguish existing features from planned enhancements, including the per-verse reflections requested in hanuman-gpt issue #37; avoid promising a second set of verse explanations in this repository. Part 3 combines Hanumanji's origins, childhood, education and first meeting with Shri Ram; Ram bhakti is introduced there and explored further through the Chalisa verses. Part 2 combines the two Ramayana tellings with the seven-Kanda overview; that overview is a section within Part 2. Keep chapter numbers, filenames, README navigation and cross-links aligned whenever the structure changes.
+The current guide has seven numbered parts. In README navigation, group Parts 1–4 under Foundations and Parts 5–7 under Hanuman Chalisa. Parts 5–6 are published; Part 7 remains explicitly in development. Preserve existing chapter numbers and filenames. The Foundations chapters retain their Chalisa examples and transitions; a repository rename does not make them complete guides to other texts. Add new text paths only with their own reviewed sources, scope and chapter navigation. Part 4 covers Tulsidas's life and the devotional composition traditions. Part 5 introduces the Chalisa's language and structure and serves as a reading companion to the existing verse explanations on Hanumanji.ai. Match its description of the verse-page sections to the website's current format. Distinguish existing features from planned enhancements, including the per-verse reflections requested in hanuman-gpt issue #37; avoid promising a second set of verse explanations in this repository. Part 3 combines Hanumanji's origins, childhood, education and first meeting with Shri Ram; Ram bhakti is introduced there and explored further through the Chalisa verses. Part 2 combines the two Ramayana tellings with the seven-Kanda overview; that overview is a section within Part 2. Keep chapter numbers, filenames, README navigation and cross-links aligned whenever the structure changes.
 
 ## Avoiding repetition
 
@@ -31,7 +31,7 @@ Use the following sequence as a flexible editorial pattern. Adapt its length and
 3. **Build understanding step by step.** Establish context before detail. Define unfamiliar terms at first use, and make the relationship between ideas clear. Use short sections that answer one question at a time.
 4. **Use graphics where they clarify.** A visual should explain a sequence, relationship or comparison. Place it beside the relevant explanation, provide useful alternative text and preserve readable labels. Remove tables or paragraphs that merely repeat it, while retaining unique context and sources.
 5. **Acknowledge interpretations and open questions where relevant.** Distinguish what a text says, how a tradition understands it, what a researcher proposes and what historical evidence supports. State a material limitation clearly; avoid repeating the same qualification throughout the chapter.
-6. **Return to the Chalisa and Ram bhakti.** Connect the background to a relevant verse or theme. Explain the verse in plain language and identify its source. Distinguish a contemporary application from the verse’s literal meaning.
+6. **Connect the learning with Ram bhakti and the relevant text.** In the existing Chalisa path, return to the Chalisa. Foundations may use its existing Chalisa connections as examples; future connections to other texts need their own source review. Connect the background to a relevant verse or theme. Explain the verse in plain language and identify its source. Distinguish a contemporary application from the verse’s literal meaning.
 7. **Invite reflection and a small action.** Use the section title **Reflection and Connection**. Offer a few open questions, including a personal connection, and a manageable action where appropriate. Allow readers to reflect privately or discuss; do not prescribe an emotional or devotional response.
 8. **Offer deeper exploration.** Use the separate section title **Sources and Further Reading** for references and optional background; keep personal questions in Reflection and Connection. Keep detailed references, attribution notes and optional technical material in expandable sections at the end. Keep an essential explanation or qualification visible beside the claim or graphic it affects.
 
@@ -78,9 +78,15 @@ Read the chapter as someone new to the subject:
 - Can the reader explain why this matters to them?
 - Are unfamiliar terms defined and ideas introduced in a logical order?
 - Are textual claims, interpretations and applications distinguishable?
-- Does the chapter return naturally to the Chalisa and devotion?
+- Does the chapter connect naturally to devotion and the relevant text, with its Foundations or text-specific scope clear?
 - Are reflection questions open and any proposed action practical?
 - Do source links, chapter navigation, graphics and expandable sections work?
 - Have repeated explanations been trimmed without losing unique information?
 
 Apply these checks in proportion to the change. Keep the agreed structure and the editorial guide aligned as the project evolves.
+
+## Repository identity and website imports
+
+The repository is named `hanuman-guide`; the public title is **Hanuman Guide**. Preserve the original **Hanuman Chalisa Decoded — Sanatan Learnings and contributors** credit alongside the current identity and retain individual creator credits, source links, CC BY-SA 4.0 licensing and third-party exclusions.
+
+Chapter prose and graphics are maintained here. The website imports reviewed source commits through its pinned workflow; never hand-edit imported chapter snapshots. Keep website routes and export IDs stable during this identity migration. See the [migration review](repository-migration.md) for sequencing, verification and separate editorial follow-ups.
