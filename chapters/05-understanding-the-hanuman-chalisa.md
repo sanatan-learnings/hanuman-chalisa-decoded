@@ -10,7 +10,9 @@ This chapter provides a reading route through the [Hanuman Chalisa on Hanumanji.
 
 Understanding a familiar prayer can make recitation more attentive and personal. For a newcomer, it offers a way into Hanumanji's devotion to Shri Ram through questions about courage, learning, humility, trust and service.
 
-Give yourself time to understand the words before deciding what they mean for your own life.
+Hanumanji's strength has a purpose: service to Shri Ram. His learning supports that service, and his devotion remains steady alongside his power. Understanding these connections can help us consider how we use our own abilities, accept help and respond to success or difficulty.
+
+Give yourself time to understand the words before deciding what they mean for your own life. A devotee may pray for relief while also seeking the courage and discernment to act within a difficult situation. Samarpan, or surrender to the Lord, can accompany sincere effort and openness to support.
 
 ## 1. What is the Hanuman Chalisa?
 
@@ -44,13 +46,15 @@ Open a verse from the [index](https://hanumanji.ai/chalisa/?lang=en). This graph
 5. **Literal Translation:** read what the verse says directly.
 6. **Interpretive Meaning:** explore its devotional significance.
 7. **Story Behind the Verse:** read the associated narrative or devotional background where provided.
-8. **Practical Application:** consider the **Key Teaching** and **When to Use This Verse** suggestions.
+8. **Practical Application:** consider the **Key Teaching** and **When to Use This Verse** suggestions, which connect the verse with everyday situations and possible actions.
 
 **Puranic Context & Stories**, on selected pages, provides additional stories, theological significance, applications and source references.
 
 </details>
 
-A literal translation explains the wording; interpretation and application explore its significance. [Part 6](06-interactive-exploration.md#3-check-the-source) provides a practical way to check the sources behind an explanation.
+A literal translation explains the wording; interpretation and application explore its significance. The practical suggestions are contemporary reflections inspired by the verses. They invite us to notice how devotion might shape our conduct without prescribing how every reader should feel. [Part 6](06-interactive-exploration.md#3-check-the-source) provides a practical way to check the sources behind an explanation.
+
+For example, chaupai 7 connects Hanumanji's learning and discernment with his readiness for Shri Ram's work. Its Practical Application explores how abilities can become useful service. Read the explanation alongside the verse so that a personal connection grows from its devotional meaning.
 
 Not every verse refers to a particular event. Some express praise, prayer or a devotional assurance.
 
@@ -72,17 +76,21 @@ These are suggested stopping points for this guide. Read in order or choose a ve
 
 </details>
 
+As you follow the route, the opening dohas introduce humility and the request for strength, discernment and learning. Hanumanji's deeds show these qualities at work in service to Shri Ram. The verses about refuge give voice to trust amid difficulty; the concluding appeals return to devotion and the wish for Hanumanji's presence in the heart. Personal applications can grow from these connections while leaving room for the prayer's praise, stories and assurances in their own terms.
+
 Use the website's **Previous**, **Next** or **All Verses** links to continue. [Part 3](03-who-is-hanumanji.md) supplies the background to Hanumanji's origins and childhood.
 
 ## Reflection and Connection
 
 Return to the complete prayer after exploring individual verses. Choose one question for private reflection or discussion:
 
-- How does the opening request for help connect with the qualities praised throughout?
-- What do Hanumanji's deeds help you understand about devotion and service to Shri Ram?
+- How does the opening request for help connect with the qualities praised throughout? What might acknowledging a need for guidance make possible?
+- What do Hanumanji's deeds help you understand about devotion and service to Shri Ram? Where could one of your abilities be useful to someone else?
+- How might trusting Shri Ram accompany taking responsibility for what you can do in an uncertain situation?
+- What could help you remain grateful and willing to learn when something goes well?
 - What do you notice when you hear or recite a familiar line with a fuller understanding of its meaning?
 
-**A small step:** revisit one verse during the week. If it fits your practice, include it in a complete recitation and notice how it connects with the rest of the prayer.
+**A small step:** revisit one verse during the week and read its Practical Application on Hanumanji.ai. Choose one suggestion that fits your circumstances, try it, and notice how its connection to the verse affects your understanding. If it fits your practice, include the verse in a complete recitation.
 
 Continue to [Part 6 — A guided journey through the Hanuman Chalisa](06-interactive-exploration.md) for a facilitated walkthrough of the whole prayer, or [Part 7 — Living the Chalisa](07-living-the-chalisa.md) for personal practice.
 
@@ -96,6 +104,7 @@ Continue to [Part 6 — A guided journey through the Hanuman Chalisa](06-interac
 - [Hanuman Chalisa booklet, Vedanta Society of Southern California](https://vedanta.org/wp-content/uploads/2018/03/hanuman-chalisa-booklet-1.4.pdf): an additional reading reference for the two opening dohas, forty chaupais and closing doha.
 - [Issue #37: add a reflection to each verse](https://github.com/sanatan-learnings/hanuman-gpt/issues/37) tracks the requested enhancement; it is not presented here as an existing feature.
 - The guide's personal questions and suggested actions are contemporary reflections.
+- [YouTube reflection on the Hanuman Chalisa](https://www.youtube.com/watch?v=aH5Gm3VODOo), Hindi commentary (transcript reviewed): inspiration for the reflections on surrender and devotion (2:40–3:12), strength with discernment (13:38–15:10), service in everyday conduct (18:16–20:22), and effort alongside surrender (53:17–54:34). This is a contemporary devotional interpretation; the linked Chalisa verses remain the reading reference for the prayer.
 
 </details>
 
